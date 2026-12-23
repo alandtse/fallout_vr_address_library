@@ -1,3 +1,10 @@
+# [1.15.0](https://github.com/alandtse/fallout_vr_address_library/compare/v1.14.0...v1.15.0) (2026-12-23)
+
+
+### Features
+
+* add VR addresses proven by CommonLibF4 ([#22](https://github.com/alandtse/fallout_vr_address_library/issues/22)) ([2e1b71b](https://github.com/alandtse/fallout_vr_address_library/commit/2e1b71b74541eef29b992bd40e215d3d18ed431e))
+
 # [1.14.0](https://github.com/alandtse/fallout_vr_address_library/compare/v1.13.1...v1.14.0) (2026-10-15)
 
 
