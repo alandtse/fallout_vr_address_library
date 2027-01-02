@@ -315,14 +315,14 @@ id,fo4,vr,status,name
 5088,0x142d0d5a0,0x142d41fb8,2,s_Reload_Selector_142d0d5a0
 5182,0x1416ee4a0,0x14176edd0,2,"BSTFactoryManager<BSFixedString,IBSTCreator<AnimationSpeedContour>,32,BSTSingletonImplicit>::GetFactory(BSFixedString&)"
 5185,0x142c92018,0x142cc7378,3,BGSSoundCategory_1
-5196,0x146732ce0,0x143926050,2,BSCubeMapCamera
+5196,0x146732ce0,0x14689ae08,3,BSCubeMapCamera
 5207,0x143865358,0x1438c1f18,2,BSLimbIKModifier
 5211,0x140e25c40,0x140e79f10,4,"ActorValueStorage::SetBaseActorValue(ActorValueInfo&,float)"
 5319,0x142e19628,0x142e5c5d8,3,NiAmbientLight_0
 5329,0x1400b49c0,0x1400b55d0,4,"BSSimpleList<REF_ACTIVATE_DATA*>::RemoveAll(void_(*)(BSSimpleList<REF_ACTIVATE_DATA*>*,void*),void*)"
 5364,0x14164b2d0,0x1416d2c90,2,"BSTScatterTableKernel<BSTScatterTableTraits<SubgraphIdentifier,AnimationSpeedInformation*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<SubgraphIdentifier>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<SubgraphIdentifier,AnimationSpeedInformation*,BSTScatterTableDefaultKVStorage>>,8>>::SetAt<BSTScatterTableKernel<BSTScatterTableTraits<SubgraphIdentifier,AnimationSpeedInformation*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<SubgraphIdentifier>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<SubgraphIdentifier,AnimationSpeedInformation*,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor>(BSTScatterTableEntry<SubgraphIdentifier,AnimationSpeedInformation*,BSTScatterTableDefaultKVStorage>*,uint,SubgraphIdentifier&,AnimationSpeedInformation*&,BSTScatterTableKernel<BSTScatterTableTraits<SubgraphIdentifier,AnimationSpeedInformation*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<SubgraphIdentifier>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<SubgraphIdentifier,AnimationSpeedInformation*,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor&)"
 5385,0x1437144fc,0x14373be2c,2,DAT_1437144fc
-5403,0x146098d10,0x1436fef08,2,BSMultiBoundShape
+5403,0x146098d10,0x1460f0a30,3,BSMultiBoundShape
 5412,0x1438ca160,0x143925cf0,2,BSDistantTreeShaderProperty
 5426,0x140f92a20,0x141017150,4,"BGSAnimationSystemUtils::NotifySinksAnimEvent(BSTSmartPointer<BSAnimationGraphManager,BSTSmartPointerIntrusiveRefCount>&,char*,char*,TESObjectREFR*)"
 5444,0x142d90c88,0x142dd24c8,3,GameScript__PathingCallbackMgr_0
@@ -502,7 +502,7 @@ id,fo4,vr,status,name
 8458,0x14249c050,0x142525fb0,2,"BSTArray<BSTSmartPointer<BSPathingDoor,BSTSmartPointerIntrusiveRefCount>,BSScrapArrayAllocator>::SetSize(uint)"
 8493,0x140d82300,0x140dd2d90,4,"Actor::InitiateCommandModeTravelPackage(TESObjectREFR*,COMMAND_TYPE)"
 8498,0x1438c99f0,0x143924b40,2,PTR_s_SRC_NOT_ALIGNED_1438c99f0
-8502,0x145c0a4d0,0x143885a40,2,NiFloatExtraData
+8502,0x145c0a4d0,0x145c62da8,3,NiFloatExtraData
 8521,0x1402fd430,0x1402e3200,4,BGSStaticCollection::ClearDataMap(bool)
 8532,0x142d90518,0x142dd1d58,3,GameScript__Internal__LOSDirectEventData_0
 8553,0x14385b880,0x1438ba7c0,2,hkbCameraShakeEventPayload
@@ -1035,7 +1035,7 @@ id,fo4,vr,status,name
 16972,0x141d9ce30,0x141e25730,4,bhkCharacterController::IsStep(hknpCharacterProxy::Contact&)
 16994,0x142d49ba8,0x142d8a5e8,3,ActivateHandler_0
 17007,0x1417f9970,0x14187c670,2,"hkSerializeMultiMap<unsigned___int64,int,hkPointerMap<unsigned___int64,int,hkContainerHeapAllocator>>::insert(unsigned___int64,int&)"
-17014,0x145c0a088,0x1437003c0,2,NiProperty
+17014,0x145c0a088,0x145c629c8,3,NiProperty
 17021,0x142ea54c0,0x142eec790,2,DAT_142ea54c0
 17035,0x1426f20e0,0x1426c07d0,2,"BSTBTreePolicy<unsigned___int64,unsigned___int64,BSTScrapSet<unsigned___int64>::Entry,BSTObjectArenaScrapAlloc,128,0>::~BSTBTreePolicy<unsigned___int64,unsigned___int64,BSTScrapSet<unsigned___int64>::Entry,BSTObjectArenaScrapAlloc,128,0>(void)"
 17063,0x14385b438,0x1438ba3b8,2,hkbCharacterAddedInfo
@@ -1080,7 +1080,7 @@ id,fo4,vr,status,name
 17695,0x14169ce50,0x1417cf800,4,hkMatrix3f::mul(hkMatrix3f&)
 17704,0x1402011b0,0x140210ac0,4,PowerUtils::ItemIsPowerConnection(TESObjectREFR&)
 17705,0x142060270,0x1420ea0d0,4,Scaleform::GFx::AS3::Instance::Instance(Scaleform::GFx::AS3::InstanceTraits::Traits&)
-17735,0x145c08e80,0x1465a3db8,4,NiObject
+17735,0x145c08e80,0x145c617c0,3,NiObject
 17742,0x14290e2a0,0x142967590,4,sub_14290E2A0
 17760,0x142e43560,0x142e88c50,3,bhkRagdollPenetrationUtil_0
 17768,0x142d8eec8,0x142dd06f8,3,BSTEventSink_TESPerkEntryRunEvent__0
@@ -1141,7 +1141,7 @@ id,fo4,vr,status,name
 18595,0x14302a6c0,0x143070890,2,s_Extra_compressed_data_14302a6c0
 18613,0x14371bff0,0x143744208,2,DAT_14371bff0
 18635,0x141482930,0x141508050,4,"std::operator+<char>(char*,std::string&)"
-18652,0x145c0bd28,0x1438872f0,2,NiFloatInterpController
+18652,0x145c0bd28,0x145c64638,3,NiFloatInterpController
 18653,0x143816bb0,0x1438528e0,2,BSScript__NativeFunction0_Actor_TESPackage_
 18689,0x143809798,0x1438451c8,2,PipboyHandler
 18695,0x143755100,0x14377dd90,3,CombatBehaviorTreeNodeObjectBase_CombatBehaviorGunSuppressiveBurstFire_
@@ -1674,7 +1674,7 @@ id,fo4,vr,status,name
 27033,0x142eb4130,0x142ef9ea8,2,s_getStackTrace_142eb4130
 27047,0x142c96d68,0x142ccc108,2,s_CommandLocationDistance:_%0.f_142c96d68
 27054,0x141d91270,0x141e199c0,4,"BSTScatterTableKernel<BSTScatterTableTraits<`anonymous_namespace'::MaterialData,ushort,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<`anonymous_namespace'::MaterialData>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<`anonymous_namespace'::MaterialData,ushort,BSTScatterTableDefaultKVStorage>>,8>>::SetAt<BSTScatterTableKernel<BSTScatterTableTraits<`anonymous_namespace'::MaterialData,ushort,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<`anonymous_namespace'::MaterialData>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<`anonymous_namespace'::MaterialData,ushort,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor>(BSTScatterTableEntry<`anonymous_namespace'::MaterialData,ushort,BSTScatterTableDefaultKVStorage>*,uint,`anonymous_namespace'::MaterialData&,ushort&,BSTScatterTableKernel<BSTScatterTableTraits<`anonymous_namespace'::MaterialData,ushort,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<`anonymous_namespace'::MaterialData>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<`anonymous_namespace'::MaterialData,ushort,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor&)"
-27063,0x145c0b8e0,0x143886c00,2,NiBlendColorInterpolator
+27063,0x145c0b8e0,0x145c641f0,3,NiBlendColorInterpolator
 27064,0x143816768,0x143852498,2,BSScript__NativeFunction0_Actor_void_
 27068,0x14242f2f0,0x1424b9400,4,"Scaleform::ArrayUnsafeBase<int,Scaleform::AllocatorGH<int,2>>::Reserve(unsigned___int64,unsigned___int64)"
 27069,0x1437620d0,0x14378c900,3,BSTGlobalEvent__EventSource_BSTValueRequestEvent_ExperienceMeterDisplayEvent__
@@ -2028,7 +2028,7 @@ id,fo4,vr,status,name
 32454,0x142eb4458,0x142efa230,2,s_bUseShadedBackground_142eb4458
 32472,0x141b20890,0x141bac930,2,BSInputEnableManager::RegisterForUserEventEnabled(BSTEventSink<UserEventEnabledEvent>*)
 32476,0x142327640,0x1423b1750,2,"Scaleform::ListAllocBase<Scaleform::Render::FenceImpl,127,Scaleform::AllocatorLH_POD<Scaleform::Render::FenceImpl,2>>::allocate(void)"
-32486,0x145c0bc08,0x143887868,2,BSTreadTransfInterpolator
+32486,0x145c0bc08,0x145c64518,3,BSTreadTransfInterpolator
 32487,0x1424e3cb0,0x14256dd80,4,DynamicNavmesh::BuildTask::~BuildTask(void)
 32493,0x1408412d0,0x140832270,2,WorldCameraMode::SwitchWorldToLOD(void)
 32494,0x141048080,0x1410c9d90,4,"BSTScatterTableBase<BSTScatterTableTraits<BGSObjectInstance,uint,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BGSObjectInstance>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSObjectInstance,uint,BSTScatterTableDefaultKVStorage>>,8>>::ForEachImpl<BSTHashMapBase<BSTHashMapTraits<BGSObjectInstance,uint,BSTDefaultScatterTable<BGSObjectInstance,uint>>>::CopyKV<BSTHashMapTraits<BGSObjectInstance,uint,BSTDefaultScatterTable<BGSObjectInstance,uint>>>>(BSTHashMapBase<BSTHashMapTraits<BGSObjectInstance,uint,BSTDefaultScatterTable<BGSObjectInstance,uint>>>::CopyKV<BSTHashMapTraits<BGSObjectInstance,uint,BSTDefaultScatterTable<BGSObjectInstance,uint>>>&)"
@@ -3473,7 +3473,7 @@ id,fo4,vr,status,name
 55583,0x1417a6440,0x141829080,4,"hknpAtomSolverFunctions::solveDeformableLinConstraintNpStub<`anonymous_namespace'::hknpVelocityAccumulator,hkpSolverInfo,hknpAtomSolverStep>(hkpSolverInfo&,hknpAtomSolverStep&,hknpDeformableLinSchema&,`anonymous_namespace'::hknpVelocityAccumulator*,`anonymous_namespace'::hknpVelocityAccumulator*,hkpSolverElemTemp*)"
 55593,0x141318370,0x14139d180,2,"BSTScatterTableBase<BSTScatterTableTraits<BSFixedString,BSTSmartPointer<`anonymous_namespace'::CustomEventTargets,BSTSmartPointerIntrusiveRefCount>,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BSFixedString,BSTSmartPointer<`anonymous_namespace'::CustomEventTargets,BSTSmartPointerIntrusiveRefCount>,BSTScatterTableDefaultKVStorage>>,8>>::BSTScatterTableBase<BSTScatterTableTraits<BSFixedString,BSTSmartPointer<`anonymous_namespace'::CustomEventTargets,BSTSmartPointerIntrusiveRefCount>,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BSFixedString,BSTSmartPointer<`anonymous_namespace'::CustomEventTargets,BSTSmartPointerIntrusiveRefCount>,BSTScatterTableDefaultKVStorage>>,8>>(uint)"
 55602,0x1438c99b8,0x143924b08,2,DAT_1438c99b8
-55604,0x145c0a498,0x1438859c0,2,NiBooleanExtraData
+55604,0x145c0a498,0x145c62d70,3,NiBooleanExtraData
 55632,0x14072a770,0x1407189b0,4,"ConditionCheckParams::ConditionCheckParams(TESObjectREFR*,TESObjectREFR*,TESForm*)"
 55645,0x141dd6350,0x141e5ec80,4,bhkThreadMemoryRouter::~bhkThreadMemoryRouter(void)
 55648,0x14077e0b0,0x14076c380,2,"Reverse<ParentSpaceNode,BSTArrayHeapAllocator>(BSTArray<ParentSpaceNode,BSTArrayHeapAllocator>&)"
@@ -3660,7 +3660,7 @@ id,fo4,vr,status,name
 58757,0x141ca5fc0,0x141d25e50,2,BSTEventSource<BSTaskManagerTaskCycleComleteEvent>::~BSTEventSource<BSTaskManagerTaskCycleComleteEvent>(void)
 58830,0x141fb0b30,0x142039500,4,hclBufferUsageTracker::areTrianglesRead(uint)
 58831,0x142d4d8f8,0x142d8e478,3,BSTDerivedCreator_PlayerFurnitureExitHandler_IHandlerFunctor_Actor_BSFixedString___0
-58837,0x14609bea8,0x14388b888,2,BSParentVelocityModifier
+58837,0x14609bea8,0x1460f3bc8,3,BSParentVelocityModifier
 58845,0x140cd1570,0x140d1a250,4,"`anonymous_namespace'::StaticObjectCache<`anonymous_namespace'::RangeInfo,256>::FindFirstFree(void)"
 58853,0x143818c60,0x143854990,2,BSScript__NativeFunction0_BGSSoundCategory_void_
 58866,0x1403b53d0,0x14039baa0,4,TESObjectCELL::GetWaterType(void)
@@ -4387,7 +4387,7 @@ id,fo4,vr,status,name
 71156,0x140c7be70,0x140cc2b20,4,"ReferenceEffect::InitializeTransientHitEffect(ReferenceEffect*,float,bool)"
 71163,0x14609a0e8,0x1460f1df8,2,DAT_14609a0e8
 71166,0x142327a50,0x1423b1b60,4,Scaleform::Render::ColorMatrixFilter::ColorMatrixFilter(void)
-71173,0x145c0c018,0x1438881e0,2,NiPSysBoxEmitter
+71173,0x145c0c018,0x145c64928,3,NiPSysBoxEmitter
 71181,0x1426a0730,0x142688fc0,4,"bnet::_impl::Array<bnet::ElementNode,bnet::CustomArrayAllocator<bnet::ElementNode>>::clear(bnet::CustomArrayAllocator<bnet::ElementNode>&,unsigned___int64)"
 71190,0x142df2db8,0x142e34928,2,s_hkQsTransform:setMul_142df2db8
 71245,0x141b59db0,0x141bd9710,4,"BSBTreeFile::MemoryPager::AcquireRoot(void*&,unsigned___int64&,uint&)"
@@ -4582,7 +4582,7 @@ id,fo4,vr,status,name
 74113,0x14270e130,0x1426dc820,4,"BSScript::Internal::ReadableStringTable::ReadString(BSStorage&,BSFixedString&)"
 74119,0x14371bb70,0x143743d88,2,DAT_14371bb70
 74149,0x142c96d30,0x142ccc0d0,2,s_GetAngryWithPlayer:_%0.f_142c96d30
-74163,0x145c0b8a8,0x143886b88,2,NiTransformData
+74163,0x145c0b8a8,0x145c641b8,3,NiTransformData
 74182,0x1416e5da0,0x1417666d0,4,"hkMapBase<ushort,hknpBodyManager::PropertyBuffer*,hkMapOperations<ushort>>::findKey(ushort)"
 74209,0x1429038b0,0x14295cba0,4,"MultiPointTraverse::filterPoints(Umbra::KDTraverseNode<uint>&,uint)"
 74238,0x141b59640,0x141bd8fa0,4,"BSBTreeFile::PageInfoTable::AcquireInfo(BSBTreeFile::PageInfo*&,unsigned___int64,unsigned___int64&,unsigned___int64&,unsigned___int64)"
@@ -5545,7 +5545,7 @@ id,fo4,vr,status,name
 90171,0x14371c4e8,0x143744700,2,DAT_14371c4e8
 90189,0x142e003d8,0x142e41f68,3,hkServerProcessHandler_0
 90198,0x1410a93f0,0x14112b130,4,CombatThreatMap::SaveGame(BGSSaveGameBuffer*)
-90211,0x145c0c220,0x1438886e8,2,NiPSysInitialRotSpeedVarCtlr
+90211,0x145c0c220,0x145c64b30,3,NiPSysInitialRotSpeedVarCtlr
 90238,0x140196330,0x14019e3a0,2,"BSTArray<BSQueuedResourceCollection<BSResource::EntryDB<BSModelDB::DBTraits>,2>::HandleEntry,BSTSmallArrayHeapAllocator<48>>::Add(BSQueuedResourceCollection<BSResource::EntryDB<BSModelDB::DBTraits>,2>::HandleEntry&&)"
 90247,0x140b59870,0x140bd0f40,2,"BSGFxObject::make_unique_ptr<BSGFxShaderFXTarget,Scaleform::GFx::Value,char_[16]>(std::unique_ptr<BSGFxShaderFXTarget>&,Scaleform::GFx::Value&,char_(&)[16])"
 90255,0x142048de0,0x1420d1b20,2,"BSTScatterTableKernel<BSTScatterTableTraits<BSFixedString,UIMenuEntry,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BSFixedString,UIMenuEntry,BSTScatterTableDefaultKVStorage>>,8>>::NoOpFunctor(BSFixedString&,UIMenuEntry&)"
@@ -6375,7 +6375,7 @@ id,fo4,vr,status,name
 103927,0x140692570,0x140680750,4,"BSVisit::TraverseScenegraphGeometries<_lambda_8689f2c3bb318757c6a23e05d3fdd2e8_>(NiAVObject*,_lambda_8689f2c3bb318757c6a23e05d3fdd2e8_&)"
 103928,0x1438243a0,0x143860130,2,BSTEventSink_TESObjectREFRTranslationEvent_
 103939,0x141d3e150,0x141dc7d90,4,DirectX::_EncodeImage
-103960,0x145c0c100,0x143888418,2,NiPSysEmitterPlanarAngleCtlr
+103960,0x145c0c100,0x145c64a10,3,NiPSysEmitterPlanarAngleCtlr
 103974,0x142df2ea0,0x142e34a10,2,s_hkQsTransform:blendNormalize_142df2ea0
 103979,0x1427a87f0,0x142776ee0,2,"BSTScatterTableKernel<BSTScatterTableTraits<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage>>,8>>::ConstructEntry(BSTScatterTableEntry<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage>*,BSTScatterTableEntry<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage>*,BSFixedString&,BSScript::PropertyTypeInfo&)"
 103999,0x141ccffe0,0x141d51310,2,"BSTScatterTableBase<BSTScatterTableTraits<NiAVObject*,bool,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<NiAVObject*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<NiAVObject*,bool,BSTScatterTableDefaultKVStorage>>,8>>::~BSTScatterTableBase<BSTScatterTableTraits<NiAVObject*,bool,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<NiAVObject*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<NiAVObject*,bool,BSTScatterTableDefaultKVStorage>>,8>>(void)"
@@ -7527,7 +7527,7 @@ id,fo4,vr,status,name
 123043,0x142c9e19c,0x142cd35fc,2,s_CULLED_142c9e19c
 123044,0x14243d130,0x1424c7240,4,Scaleform::Render::MeshCacheListSet::EvictAll(void)
 123058,0x143877ee8,0x1438d48b0,2,PTR_DAT_143877ee8
-123076,0x145c0c308,0x143888940,2,NiPSysSphericalCollider
+123076,0x145c0c308,0x145c64c18,3,NiPSysSphericalCollider
 123089,0x1438c4e1c,0x14391ade4,2,DAT_1438c4e1c
 123092,0x142d3ea10,0x142d7bce8,3,BSTEventSink_BobbleheadCollected__Event__0
 123095,0x14008e440,0x14008f050,4,ExtraDataList::ForEachLinkedRefChild(TESObjectREFRDef::ILinkedReferenceFunctor&)
@@ -7713,7 +7713,7 @@ id,fo4,vr,status,name
 126063,0x1420703a0,0x1420fa200,4,"Scaleform::HashNode<Scaleform::GFx::AS3::Abc::MbiInd,Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::InstanceTraits::Traits>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::Abc::MbiInd>>::operator=(Scaleform::HashNode<Scaleform::GFx::AS3::Abc::MbiInd,Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::InstanceTraits::Traits>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::Abc::MbiInd>>::NodeRef&)"
 126085,0x142280350,0x14230a460,4,"Scaleform::Render::Text::StyledText::SetParagraphFormat(Scaleform::Render::Text::ParagraphFormat&,unsigned___int64,unsigned___int64)"
 126091,0x1405dd970,0x1405c8430,4,TESQuest::GetAllMatchingInfosFunctor::operator()(TESTopic*)
-126128,0x145c0bb98,0x143887760,2,NiUVData
+126128,0x145c0bb98,0x145c644a8,3,NiUVData
 126174,0x143056228,0x14308c008,3,bnet__UgcListNotificationRequest_0
 126258,0x14383bd0c,0x143877b6c,2,DAT_14383bd0c
 126263,0x14372d328,0x143755578,2,DAT_14372d328
@@ -8020,7 +8020,7 @@ id,fo4,vr,status,name
 131658,0x1421b5860,0x14223f970,2,Scaleform::LongFormatter::LongFormatter(uint)
 131663,0x14103efd0,0x1410c0ce0,4,CombatInventory::CalculateMaximumDPS(Actor*)
 131676,0x141d7b0d0,0x141e037f0,2,"BSTArray<BSTArray<NiPointer<bhkNPCollisionObject>,BSTArrayHeapAllocator>,BSTArrayHeapAllocator>::ConstructDefaultItems(uint,uint)"
-131682,0x146721890,0x1437b2cd0,2,BSShaderProperty
+131682,0x146721890,0x146877fa0,3,BSShaderProperty
 131707,0x14379f870,0x1437db450,2,AutoRegisterFactory_BSTDerivedCreator_HitFrameHandler_IHandlerFunctor_Actor_BSFixedString___BSTCreateFactoryManager_BSFixedString_IHandlerFunctor_Actor_BSFixedString__256__
 131710,0x140aef450,0x140b0da00,4,InventoryUserUIUtils::GetIsBetterThanEquipped(InventoryUserUIInterfaceEntry&)
 131718,0x140661380,0x14064f710,4,CombatFormulas::CalculateActorAimStability(Actor&)
@@ -8361,7 +8361,7 @@ id,fo4,vr,status,name
 137209,0x142c4be10,0x142c82800,3,BGSObjectInstanceExtra_0
 137234,0x142811790,0x1427ec100,4,ShadowSceneNode::GetQueuedLight(NiLight*)
 137246,0x140577fb0,0x140562ad0,4,"BSTArray<TESQuestTarget*,BSTArrayHeapAllocator>::BSTArray<TESQuestTarget*,BSTArrayHeapAllocator>(BSTArray<TESQuestTarget*,BSScrapArrayAllocator>&)"
-137258,0x146733080,0x143927c80,2,BSClearZNode
+137258,0x146733080,0x14689b390,3,BSClearZNode
 137307,0x142de08b8,0x142e22190,2,DAT_142de08b8
 137329,0x142e341f8,0x142e78c08,3,BSWArray_0
 137330,0x141d72090,0x141dfa7b0,4,bhkWorld::AddPhysicsStepListener(bhkIWorldStepListener&)
@@ -8552,7 +8552,7 @@ id,fo4,vr,status,name
 140472,0x14371ab38,0x143742d50,2,DAT_14371ab38
 140474,0x141325b60,0x1413aa7f0,2,"BSTScatterTableKernel<BSTScatterTableTraits<BSFixedString,BSScript::Variable,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BSScript::Variable,BSTScatterTableDefaultKVStorage>>,8>>::NoOpFunctor(BSFixedString&,BSScript::Variable&)"
 140510,0x1420b55a0,0x14213f400,4,Scaleform::GFx::AS3::Tracer::IsStringType(Scaleform::GFx::AS3::Value&)
-140524,0x145c0a870,0x143710528,2,NiFloatData
+140524,0x145c0a870,0x145c63180,3,NiFloatData
 140581,0x1413b25b0,0x141437230,2,"BSScript::NativeFunction0<BGSRefAlias,TESObjectREFR*>::NativeFunction0<BGSRefAlias,TESObjectREFR*>(char*,char*,TESObjectREFR*_(*)(BSScript::IVirtualMachine*,uint,BGSRefAlias*),BSTSmartPointer<BSScript::IVirtualMachine,BSTSmartPointerIntrusiveRefCount>&)"
 140588,0x1428a1b20,0x1428d8390,4,BSInstanceGroup::Add(BSGeometry*)
 140592,0x1403f8390,0x1403e05f0,3,void TESObjectREFR::FadeCurrentDialogue()
@@ -9350,7 +9350,7 @@ id,fo4,vr,status,name
 153703,0x1428235d0,0x142808320,2,"BSVisit::TraverseScenegraphAVObjects<DoEnableWeaponBlood>(NiAVObject*,DoEnableWeaponBlood&)"
 153729,0x140bd4530,0x140beb900,2,VATSMenuPrivate::StaticUpdate(void)
 153744,0x141c359d0,0x141cb5720,4,"NiBSplineData::GetCompactedValueDegree3(float,float*,uint,NiBSplineBasisData*,uint,float,float)"
-153780,0x145c0b958,0x143886d78,2,NiBSplineData
+153780,0x145c0b958,0x145c64268,3,NiBSplineData
 153792,0x141d30590,0x141db8b60,4,"BSSkin::BoneData::Set(uint,NiBound&,NiTransform&)"
 153808,0x141d83ed0,0x141e0c620,4,"bhkPhysicsSystem::ChangeWorld(bhkWorld&,hkTransformf&)"
 153871,0x142edfea0,0x142f25f80,2,"s__BLOCKINDENT=\{0}\""_142edfea0"""
@@ -10987,7 +10987,7 @@ id,fo4,vr,status,name
 181886,0x145ad6840,0x145b38080,2,DAT_145ad6840
 181896,0x141cafb10,0x141d2f9a0,4,BSTextureStreamer::ReadState::BeginMipIteration(BSTextureStreamer::Stream&)
 181988,0x140099a60,0x14009a670,4,ExtraDataList::CreatePowerArmorExtraData(void)
-182000,0x145c0a510,0x143885ac0,2,NiParticlesData
+182000,0x145c0a510,0x145c62de8,3,NiParticlesData
 182003,0x141f4c510,0x141ff9ab0,4,hkbCustomTestGeneratorNestedTypes::~hkbCustomTestGeneratorNestedTypes(void)
 182059,0x14007f230,0x14007fe40,2,ExtraProcessMiddleLow::ExtraProcessMiddleLow(void)
 182090,0x142d223e8,0x142d57c30,2,s_LocalMapMarkers_142d223e8
@@ -11357,7 +11357,7 @@ id,fo4,vr,status,name
 188526,0x142d5e6c8,0x142d9f2c8,3,BSTDerivedCreator_CombatInventoryItemMagicT_CombatInventoryItemMagic_CombatMagicCasterStagger__CombatObjectBase__0
 188574,0x143767f80,0x1437927b0,3,BSTSingletonSDMOpStaticBuffer_BSTGlobalEvent__EventSource_DoBeforeNewOrLoadCompletedEvent__
 188610,0x14067d3d0,0x14066b590,2,NiPointer<BSFaceGenNiNode>::operator=(BSFaceGenNiNode*)
-188616,0x1458def58,0x1437018f8,2,BSSplatterExtraData
+188616,0x1458def58,0x145940e48,3,BSSplatterExtraData
 188618,0x141365b90,0x1413ea7a0,2,"GameScript::`anonymous_namespace'::StoryEventArguments<GameScript::`anonymous_namespace'::RefStoryEventArgConverter,GameScript::A0x72564e18::RefStoryEventArgConverter,GameScript::A0x72564e18::LocationStoryEventArgConverter,GameScript::A0x72564e18::EmptyStoryEventArgConverter,GameScript::A0x72564e18::EmptyStoryEventArgConverter,GameScript::A0x72564e18::EmptyStoryEventArgConverter>::StoryEventArguments<GameScript::`anonymous_namespace'::RefStoryEventArgConverter,GameScript::A0x72564e18::RefStoryEventArgConverter,GameScript::A0x72564e18::LocationStoryEventArgConverter,GameScript::A0x72564e18::EmptyStoryEventArgConverter,GameScript::A0x72564e18::EmptyStoryEventArgConverter,GameScript::A0x72564e18::EmptyStoryEventArgConverter>(BGSStoryEvent&,BSScript::IVirtualMachine&,char*,char*,char*,char*,char*,char*)"
 188656,0x142cd5d28,0x142d0a0b8,2,s_Effects\BloodSpray.nif_142cd5d28
 188657,0x14273fd10,0x14270e400,4,BSScript::Internal::VirtualMachine::ProcessResetQueue(float)
@@ -12224,7 +12224,7 @@ id,fo4,vr,status,name
 202667,0x14291ebf0,0x142978900,4,"Umbra::intersect(Umbra::AABB&,Umbra::Quad&)"
 202680,0x142d4bed8,0x142d8ca58,3,RecoilStopHandler_0
 202685,0x142972530,0x1429973a0,4,NiString::Length(void)
-202693,0x145c0c3b8,0x1438880c8,2,NiPSysFieldModifier
+202693,0x145c0c3b8,0x145c64cc8,3,NiPSysFieldModifier
 202706,0x142df4bdb,0x142e3674b,2,DAT_142df4bdb
 202717,0x142c8a428,0x142cbf758,3,TESWeather_0
 202723,0x14157db80,0x141604f90,4,hknpCompressedMeshShape::mergeCoplanarTriangles(float)
@@ -12744,7 +12744,7 @@ id,fo4,vr,status,name
 211048,0x140047b80,0x1400487d0,2,"AddUnique<BGSKeyword*,BSScrapArrayAllocator>(BSTArray<BGSKeyword*,BSScrapArrayAllocator>&,BGSKeyword*&)"
 211051,0x14371582c,0x14373d1ac,2,DAT_14371582c
 211062,0x14609a040,0x1460f1d50,2,DAT_14609a040
-211070,0x145c0bf70,0x143887fd8,2,NiPSysAirFieldAirFrictionCtlr
+211070,0x145c0bf70,0x145c64880,3,NiPSysAirFieldAirFrictionCtlr
 211088,0x140c6e9b0,0x140cb5630,4,_lambda_603a34622b7c8d68c7fc1d57fea280c7_::operator()
 211092,0x141c7c510,0x141cfc330,4,"NiPSysVortexFieldModifier::UpdateNoAttenuation(float,NiPSysData*,NiPoint3*)"
 211093,0x1411503c0,0x1411d2150,4,CombatBehaviorGroundAttack::Enter(void)
@@ -13827,7 +13827,7 @@ id,fo4,vr,status,name
 230136,0x14376fd80,0x14378a600,3,BSTEventSource_BSTValueRequestEvent_HUDPerkVaultBoySwfDisplayEvent__
 230152,0x141c89b30,0x141d09950,4,"BSBTreeFile::BPTree<BSStaticTriShapeDB::Index::Pager,BSBTreeFile::PGFSEDL<BSStaticTriShapeDB::Index::Entry,BSResource::ID,4096>,3>::CursorInsertAt(BSBTreeFile::BPTree<BSStaticTriShapeDB::Index::Pager,BSBTreeFile::PGFSEDL<BSStaticTriShapeDB::Index::Entry,BSResource::ID,4096>,3>::Cursor&,BSStaticTriShapeDB::Index::Entry&,BSStaticTriShapeDB::Index::Entry&,bool)"
 230159,0x141b20e00,0x141bacea0,2,"BSInputEnableManager::ForceUserEventEnabled(uint,bool)"
-230168,0x145c0c178,0x143888548,2,NiPSysFieldMaxDistanceCtlr
+230168,0x145c0c178,0x145c64a88,3,NiPSysFieldMaxDistanceCtlr
 230199,0x1412585a0,0x1412d9380,4,"BookMenu::SetButtonVisibility(int,int,int)"
 230211,0x142422770,0x1424ac880,2,Scaleform::Render::PNG::png_write_data
 230222,0x141f946a0,0x141f4d890,4,hknpTyremarksWheel::hknpTyremarksWheel(void)
@@ -13924,7 +13924,7 @@ id,fo4,vr,status,name
 231756,0x1404234b0,0x14040b7c0,4,"BSVisit::TraverseScenegraphAVObjects<_lambda_6f3742e5f60c0ceac496ae5bbad5d38e_>(NiAVObject*,_lambda_6f3742e5f60c0ceac496ae5bbad5d38e_&)"
 231773,0x142d4d938,0x142d8e4b8,3,AutoRegisterCreator_PlayerFurnitureExitHandler_BSTCreateFactoryManager_BSFixedString_IHandlerFunctor_Actor_BSFixedString__256___0
 231774,0x14115f680,0x1411e1430,4,CombatBehaviorContextMagic::CheckDualCastSpells(void)
-231778,0x14609bee8,0x14388b908,2,BSMultiBoundCapsule
+231778,0x14609bee8,0x1460f3c08,3,BSMultiBoundCapsule
 231789,0x145b59780,0x145bba100,2,DAT_145b59780
 231799,0x142057df0,0x1420e1c50,4,"Scaleform::HashSetBase<Scaleform::GFx::ASString,Scaleform::FixedSizeHash<Scaleform::GFx::ASString>,Scaleform::FixedSizeHash<Scaleform::GFx::ASString>,Scaleform::AllocatorDH<Scaleform::GFx::ASString,2>,Scaleform::HashsetCachedEntry<Scaleform::GFx::ASString,Scaleform::FixedSizeHash<Scaleform::GFx::ASString>>>::add<Scaleform::GFx::ASString>(void*,Scaleform::GFx::ASString&,unsigned___int64)"
 231828,0x141dd9cd0,0x141e62600,4,"hclConstraintStiffnessModelUtil::setStiffnessModel(hclClothInstance*,hclConstraintStiffnessModelUtil::Type,float,float)"
@@ -14014,7 +14014,7 @@ id,fo4,vr,status,name
 233153,0x142d58940,0x142d994e0,2,s_UIPerkRicochet_142d58940
 233172,0x1405dd7e0,0x1405c82a0,4,"TESQuest::GetJournalTextForInstance(BSStringT<char,-1,DynamicMemoryManagementPol>&,uint)"
 233187,0x142c96e90,0x142ccc230,2,s_Success:_%0.f_142c96e90
-233204,0x145c0ba08,0x143887020,2,NiFloatsExtraDataController
+233204,0x145c0ba08,0x145c64318,3,NiFloatsExtraDataController
 233206,0x143816890,0x1438525c0,2,BSScript__NativeFunction4_Actor_void_BSFixedStringconst_bool_bool_bool_
 233213,0x142df27a8,0x142e34318,2,s_hkQuaternion:setSlerp_142df27a8
 233218,0x141a0b2a0,0x141a8dc10,4,"hkbInternal::hks_obj_rawequal(hkbInternal::lua_State*,hkbInternal::HksObject*,hkbInternal::HksObject*)"
@@ -14525,7 +14525,7 @@ id,fo4,vr,status,name
 242158,0x142d039b0,0x142d38170,2,s_%sQuest_'%s'_under_Node_'%s'_wai_142d039b0
 242167,0x145a077d0,0x145a68bd0,2,DAT_145a077d0
 242207,0x142c95840,0x142ccabe0,2,s_Actor_%s_is_not_in_dialogue_stat_142c95840
-242224,0x145c0a3b8,0x143885768,2,NiAVObjectPalette
+242224,0x145c0a3b8,0x145c62d08,3,NiAVObjectPalette
 242261,0x143753790,0x14377c420,3,CombatPathingGoalPolicyCharge
 242326,0x140a88b40,0x140a8a660,2,BSTEventSource<BSTValueRequestEvent<CanDisplayNextHUDObjective>>::RegisterSink(BSTEventSink<BSTValueRequestEvent<CanDisplayNextHUDObjective>>*)
 242348,0x1417c4c40,0x141847900,4,hkClassMember::getArrayMemberSize(void)
@@ -14729,7 +14729,7 @@ id,fo4,vr,status,name
 245460,0x142710580,0x1426dec70,4,"BSScript::TypeAsString(BSScript::TypeInfo&,BSFixedString&)"
 245461,0x1410b82e0,0x14113a020,4,"CombatUtilities::CalculateAccurateAttackRange(Actor&,TESObjectREFR*)"
 245463,0x14371dfc0,0x1437461d8,2,DAT_14371dfc0
-245497,0x14609bdc8,0x14388b810,2,BSBoneLODExtraData
+245497,0x14609bdc8,0x1460f3ad8,3,BSBoneLODExtraData
 245513,0x143818b80,0x1438548b0,2,BSScript__NativeFunction0_BGSScene_bool_
 245542,0x142d93d40,0x142dd5590,2,s_HasMagicEffect_called_with_inval_142d93d40
 245545,0x141416790,0x14149b8e0,4,GameScript::LoadTESObjectREFRBindingData(BSStorage&)
@@ -15346,7 +15346,7 @@ id,fo4,vr,status,name
 255918,0x143089988,0x1430a9418,3,BSImagespaceShaderBlurX7_480CS_0
 255923,0x141ca2480,0x141d22310,4,IOManager::ProcessQueue::ProcessQueue(void)
 255992,0x14030a610,0x1402f0730,4,"DoorLock::CanActorUnlockDoorLock(Actor*,TESObjectREFR*,bool&)"
-256003,0x145c0a298,0x143885800,2,BSDynamicTriShape
+256003,0x145c0a298,0x145c62bd8,3,BSDynamicTriShape
 256024,0x1413bf3f0,0x141444070,2,"GameScript::BindEnchantmentItemTypeToScript(BSTSmartPointer<BSScript::IVirtualMachine,BSTSmartPointerIntrusiveRefCount>&)"
 256035,0x142e44978,0x142e8a128,3,BSPistonController_0
 256086,0x143799b98,0x1437d5068,2,MovementPlannerAgentDirectControl
@@ -15651,7 +15651,7 @@ id,fo4,vr,status,name
 261263,0x143822860,0x14385e5e0,2,BSScript__NativeLatentFunction1_TESQuest_bool_int_
 261281,0x142c95a48,0x142ccade8,2,s_Loc_Alive_Count_>>_%.0f_142c95a48
 261296,0x143815448,0x143851178,2,BSScript__IObjectHandlePolicy
-261297,0x145c0a5c0,0x143885d78,2,NiVectorExtraData
+261297,0x145c0a5c0,0x145c62ef8,3,NiVectorExtraData
 261321,0x142e44ca0,0x142e8a460,2,s_World\hclWorld.cpp_142e44ca0
 261372,0x14384e558,0x14388a5e8,2,BSMultiStreamInstanceTriShape
 261373,0x142d22498,0x142d57ce0,2,s_CurrLocationName_142d22498
@@ -16759,7 +16759,7 @@ id,fo4,vr,status,name
 279664,0x143823c70,0x14385fa00,2,BSTEventSink_Workshop__ItemGrabbedEvent_
 279668,0x142eb4220,0x142ef9f90,2,s_parameter_142eb4220
 279695,0x141f4d9d0,0x141ffaf70,4,hkbBindable::operator=(hkbBindable&)
-279696,0x145c0b9d0,0x143886f08,2,NiBSplinePoint3Interpolator
+279696,0x145c0b9d0,0x145c642e0,3,NiBSplinePoint3Interpolator
 279742,0x141d231f0,0x141daaf30,3,"CameraStateData* BSGraphics::State::FindCameraStateData(const NiCamera* a_camera, bool a_jitter)"
 279752,0x14108e370,0x1411100b0,4,CombatState::GetContinuousDamageTaken(void)
 279779,0x141dca470,0x141e52da0,4,bhkCharRigidBodyController::AddDynamicBodyContact(hknpCharacterRigidBody::ContactPointInfo&)
@@ -16900,7 +16900,7 @@ id,fo4,vr,status,name
 282354,0x143731ca8,0x143759ef8,2,PTR_DAT_143731ca8
 282389,0x143724890,0x14374caa8,2,DAT_143724890
 282445,0x14381f450,0x14385b1b0,2,BSScript__NativeFunction1_TESObjectREFR_bool_BSFixedStringconst_
-282479,0x146733300,0x14392cff0,2,BSPSysSimpleColorModifier
+282479,0x146733300,0x14689b9c0,3,BSPSysSimpleColorModifier
 282487,0x1407881e0,0x1407764b0,4,"AStarSearch<BSFastNavmeshTriLocation,void*,3>::BuildPathStart(void)"
 282510,0x1423157d0,0x14239f8e0,4,Scaleform::GFx::PlaceObject3Tag::ComputeDataSize(Scaleform::GFx::Stream*)
 282518,0x143804c20,0x143840aa8,2,DAT_143804c20
@@ -16971,7 +16971,7 @@ id,fo4,vr,status,name
 283351,0x145a681c8,0x145ac9eb8,2,DAT_145a681c8
 283363,0x140053080,0x140053cd0,4,"BGSModelMaterialSwap::SwapMaterials(NiAVObject*,BGSModelMaterialSwap*,BGSMaterialSwap*,TBO_InstanceData*,BSTextureDB::QueuedHandles*)"
 283374,0x142d56f90,0x142d97b10,3,Hazard_6
-283418,0x145c0a058,0x143884e30,2,NiStringExtraData
+283418,0x145c0a058,0x145c62998,3,NiStringExtraData
 283425,0x142ea5490,0x142eec760,2,DAT_142ea5490
 283433,0x1416e4550,0x141764e80,4,hknpBodyManager::rebuildFreeList(void)
 283436,0x14008c190,0x14008cda0,4,void ExtraDataList::SetPopOutWhenDisabledByParent(bool a_popOut)
@@ -17079,7 +17079,7 @@ id,fo4,vr,status,name
 284939,0x1430849dc,0x1430a4d7c,2,s_Color_1430849dc
 284967,0x14371bfc0,0x1437441d8,2,DAT_14371bfc0
 284996,0x141b20980,0x141baca20,2,BSInputEnableManager::UnregisterForOtherEventEnabled(BSTEventSink<OtherEventEnabledEvent>*)
-285003,0x145c0bcf8,0x1438868c8,2,NiBoolInterpController
+285003,0x145c0bcf8,0x145c64608,3,NiBoolInterpController
 285033,0x1438bde00,0x1439134e0,2,_lambda_2f5407eb96d0a1b6dc937f3276f48c32_
 285073,0x1437fc350,0x143838160,2,BSTDerivedCreator_CombatPathT_CombatSharedPathT_CombatPath__CombatPathRequestFlight_CombatPathDestinationActor__CombatObjectBase_
 285075,0x1421a41d0,0x14222e2e0,4,"Scaleform::GFx::AS3::Instances::fl::Date::applyTimeArgs(Scaleform::GFx::AS3::Value&,uint,Scaleform::GFx::AS3::Value*,Scaleform::GFx::AS3::Instances::fl::Date::TimeEntry,double)"
@@ -17288,7 +17288,7 @@ id,fo4,vr,status,name
 288589,0x14377b3a0,0x1437a9370,3,BSTGlobalEvent__EventSource_BSTValueRequestEvent_HUDCommmandModeEvent__
 288616,0x1409b5b90,0x1409a88a0,4,CombatTacticalUtilities::CanRequestSuppressiveFire(Actor*)
 288620,0x1406907f0,0x14067e9d0,4,_lambda_70f6e012904d30d2b8e2fcb1f10c839b_::operator()
-288651,0x145c0a380,0x143884fe8,2,BSDynPosData
+288651,0x145c0a380,0x145c62cd0,3,BSDynPosData
 288654,0x143760b70,0x14378b3a0,3,BSTGlobalEvent__EventSource_BSTValueRequestEvent_DirectionalHitIndicatorResultEvent__
 288693,0x1403a4560,0x14038ad50,4,"TESObjectLAND::GetColorA(int,int,NiColorA&)"
 288731,0x140ca5ed0,0x140ced380,4,"ActorUtils::ChangeAnimFlavor(Actor&,BGSKeyword*)"
@@ -17754,7 +17754,7 @@ id,fo4,vr,status,name
 296092,0x140042ca0,0x140043900,2,LEVELED_OBJECT::`vector_deleting_destructor'(uint)
 296103,0x142dfb248,0x142e3cdc8,2,s___metatable_142dfb248
 296117,0x142d9a4f0,0x142ddbd50,2,s_ShowAsHelpMessage_142d9a4f0
-296119,0x1467331e0,0x14392afd0,2,BSOrderedNode
+296119,0x1467331e0,0x14689b518,3,BSOrderedNode
 296145,0x14380b50c,0x14384722c,2,DAT_14380b50c
 296161,0x143804b00,0x143840970,2,DAT_143804b00
 296162,0x140e79a80,0x140ecde50,2,AIProcess::ClearPerks(void)
@@ -17874,7 +17874,7 @@ id,fo4,vr,status,name
 298088,0x142d785f8,0x142db9208,3,CombatBehaviorTreeNodeObjectBase_CombatBehaviorFindCover__0
 298126,0x14372e570,0x1437567c0,2,PTR_s_was_unequipped_14372e570
 298155,0x142d5ddc8,0x142d9e9c8,3,AutoRegisterCombatObject_CombatInventoryItemMagicT_CombatInventoryItemMagic_CombatMagicCasterWard___0
-298182,0x145a00e90,0x14375c2f0,2,BSFaceGenModelExtraData
+298182,0x145a00e90,0x145a620d0,3,BSFaceGenModelExtraData
 298206,0x143767680,0x143791eb0,3,BSTValueEventSink_FaderMenuDisplayState_
 298252,0x141a03310,0x141a85c80,4,"hkbInternal::lua_dump(hkbInternal::lua_State*,int_(*)(hkbInternal::lua_State*,void*,unsigned___int64,void*),void*)"
 298254,0x142d36180,0x142d72f20,2,s_CHANGE_NOTE_READ_142d36180
@@ -17909,7 +17909,7 @@ id,fo4,vr,status,name
 298631,0x142db9868,0x142dfb418,3,BSResource__EntryDB_BShkbHkxDB__DBTraits__0
 298641,0x14377cbf8,0x1437ac1e8,3,nsBarterMenu__VendorCapsTooLowCallback
 298683,0x142eb4428,0x142efa200,3,BSGFxShaderFXTarget_0
-298709,0x145c0bbd8,0x1438877f8,2,BSLookIKNote
+298709,0x145c0bbd8,0x145c644e8,3,BSLookIKNote
 298727,0x1458dfdac,0x145941cc8,2,DAT_1458dfdac
 298793,0x1421f79f0,0x142281b00,2,"Scaleform::HashSetBase<Scaleform::HashNode<Scaleform::Render::ShapeMeshProvider*,Scaleform::Ptr<Scaleform::Render::ShapeMeshProvider>,Scaleform::FixedSizeHash<Scaleform::Render::ShapeMeshProvider*>>,Scaleform::HashNode<Scaleform::Render::ShapeMeshProvider*,Scaleform::Ptr<Scaleform::Render::ShapeMeshProvider>,Scaleform::FixedSizeHash<Scaleform::Render::ShapeMeshProvider*>>::NodeHashF,Scaleform::HashNode<Scaleform::Render::ShapeMeshProvider*,Scaleform::Ptr<Scaleform::Render::ShapeMeshProvider>,Scaleform::FixedSizeHash<Scaleform::Render::ShapeMeshProvider*>>::NodeAltHashF,Scaleform::AllocatorLH<Scaleform::Render::ShapeMeshProvider*,2>,Scaleform::HashsetCachedNodeEntry<Scaleform::HashNode<Scaleform::Render::ShapeMeshProvider*,Scaleform::Ptr<Scaleform::Render::ShapeMeshProvider>,Scaleform::FixedSizeHash<Scaleform::Render::ShapeMeshProvider*>>,Scaleform::HashNode<Scaleform::Render::ShapeMeshProvider*,Scaleform::Ptr<Scaleform::Render::ShapeMeshProvider>,Scaleform::FixedSizeHash<Scaleform::Render::ShapeMeshProvider*>>::NodeHashF>>::Clear(void)"
 298802,0x14208ecc0,0x142118b20,4,"Scaleform::ConstructorCPP<Scaleform::GFx::Value>::DestructArray(Scaleform::GFx::Value*,unsigned___int64)"
@@ -18458,7 +18458,7 @@ id,fo4,vr,status,name
 307823,0x140325130,0x14030b090,4,TESBoundObject::GetBoundMax(void)
 307888,0x142dfe740,0x142e402d0,2,s_*/+-|&><=!%_142dfe740
 307893,0x1437c1ad0,0x1437fd850,2,CombatInventoryItemMagicT_CombatInventoryItemPotion_CombatMagicCasterLight_
-307901,0x145c0a588,0x143885cb8,2,NiTriShapeData
+307901,0x145c0a588,0x145c62ec0,3,NiTriShapeData
 307909,0x140d21660,0x140d6bc20,2,"BGSLoadGameBuffer::LoadFormID<Projectile,BSUntypedPointerHandle<21,5>>(BSPointerHandle<Projectile,BSUntypedPointerHandle<21,5>>&)"
 307927,0x142d905d0,0x142dd1e10,2,s_<nullptr>_142d905d0
 307961,0x140e6fb60,0x140ec3ea0,4,AIProcess::ClearFaceAnimationData(void)
@@ -18892,7 +18892,7 @@ id,fo4,vr,status,name
 314520,0x1422bf0d0,0x1423491e0,4,Scaleform::GFx::AS3::VectorBase<Scaleform::GFx::AS3::Value>::Append(Scaleform::GFx::AS3::VectorBase<Scaleform::GFx::AS3::Value>&)
 314529,0x1437ae520,0x1437ea100,2,AutoRegisterFactory_BSTDerivedCreator_PairedAttackDialogueHandler_IHandlerFunctor_Actor_BSFixedString___BSTCreateFactoryManager_BSFixedString_IHandlerFunctor_Actor_BSFixedString__256__
 314541,0x1438b64f8,0x1436faee8,2,std___Ref_count_base
-314544,0x146723128,0x143706e48,2,BSShaderMaterialExtraData
+314544,0x146723128,0x146885b80,3,BSShaderMaterialExtraData
 314554,0x140d0e0b0,0x140d58670,2,"BSTScatterTableBase<BSTScatterTableTraits<uint,uint,BSTScatterTableDefaultKVStorage,AppResourceCaching::Internal::HPol<uint>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<uint,uint,BSTScatterTableDefaultKVStorage>>,8>>::~BSTScatterTableBase<BSTScatterTableTraits<uint,uint,BSTScatterTableDefaultKVStorage,AppResourceCaching::Internal::HPol<uint>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<uint,uint,BSTScatterTableDefaultKVStorage>>,8>>(void)"
 314586,0x14309b9b4,0x1430bd85c,2,DAT_14309b9b4
 314618,0x1409ce4e0,0x1409c10d0,4,"PowerArmor::AddRemoveBatteryMod(Actor&,bool)"
@@ -19605,7 +19605,7 @@ id,fo4,vr,status,name
 326255,0x14371bc60,0x143743e78,2,DAT_14371bc60
 326261,0x142dac210,0x142dedad0,2,s_GetHeight_142dac210
 326268,0x1405dd770,0x1405c8230,4,"TESQuest::GetCurrentJournalText(BSStringT<char,-1,DynamicMemoryManagementPol>&)"
-326296,0x145c0b998,0x143886ed0,2,NiBSplineCompPoint3Interpolator
+326296,0x145c0b998,0x145c642a8,3,NiBSplineCompPoint3Interpolator
 326304,0x142ea6dd0,0x142eee090,2,s_TtBSTweenerModifier_142ea6dd0
 326333,0x143809408,0x143844e38,2,DAT_143809408
 326338,0x143754d70,0x14377da00,3,CombatBehaviorTreeNodeObject_CombatBehaviorLoopFallbackSelector_NextChildSelector__
@@ -19778,7 +19778,7 @@ id,fo4,vr,status,name
 329110,0x140585610,0x140570130,2,"BSTScatterTableKernel<BSTScatterTableTraits<BGSRefAlias*,TESLevItem*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BGSRefAlias*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSRefAlias*,TESLevItem*,BSTScatterTableDefaultKVStorage>>,8>>::NoOpFunctor(BGSRefAlias*&,TESLevItem*&)"
 329124,0x14275d340,0x14272ba30,2,"BSTSmartPointer<BSScript::Stack,BSTSmartPointerIntrusiveRefCount>::operator=(BSScript::Stack*)"
 329149,0x141b1be00,0x141b9e760,4,"BSSmallBlockAllocatorUtil::UserPoolBase::UserPoolBase(BSSmallBlockAllocator*,unsigned___int64,uint)"
-329156,0x1467332c8,0x14392cee0,2,BSEffectShaderPropertyFloatController
+329156,0x1467332c8,0x14689b988,3,BSEffectShaderPropertyFloatController
 329162,0x1423764f0,0x142400600,2,"Scaleform::Render::ArrayPaged<Scaleform::Render::Tessellator::InnerQuadType,4,16>::allocPage(unsigned___int64)"
 329168,0x141a06a10,0x141a89380,4,"hkbInternal::hks::StringTable::internPinned(hkbInternal::lua_State*,char*,unsigned___int64)"
 329169,0x142d39880,0x142d76880,2,DAT_142d39880
@@ -20251,7 +20251,7 @@ id,fo4,vr,status,name
 337008,0x1423e94d0,0x1424735e0,4,Scaleform::Render::Text::LineBuffer::GlyphIterator::operator++(void)
 337010,0x1418bd380,0x14193f630,4,"hkaPose::accessBoneModelSpace(int,hkaPose::PropagateOrNot)"
 337050,0x142002680,0x142099820,4,"hkMeshVertexBufferUtil::transform(hkMeshVertexBuffer::LockedVertices::Buffer&,hkMatrix4f&,int,int)"
-337056,0x145c0bfe8,0x143888170,2,NiPSysBombModifier
+337056,0x145c0bfe8,0x145c648f8,3,NiPSysBombModifier
 337089,0x1437553c0,0x14377e050,3,CombatBehaviorTreeNodeObject_CombatBehaviorGunReload_
 337110,0x142475f20,0x142500030,4,Scaleform::Render::GlyphQueue::releaseSlot(Scaleform::Render::GlyphSlot*)
 337136,0x14203b790,0x1420c4160,4,Scaleform::Waitable::~Waitable(void)
@@ -20842,7 +20842,7 @@ id,fo4,vr,status,name
 346736,0x142ea4bc8,0x142eebe98,3,BSEventOnDeactivateModifier_0
 346807,0x143799090,0x1437d4560,2,AutoRegisterCreator_MovementHandlerAgentPlayerControlsActionTrigger_BSTCreateFactoryManager_BSFixedString_MovementAgent_64__
 346811,0x1436e49f8,0x14370b828,2,DAT_1436e49f8
-346844,0x146544210,0x1438b01a0,2,BSClothExtraData
+346844,0x146544210,0x1465a5370,3,BSClothExtraData
 346845,0x142e1c228,0x142e5f6f8,3,NiBoxCapsuleIntersector_0
 346854,0x14372af20,0x143753158,2,DAT_14372af20
 346856,0x141dada00,0x141e36300,4,BSClothUtils::BSTransformSet::TransformUnparentedBones(hkQsTransformf&)
@@ -21115,7 +21115,7 @@ id,fo4,vr,status,name
 351363,0x142dab538,0x142decdf8,2,s_FindAllReferencesWithKeyword_142dab538
 351367,0x143822f60,0x14385ece0,2,BSScript__NativeLatentFunction3_BSScript__StaticFunctionTag_BSScript__Variable_BSFixedStringconst_BSFixedStringconst_BSScript__ArrayWrapper_BSScript__Variable__
 351388,0x1410a7e90,0x141129bd0,4,CombatThreatMap::AddThreat(Projectile*)
-351390,0x146098d90,0x143700108,2,BSMultiBoundSphere
+351390,0x146098d90,0x1460f0ab0,3,BSMultiBoundSphere
 351407,0x142df1a60,0x142e335d0,2,s_hkVector4:dot3fpu_142df1a60
 351415,0x142d3d3c8,0x142d7a5e0,3,PlayerSleepWaitMovementControllerAdapter__SwitchToLoadedSetControllerFunctor_0
 351434,0x143808730,0x143844794,2,DAT_143808730
@@ -21393,7 +21393,7 @@ id,fo4,vr,status,name
 355999,0x145a5cf48,0x145abdb88,2,DAT_145a5cf48
 356014,0x1420635e0,0x1420ed440,4,"Scaleform::GFx::AS3::Stage::Stage(Scaleform::GFx::MovieDefImpl*,Scaleform::GFx::ASMovieRootBase*,Scaleform::GFx::InteractiveObject*,Scaleform::GFx::ResourceId)"
 356024,0x14009b740,0x14009c350,4,ExtraDataList::SetInteriorLODWorldSpace(TESWorldSpace*)
-356038,0x145c0c1f0,0x143888670,2,NiPSysInitialRotAngleVarCtlr
+356038,0x145c0c1f0,0x145c64b00,3,NiPSysInitialRotAngleVarCtlr
 356060,0x1437b6320,0x1437f2050,2,AutoRegisterCombatObject_CombatPathT_CombatPath_CombatPathRequestGeneric_CombatPathingGoalPolicyFindCover_CombatPathingSearchPolicyStandard__CombatPathDestinationNone__
 356113,0x142d84e20,0x142dc5bc8,2,DAT_142d84e20
 356130,0x140c54400,0x140c9b230,4,ActorMagicCaster::ReAddLight(ShadowSceneNode&)
@@ -21476,7 +21476,7 @@ id,fo4,vr,status,name
 357604,0x142ec3af8,0x142f09bb8,2,DAT_142ec3af8
 357620,0x14371e158,0x143746370,2,DAT_14371e158
 357628,0x142dae708,0x142deffc8,3,BSScript__NativeFunction3_TESObjectREFR_bool_BSFixedStringconst_bool_float__0
-357655,0x14609bf60,0x14388ba60,2,BSDistantObjectInstanceDataBlock
+357655,0x14609bf60,0x1460f3c80,3,BSDistantObjectInstanceDataBlock
 357670,0x1424318a0,0x1424bb9b0,4,Scaleform::Render::GlyphCache::GlyphCache(Scaleform::MemoryHeap*)
 357706,0x142e9beb0,0x142ee1620,2,s_TtBuild_dual_quaternions_142e9beb0
 357722,0x1428a5140,0x1428dd580,4,"Umbra::TomeLoader::load(Umbra::InputStream&,Umbra::Allocator*)"
@@ -21573,7 +21573,7 @@ id,fo4,vr,status,name
 358985,0x145a69bf0,0x145acb980,2,DAT_145a69bf0
 359027,0x142eb42d0,0x142efa040,2,s_readwrite_142eb42d0
 359045,0x1438cafa0,0x143925518,3,SettingT<INISettingCollection> uiShadowFilter:Display
-359052,0x145c0ba80,0x143887328,2,NiLightRadiusController
+359052,0x145c0ba80,0x145c64390,3,NiLightRadiusController
 359068,0x142df2820,0x142e34390,2,s_hkQuaternion:hasValidAxis_142df2820
 359078,0x1437b5bb0,0x1437f18e0,2,AutoRegisterCombatObject_CombatMantlePathController_
 359079,0x1416318e0,0x1416b92a0,2,"BSTScatterTableDefaultKVStorage<BSFixedString,BShkbUtils::SavedTweenerModifierData>::BSTScatterTableDefaultKVStorage<BSFixedString,BShkbUtils::SavedTweenerModifierData>(BSFixedString&,BShkbUtils::SavedTweenerModifierData&)"
@@ -22129,7 +22129,7 @@ id,fo4,vr,status,name
 368219,0x1438226d0,0x14385e448,2,BSScript__NativeFunction0_TESQuest_void_
 368231,0x142d49f50,0x142d8aa38,3,IStaticAvoidNodeManager_0
 368243,0x1438c9950,0x1439247c0,2,ImageSpaceEffectScalableAmbientObscuranceCS
-368248,0x145c0a430,0x143885bf8,2,NiSkinInstance
+368248,0x145c0a430,0x145c62e78,3,NiSkinInstance
 368277,0x1404b9a00,0x1404a2a70,2,"ArrayQuickSortRecursive<float,ArrayQuickSortFunctor<float>,BSTArrayHeapAllocator>(BSTArray<float,BSTArrayHeapAllocator>&,ArrayQuickSortFunctor<float>&,uint,uint)"
 368285,0x142d90478,0x142dd1cb8,3,GameScript__Internal__LOSEventData_0
 368312,0x14108cdd0,0x14110eb10,2,CombatState::PerformedMeleeAttack(Actor*)
@@ -22227,7 +22227,7 @@ id,fo4,vr,status,name
 369839,0x140204400,0x140213d10,4,TerminalUtils::GetTerminalLinkKeyword(TESObjectREFR&)
 369842,0x142e00288,0x142e41e18,3,hkSignal2_hknpWorld_hknpSolverData___MemberSlot_hknpCharacterRigidBody_void_hknpCharacterRigidBody____hknpWorld_hknpSolverData___0
 369862,0x1438cb5f0,0x14392b350,2,NiTArray_ImageSpaceTexture_NiTMallocInterface_ImageSpaceTexture__
-369866,0x145c0c0d0,0x1438883a0,2,NiPSysEmitterInitialRadiusCtlr
+369866,0x145c0c0d0,0x145c649e0,3,NiPSysEmitterInitialRadiusCtlr
 369882,0x140b05de0,0x140b245c0,4,ButtonBarMenu::SetButtonHintData(ButtonHintBar&)
 369944,0x142dd8640,0x142e19ef0,3,hkIArchive_0
 369958,0x142d778e8,0x142db84f8,2,s_Cover_Attack_Selector_142d778e8
@@ -22520,7 +22520,7 @@ id,fo4,vr,status,name
 374291,0x143726c30,0x14374ee68,2,DAT_143726c30
 374327,0x143719818,0x143741a30,2,DAT_143719818
 374372,0x14141f340,0x1414a4490,2,sub_14141F340
-374413,0x142046110,0x1420cedb0,2,UI::EnumerateMenuStack<_lambda_cac9fe86b5dd6cffeb47784eba87fad1_>(_lambda_cac9fe86b5dd6cffeb47784eba87fad1_&)
+374413,0x142046110,0x1420cef40,4,UI::EnumerateMenuStack<_lambda_cac9fe86b5dd6cffeb47784eba87fad1_>(_lambda_cac9fe86b5dd6cffeb47784eba87fad1_&)
 374418,0x14385a900,0x1438b9880,2,hkcdPlanarGeometryPrimitives__Collection_28_
 374431,0x14257b460,0x1425fed90,4,"std::_Tree_buy<std::pair<unsigned___int64,BSPlatform::BSAsyncRequestBase*>>::_Buynode0(void)"
 374437,0x1405b36e0,0x14059e1c0,4,TESNPC::CopyMorphAndHeadDataFromNPC(TESNPC*)
@@ -22612,7 +22612,7 @@ id,fo4,vr,status,name
 375721,0x1436d0ee0,0x1436f7070,3,ExtraCellAcousticSpace
 375723,0x145a6bcbc,0x145ace36c,2,DAT_145a6bcbc
 375757,0x140ac7d40,0x140ad8ab0,4,BSTCachedCalculation<_lambda_98a736aebfb36c54043e15929df2e8a7_>::operator()(void)
-375813,0x146733290,0x14392ce50,2,BSLightingShaderPropertyColorController
+375813,0x146733290,0x14689b950,3,BSLightingShaderPropertyColorController
 375818,0x142ce5f08,0x142d1a248,2,s_You_lack_the_requirements_to_bui_142ce5f08
 375831,0x140c69b80,0x140cb07f0,2,"BSPointerHandleManagerInterface<Projectile,HandleManager>::GetSmartPointer(BSPointerHandle<Projectile,BSUntypedPointerHandle<21,5>>&,NiPointer<Projectile>&)"
 375836,0x1437b1270,0x1437ece80,2,ResponseDefinitionMissPolicy_BSTSmartPointer_BSResponse_BSFixedString_Actor_BSFixedString_DoNothingUnhandledPolicy__BSTSmartPointerIntrusiveRefCount__BSFixedString_
@@ -23297,7 +23297,7 @@ id,fo4,vr,status,name
 387337,0x142c4f518,0x142c85ef8,2,s_Ingredient_142c4f518
 387378,0x142dfe7f0,0x142e40380,2,DAT_142dfe7f0
 387384,0x142c95ac0,0x142ccae60,2,s_%s_is_not_flying_142c95ac0
-387400,0x145c0a638,0x143885de0,2,NiAdditionalGeometryData
+387400,0x145c0a638,0x145c62f78,3,NiAdditionalGeometryData
 387423,0x1428aed00,0x1428e7160,4,Umbra::IndexList::getSize(void)
 387425,0x14072a910,0x140718b50,4,ConditionCheckParams::ClearExtraForms(void)
 387464,0x1437fac90,0x143836aa0,2,AutoRegisterCombatObject_CombatPathT_CombatPath_CombatPathRequestFlight_CombatPathDestinationRef__
@@ -23386,7 +23386,7 @@ id,fo4,vr,status,name
 388940,0x140c7c130,0x140cc2de0,4,ReferenceEffect::GetTargetActor(void)
 388952,0x141b20f60,0x141bad000,2,BSInputEnableManager::StartSaveLoad(void)
 388959,0x142809720,0x1427dfd50,2,"BSPreCulledObjects::AddVisibilityCallBackForObj(NiAVObject*,BSTTuple<void_(*)(void*,bool),void*>&)"
-388963,0x145c0c2d8,0x1438888d0,2,NiPSysSpawnModifier
+388963,0x145c0c2d8,0x145c64be8,3,NiPSysSpawnModifier
 388976,0x140d23300,0x140d6d8c0,2,"AIProcess::ForEachEquippedItem<_lambda_24ea6ca675f1b74eb662e35cc0ab39ee_>(uchar,_lambda_24ea6ca675f1b74eb662e35cc0ab39ee_&)"
 388984,0x142d3e9e0,0x142d7bcb8,3,BSTEventSink_SandmanKill__Event__0
 388987,0x1403b38d0,0x140399fa0,4,TESObjectCELL::GetActorInLockList(Actor&)
@@ -23541,7 +23541,7 @@ id,fo4,vr,status,name
 391980,0x141acceb0,0x141b4f830,2,BSAudioManager::GetListenerPosition(void)
 391999,0x140ff46a0,0x141076370,4,"CombatProjectileAimController::CalculateAimOffset(Actor*,NiPoint3&,ACTOR_LOS_LOCATION)"
 392000,0x1423275a0,0x1423b16b0,2,"Scaleform::ListAllocBase<Scaleform::Render::FenceFrame,127,Scaleform::AllocatorLH<Scaleform::Render::FenceFrame,2>>::allocate(void)"
-392009,0x145c0bb68,0x1438876d8,2,NiSequenceStreamHelper
+392009,0x145c0bb68,0x145c64478,3,NiSequenceStreamHelper
 392016,0x140841230,0x1408321d0,4,WorldCameraMode::DetermineMapWorld(void)
 392080,0x141b59900,0x141bd9260,4,BSBTreeFile::PageInfoTable::ReleaseInfo(BSBTreeFile::PageInfo*&)
 392081,0x141834560,0x1418b7740,4,hkGeometryUtils::Node::Node(uint)
@@ -23842,7 +23842,7 @@ id,fo4,vr,status,name
 397109,0x14609c8bc,0x1460f3cc0,2,DAT_14609c8bc
 397113,0x142dfbf98,0x142e3db18,2,s__in_main_chunk_142dfbf98
 397134,0x141c24a40,0x141ca4790,4,"NiBlendTransformInterpolator::BlendValues(float,NiObjectNET*,NiQuatTransform&)"
-397135,0x1458e29f0,0x143706ed0,2,BSDismembermentLimbExtraData
+397135,0x1458e29f0,0x145944520,3,BSDismembermentLimbExtraData
 397167,0x142d8de28,0x142dcf658,3,BSScript__NativeFunction1_BGSSoundCategorySnapshot_void_float__0
 397172,0x140e7a7d0,0x140eceb90,4,"AIProcess::SetWeaponBonesCulled(Actor&,bool,WEAPON_CULL_TYPE)"
 397208,0x141f2f5b0,0x141fdcb90,4,hkcdPlanarSolid::computeMaxDepth(void)
@@ -24283,7 +24283,7 @@ id,fo4,vr,status,name
 404262,0x142ec3ac0,0x142f09b80,2,DAT_142ec3ac0
 404278,0x1423eb340,0x142475450,4,"Scaleform::Render::Text::LoadTextFieldParamFromTextFilter(Scaleform::Render::TextFieldParam&,Scaleform::Render::Text::TextFilter&)"
 404303,0x142d4d978,0x142d8e4f8,3,BSTDerivedCreator_KillActorHandler_IHandlerFunctor_Actor_BSFixedString___0
-404311,0x14609bf28,0x14388b9c8,2,BSLagBoneController
+404311,0x14609bf28,0x1460f3c48,3,BSLagBoneController
 404327,0x1424e5f00,0x14256ffd0,4,BSNavmeshInfo::RemoveAdjacentDynamicMesh(uint)
 404352,0x14008ff90,0x140090ba0,4,"ExtraDataList::SetSpawnContainer(BSPointerHandle<TESObjectREFR,BSUntypedPointerHandle<21,5>>)"
 404380,0x1437aab70,0x1437e6750,2,AutoRegisterCreator_RelaxedStateChangeHandler_BSTCreateFactoryManager_BSFixedString_IHandlerFunctor_Actor_BSFixedString__256__
@@ -25838,7 +25838,7 @@ id,fo4,vr,status,name
 430025,0x141597f70,0x14161f380,4,"hkcdSimdTree::closestFromAabb<hknpCompressedMeshShapeInternals::GetClosestPointsToConvexQueryUnscaled>(hkAabb&,hkSimdFloat32&,hknpCompressedMeshShapeInternals::GetClosestPointsToConvexQueryUnscaled&,uint)"
 430037,0x143824218,0x14385ffa8,2,BSTEventSink_TESLockChangedEvent_
 430040,0x14243cda0,0x1424c6eb0,4,"Scaleform::Render::MeshCacheItem::Destroy(Scaleform::Render::MeshBase*,bool)"
-430062,0x14609a048,0x14388abb0,2,BSBound
+430062,0x14609a048,0x1460f1d58,3,BSBound
 430063,0x1429720f0,0x142996f60,4,"NiCompUtility::DecompressFloatArray(short*,uint,float,float,float*,uint)"
 430089,0x142d3e680,0x142d7b958,3,BSTEventSink_ObjectiveState__Event__0
 430106,0x142d37c74,0x142d7499c,2,s_modded_142d37c74
@@ -26156,7 +26156,7 @@ id,fo4,vr,status,name
 435374,0x141b81c80,0x141c01090,4,"BSResource::`anonymous_namespace'::LocationTree::DoGetInfo(char*,BSResource::Info&,BSResource::Location*&)"
 435378,0x142e00458,0x142e41fe8,3,hkServerProcessHandler_2
 435390,0x141a6c890,0x141aef200,4,"hknpCharacterProxy::checkSupportWithCollector(hkVector4f&,hknpCharacterSurfaceInfo&,hknpAllHitsCollector&)"
-435397,0x145c0c2a0,0x143888860,2,NiPSysResetOnLoopCtlr
+435397,0x145c0c2a0,0x145c64bb0,3,NiPSysResetOnLoopCtlr
 435403,0x140dd7a10,0x140e28940,2,"AIProcess::ForEachEquippedItem<_lambda_b8a506a962b747d6e36db58917977c9a_>(uchar,_lambda_b8a506a962b747d6e36db58917977c9a_&)"
 435412,0x142df3040,0x142e34bb0,2,s_Translation:_%f_%f_%f_Rotation:_%_142df3040
 435429,0x141cd0180,0x141d51600,4,CullingJob::BatchCull::~BatchCull(void)
@@ -26712,7 +26712,7 @@ id,fo4,vr,status,name
 444469,0x14307cf28,0x14309d108,2,s_Error_reading_variable's_initial_14307cf28
 444482,0x1409b6460,0x1409a9170,4,"CombatTacticalUtilities::CheckPartner(Actor&,Actor&,CombatFlagsT<int>)"
 444504,0x14009a1a0,0x14009adb0,4,"ExtraDataList::GetWaterCurrentActionArray(bool,uint)"
-444506,0x146098d20,0x14388a5e8,2,BSMultiStreamInstanceTriShape
+444506,0x146098d20,0x1460f0a40,3,BSMultiStreamInstanceTriShape
 444517,0x142ce9a18,0x142d1dd58,3,BShkNonTransformController_0
 444523,0x1421092c0,0x142193120,4,"Scaleform::GFx::MovieImpl::SetDragStateTopmostEntity(uint,Scaleform::GFx::InteractiveObject*)"
 444592,0x140ca67a0,0x140cedc50,4,"ActorUtils::ApplyActorRotation(NiPoint3&,NiPoint3&)"
@@ -26897,7 +26897,7 @@ id,fo4,vr,status,name
 447507,0x14371a7a8,0x1437429c0,2,DAT_14371a7a8
 447531,0x142dfe698,0x142e40228,2,s_Listening_on_host_[_142dfe698
 447535,0x14306f3a0,0x143092940,3,bnet__CallbackBind_bnet__Callback_bnet__UniquePtr_bnet__FileChunk__bnet__HttpResponseInfo__bnet__LegalDocument__0
-447554,0x145c0a4e0,0x143885a68,2,NiFloatsExtraData
+447554,0x145c0a4e0,0x145c62db8,3,NiFloatsExtraData
 447617,0x14007f200,0x14007fe10,2,ExtraRegionList::ExtraRegionList(TESRegionList*)
 447627,0x140a42740,0x140a460f0,2,BSTValueEventSource<CanDisplayNextHUDMessage>::~BSTValueEventSource<CanDisplayNextHUDMessage>(void)
 447668,0x1421955a0,0x14221f6b0,4,Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript::InitUserDefinedClassTraits(void)
@@ -27463,7 +27463,7 @@ id,fo4,vr,status,name
 456565,0x142c4dd70,0x142c84760,2,s_Summon_Creature_142c4dd70
 456602,0x143821130,0x14385ce90,2,BSScript__NativeFunction1_TESObjectREFR_void_TESForm_
 456620,0x141bd21b0,0x141c4d6a0,4,NiFogProperty::NiFogProperty(void)
-456629,0x145c08e90,0x1436f3cb0,2,NiExtraData
+456629,0x145c08e90,0x145c617d0,3,NiExtraData
 456671,0x1419fb310,0x141a7dc80,4,"hkbLuaBase::accessHandleEvent(hkbInternal::lua_State*,hkbLuaBase::LuaOptions*)"
 456700,0x142d20d68,0x142d56298,3,std___Func_impl_std___Callable_fun_void_const__BSPlatform__BNetResult_unsigned__int64_BSPlatform__BSUserContentconst__0__std__allocator_std___Func_class_void_BSPlatform__BNetResult_unsigned__int64_BSPlatform__BSUserContentconst_std___Nil_std___Nil_std___Nil_std___Nil___void_BSPlatform__BNetResult_unsigned__int64_BSPlatform__BSUserContentconst_std___Nil_std___Nil_std___Nil_std___Nil__0
 456705,0x145ad9270,0x145b3aa20,2,DAT_145ad9270
@@ -27524,7 +27524,7 @@ id,fo4,vr,status,name
 457510,0x142cf7f18,0x142d2c5d8,3,BSTDerivedCreator_BGSProcedurePursue_IProcedure__0
 457530,0x142971eb0,0x142996d20,2,NiCollisionObject::NiCollisionObject(void)
 457539,0x1401a3260,0x1401ab2c0,4,hkReferencedObject::setMemorySizeAndFlags(int)
-457543,0x145c0bd38,0x1438874d0,2,NiFloatController
+457543,0x145c0bd38,0x145c64648,3,NiFloatController
 457553,0x1410481b0,0x1410c9ec0,4,"BSTScatterTableBase<BSTScatterTableTraits<BGSObjectInstance,uint,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BGSObjectInstance>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSObjectInstance,uint,BSTScatterTableDefaultKVStorage>>,8>>::ForEachImpl<_lambda_e5e79c0612f9fdb6483665cf8b1c3795_>(_lambda_e5e79c0612f9fdb6483665cf8b1c3795_&)"
 457562,0x1409fda70,0x1409fce60,4,PipboyCompanionService::CreateCommand(Json::Value&)
 457570,0x142c89da8,0x142cbf0c8,3,TESObjectREFRSync__REFRSyncController_0
@@ -27851,7 +27851,7 @@ id,fo4,vr,status,name
 462816,0x140047c70,0x1400488c0,2,"BSTScatterTableKernel<BSTScatterTableTraits<BGSAttachParentArray*,BSTArray<BSTTuple<BGSKeyword*,uint>,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BGSAttachParentArray*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSAttachParentArray*,BSTArray<BSTTuple<BGSKeyword*,uint>,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::ConditionalRemoveAt<BSTScatterTableKernel<BSTScatterTableTraits<BGSAttachParentArray*,BSTArray<BSTTuple<BGSKeyword*,uint>,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BGSAttachParentArray*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSAttachParentArray*,BSTArray<BSTTuple<BGSKeyword*,uint>,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::AlwaysMatchFunctor>(BSTScatterTableEntry<BGSAttachParentArray*,BSTArray<BSTTuple<BGSKeyword*,uint>,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>*,uint,BGSAttachParentArray*&,BSTScatterTableKernel<BSTScatterTableTraits<BGSAttachParentArray*,BSTArray<BSTTuple<BGSKeyword*,uint>,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BGSAttachParentArray*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSAttachParentArray*,BSTArray<BSTTuple<BGSKeyword*,uint>,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::AlwaysMatchFunctor&)"
 462835,0x14609a130,0x1460f1e40,2,DAT_14609a130
 462845,0x142273400,0x1422fd510,4,Scaleform::GFx::InteractiveObject::ModifyOptimizedPlayListLocal<Scaleform::GFx::Button>(void)
-462849,0x145c0c060,0x143888280,2,NiPSysDragFieldModifier
+462849,0x145c0c060,0x145c64970,3,NiPSysDragFieldModifier
 462851,0x1405d0a20,0x1405bb4e0,2,"BSTScatterTableKernel<BSTScatterTableTraits<uint,float,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<uint>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<uint,float,BSTScatterTableDefaultKVStorage>>,8>>::NoOpFunctor(uint&,float&)"
 462873,0x141b138d0,0x141b96250,4,BSTimer::Update(uint)
 462882,0x1438be168,0x143913848,2,BSScript__SimpleAllocMemoryPagePolicy
@@ -28048,7 +28048,7 @@ id,fo4,vr,status,name
 465913,0x14371bbb8,0x143743dd0,2,DAT_14371bbb8
 465932,0x142eb4140,0x142ef9eb8,2,s_Vector.<_142eb4140
 465962,0x1400ee780,0x1400eeb80,4,"BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>::Force(BSResource::RHandleType<BSResource::Entry<BGSCombinedCellGeometryDB::ModelDB::DBTraits::StorageType,BSResource::EntryDBTraits<BGSCombinedCellGeometryDB::ModelDB::DBTraits,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>::CArgs>,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>&)"
-465963,0x145c0b8f0,0x143886c38,2,NiBlendPoint3Interpolator
+465963,0x145c0b8f0,0x145c64200,3,NiBlendPoint3Interpolator
 465982,0x1402fe850,0x1402e4620,3,"void BGSStaticCollection::BuildCreatedNIFName(const TESForm* a_form, char* a_buffer, std::uint32_t a_size)"
 465988,0x1407e0260,0x1407ce7e0,4,"TESWaterSystem::DisableWaterSystem(bool,bool)"
 465990,0x142e45fd0,0x142e8b790,2,s_Did_not_get_the_cloth_instance's_142e45fd0
@@ -28677,7 +28677,7 @@ id,fo4,vr,status,name
 476760,0x140a258c0,0x140a29240,4,HUDCrosshair::FXCrosshairBase::~FXCrosshairBase(void)
 476824,0x141b81920,0x141c00d30,4,"BSResource::`anonymous_namespace'::LocationTree::DoCreateStream(char*,BSTSmartPointer<BSResource::Stream,BSTSmartPointerIntrusiveRefCount>&,BSResource::Location*&,bool,BSResource::LocationTraverser*)"
 476830,0x142e000f8,0x142e41c88,2,s_StApplySurf_142e000f8
-476844,0x14609a010,0x14388ab20,2,BSSubIndexTriShape
+476844,0x14609a010,0x1460f1d20,3,BSSubIndexTriShape
 476856,0x145c0bf40,0x145c64850,2,NiMeshPSysData
 476858,0x143816dc8,0x143852af8,2,BSScript__NativeFunction0_Actor_int_
 476859,0x142cead08,0x142d1f058,3,BSFaceGenModelExtraData_0
@@ -28950,6 +28950,7 @@ id,fo4,vr,status,name
 481264,0x145a67530,0x145ac96c0,2,DAT_145a67530
 481329,0x141262c00,0x1412e3bc0,2,"BSTArray<`anonymous_namespace'::ConsoleMacro,BSTArrayHeapAllocator>::Remove(uint,uint)"
 481358,0x141b10c30,0x141b935b0,4,BSReadWriteLock::IsWritingThread(void)
+481368,0x142045f80,0x1420cedb0,4,FUN_142045f80
 481380,0x1436f1a40,0x143719280,3,std___Func_base_void_Interface3D__Renderer_std___Nil_std___Nil_std___Nil_std___Nil_std___Nil_std___Nil_
 481406,0x142d21298,0x142d56a08,3,PauseMenu_0
 481416,0x1417d1060,0x141853d20,4,VariableIntArrayImplementation::_reallocateArray(void)
@@ -29497,7 +29498,7 @@ id,fo4,vr,status,name
 490989,0x1423e4050,0x14246e160,4,"Scaleform::Render::Text::SGMLParser<wchar_t>::GetNextAttributeValue(wchar_t**,unsigned___int64*)"
 491010,0x142cf2d48,0x142d27408,3,BGSTypedItem_BGSProcedureDialogueActivateExecState_IProcedureTreeExecState__0
 491043,0x1438c6088,0x14391c058,2,BSImagespaceShaderCopyStencil
-491046,0x146732cb8,0x143925cf0,2,BSDistantTreeShaderProperty
+491046,0x146732cb8,0x14689ade0,3,BSDistantTreeShaderProperty
 491057,0x142ea1fa0,0x142ee9270,2,s_TtInits_142ea1fa0
 491068,0x142d39270,0x142d76380,2,DAT_142d39270
 491083,0x1438045d8,0x143840418,2,DAT_1438045d8
@@ -29514,7 +29515,7 @@ id,fo4,vr,status,name
 491194,0x145a68d88,0x145acab58,2,DAT_145a68d88
 491202,0x140379100,0x14035f810,2,BGSLightingTemplate::GetDataFogPower(void)
 491241,0x1412c51b0,0x141349fc0,2,"BSTScatterTableBase<BSTScatterTableTraits<BSFixedStringCS,char,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedStringCS>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BSFixedStringCS,char,BSTScatterTableDefaultKVStorage>>,8>>::Rehash(void)"
-491254,0x146098ce8,0x14388a448,2,PArrayPoint
+491254,0x146098ce8,0x1460f0a08,3,PArrayPoint
 491262,0x1438ca138,0x14392a250,2,BSEffectShader
 491276,0x141047090,0x1410c8da0,4,"BSTScatterTableKernel<BSTScatterTableTraits<BGSObjectInstance,BGSObjectInstance,BSTSetKeyValuePolicy,BSTScatterTableDefaultHashPolicy<BGSObjectInstance>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSObjectInstance,BGSObjectInstance,BSTSetKeyValuePolicy>>,8>>::ConditionalRemoveAt<BSTScatterTableKernel<BSTScatterTableTraits<BGSObjectInstance,BGSObjectInstance,BSTSetKeyValuePolicy,BSTScatterTableDefaultHashPolicy<BGSObjectInstance>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSObjectInstance,BGSObjectInstance,BSTSetKeyValuePolicy>>,8>>::AlwaysMatchFunctor>(BSTScatterTableEntry<BGSObjectInstance,BGSObjectInstance,BSTSetKeyValuePolicy>*,uint,BGSObjectInstance&,BSTScatterTableKernel<BSTScatterTableTraits<BGSObjectInstance,BGSObjectInstance,BSTSetKeyValuePolicy,BSTScatterTableDefaultHashPolicy<BGSObjectInstance>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<BGSObjectInstance,BGSObjectInstance,BSTSetKeyValuePolicy>>,8>>::AlwaysMatchFunctor&)"
 491292,0x142d3d320,0x142d7a538,3,BSTEventSink_TESWaitStopEvent__0
@@ -29808,7 +29809,7 @@ id,fo4,vr,status,name
 495894,0x141700e70,0x1417817b0,4,"hkbRagdollDriver::extractRagdollPoseInternal(hkbContext&,hkbGeneratorOutput&,float,float,bool,bool,int,int,int)"
 495899,0x14371c410,0x143744628,2,DAT_14371c410
 495910,0x1438243e8,0x143860178,2,BSTEventSink_TESTrapHitEvent_
-495949,0x145c0c148,0x1438884d0,2,NiPSysFieldAttenuationCtlr
+495949,0x145c0c148,0x145c64a58,3,NiPSysFieldAttenuationCtlr
 495961,0x1458e3852,0x145945482,2,DAT_1458e3852
 495987,0x143755520,0x14377e1b0,3,CombatBehaviorTreeConditionalNode_CombatBehaviorExpression_CombatBehaviorFunc1_bool___float__CombatBehaviorExpression_CombatBehaviorFunc1_float___Actor__CombatBehaviorTree__CombatBehaviorAttacker_____
 495995,0x141f94670,0x141f4d860,4,hknpTyremarkPoint::hknpTyremarkPoint(void)
@@ -29896,7 +29897,7 @@ id,fo4,vr,status,name
 497552,0x1430800c0,0x1430a03f0,2,s_Type_%s_unknown__cannot_do_an_is_1430800c0
 497591,0x141c8b7a0,0x141d0b5c0,2,"BSResource::EntryDBBase<BSResource::EntryDBTraits<BSStaticTriShapeDB::DBTraits,BSResource::EntryDB<BSStaticTriShapeDB::DBTraits>>>::PopIfSameOrBetter(uint,bool)"
 497593,0x1437c5330,0x1438010b0,2,AutoRegisterCreator_CombatInventoryItemMagicT_CombatInventoryItemPotion_CombatMagicCasterArmor__BSTCreateFactoryManager_unsignedint_CombatObjectBase_512__
-497596,0x14609beb8,0x14388b8c0,2,BSInvMarker
+497596,0x14609beb8,0x1460f3bd8,3,BSInvMarker
 497613,0x1421c0af0,0x14224ac00,4,"Scaleform::HashSetBase<Scaleform::HashNode<Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::IdentityHash<Scaleform::GFx::AS3::Instances::fl::Object*>>,Scaleform::HashNode<Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::IdentityHash<Scaleform::GFx::AS3::Instances::fl::Object*>>::NodeHashF,Scaleform::HashNode<Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::IdentityHash<Scaleform::GFx::AS3::Instances::fl::Object*>>::NodeAltHashF,Scaleform::AllocatorGH<Scaleform::GFx::AS3::Instances::fl::Object*,2>,Scaleform::HashsetNodeEntry<Scaleform::HashNode<Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::IdentityHash<Scaleform::GFx::AS3::Instances::fl::Object*>>,Scaleform::HashNode<Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::IdentityHash<Scaleform::GFx::AS3::Instances::fl::Object*>>::NodeHashF>>::add<Scaleform::HashNode<Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::IdentityHash<Scaleform::GFx::AS3::Instances::fl::Object*>>>(void*,Scaleform::HashNode<Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::GFx::AS3::Instances::fl::Object*,Scaleform::IdentityHash<Scaleform::GFx::AS3::Instances::fl::Object*>>&,unsigned___int64)"
 497644,0x140408d20,0x1403f1030,4,"TESObjectREFR::ProcessEvent(BGSInventoryListEvent::Event&,BSTEventSource<BGSInventoryListEvent::Event>*)"
 497671,0x140afa6e0,0x140b18d00,4,BarterMenu::CompleteInvestment(uint)
@@ -30796,7 +30797,7 @@ id,fo4,vr,status,name
 512770,0x142db9548,0x142dfae68,2,DAT_142db9548
 512773,0x143830f70,0x14386cdd0,2,hkgpAbstractMesh_hkgpConvexHullImpl__Edge_hkgpConvexHullImpl__Vertex_hkgpConvexHullImpl__Triangle_hkContainerHeapAllocator_
 512808,0x142dac130,0x142ded9f0,2,s_GetEncounterZone_142dac130
-512849,0x145c0b8b8,0x143886730,2,NiPosData
+512849,0x145c0b8b8,0x145c641c8,3,NiPosData
 512860,0x142df2658,0x142e3419c,2,s___index_142df2658
 512878,0x141d83e30,0x141e0c580,4,bhkPhysicsSystem::AddToWorld(void)
 512892,0x143754c90,0x14377d920,3,CombatBehaviorTreeNodeObject_CombatBehaviorChildSelector_IndexChildSelector__
@@ -30922,7 +30923,7 @@ id,fo4,vr,status,name
 515060,0x142cb2008,0x142ce60d8,3,ConcreteFormFactory_BGSAction_6__0
 515066,0x1420d18b0,0x14215b710,4,Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl_display::DisplayObject>::SetPtr(Scaleform::GFx::AS3::Instances::fl_display::DisplayObject*)
 515087,0x141490370,0x1415159a0,4,Json::Value::asDouble(void)
-515140,0x145c0c350,0x1438889f0,2,BSStripPSysData
+515140,0x145c0c350,0x145c64c60,3,BSStripPSysData
 515148,0x143762b40,0x14378d370,3,BSTSingletonSDM_BSTGlobalEvent__EventSource_ExplosiveIndicatorResultEvent__BSTSingletonSDMOpStaticBuffer_
 515154,0x142911770,0x14296aa60,4,Umbra::PortalCuller::~PortalCuller(void)
 515159,0x1438c4e64,0x14391ae20,2,DAT_1438c4e64
@@ -31985,7 +31986,7 @@ id,fo4,vr,status,name
 532060,0x1430847a4,0x1430a4b44,2,s_Z_Test_1430847a4
 532062,0x140c353f0,0x140c49890,2,PipboyQuestData::GetQuestFromInfo(uint)
 532072,0x1405eacb0,0x1405d55e0,4,TESQuest::ForEachTopicArray<TESQuest::ForEachTopicFunctor<TESQuest::ContainsDialogueOfSubtypeFunctor>>(TESQuest::ForEachTopicFunctor<TESQuest::ContainsDialogueOfSubtypeFunctor>&)
-532127,0x145c0bac0,0x1438873d0,2,NiMorphData
+532127,0x145c0bac0,0x145c643d0,3,NiMorphData
 532175,0x141bba5b0,0x141c3acf0,4,NiStream::_SDMShutdown(void)
 532215,0x145adbea0,0x145b3d280,2,DAT_145adbea0
 532262,0x140da21d0,0x140df2e80,3,BSFaceGenNiNode* Actor::GetFaceNodeSkinned()
@@ -34001,7 +34002,7 @@ id,fo4,vr,status,name
 564941,0x14058a040,0x140574b60,2,"BSTScatterTableBase<BSTScatterTableTraits<unsigned___int64,BGSRelationship*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<unsigned___int64>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<unsigned___int64,BGSRelationship*,BSTScatterTableDefaultKVStorage>>,8>>::Rehash(void)"
 564961,0x140c7ba00,0x140cc2690,4,ReferenceEffect::ReferenceEffect(void)
 564967,0x140e38070,0x140e8c340,4,AIProcess::CheckForExpiredDetectionEvent(void)
-564983,0x145c0bba8,0x1438877a8,2,BSAnimNote
+564983,0x145c0bba8,0x145c644b8,3,BSAnimNote
 564986,0x143816a30,0x143852760,2,BSScript__NativeFunction2_Actor_void_SpellItem_unsignedint_
 564992,0x142055b80,0x1420df9e0,4,"Scaleform::HashSetBase<Scaleform::HashNode<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,ulong,Scaleform::GFx::AS3::ASStringNodePtrHashFunc>,Scaleform::HashNode<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,ulong,Scaleform::GFx::AS3::ASStringNodePtrHashFunc>::NodeHashF,Scaleform::HashNode<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,ulong,Scaleform::GFx::AS3::ASStringNodePtrHashFunc>::NodeAltHashF,Scaleform::AllocatorLH<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,333>,Scaleform::HashsetNodeEntry<Scaleform::HashNode<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,ulong,Scaleform::GFx::AS3::ASStringNodePtrHashFunc>,Scaleform::HashNode<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,ulong,Scaleform::GFx::AS3::ASStringNodePtrHashFunc>::NodeHashF>>::add<Scaleform::HashNode<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,ulong,Scaleform::GFx::AS3::ASStringNodePtrHashFunc>>(void*,Scaleform::HashNode<Scaleform::Ptr<Scaleform::GFx::ASStringNode>,ulong,Scaleform::GFx::AS3::ASStringNodePtrHashFunc>&,unsigned___int64)"
 565011,0x14024a470,0x14025b4b0,2,"BSTArray<uint,BSTArrayHeapAllocator>::Remove(uint,uint)"
@@ -34524,7 +34525,7 @@ id,fo4,vr,status,name
 573988,0x141fc7ae0,0x14205ec80,4,"hkaSparseLSQMatrix<float>::Multiply(hkaMatrix<float>&,hkaMatrix<float>&,hkaMatrix<float>&)"
 574055,0x142c959e0,0x142ccad80,2,s_Trying_to_find/play_an_event_cam_142c959e0
 574061,0x1429706d0,0x142995650,4,"`anonymous_namespace'::CreateRangeT<float>(Json::Value&,Json::Value&,float,uint)"
-574076,0x145c0a558,0x143885c28,2,NiSpotLight
+574076,0x145c0a558,0x145c62e90,3,NiSpotLight
 574084,0x142ea5990,0x142eecc60,2,s_The_BSLookAtModifier_requires_th_142ea5990
 574099,0x14008c690,0x14008d2a0,4,ExtraDataList::GetAttachNodeInitialTransform(NiTransform&)
 574107,0x140a4fbd0,0x140a53540,2,nsHUDModes::QTutorialTextModesA(void)
@@ -34610,7 +34611,7 @@ id,fo4,vr,status,name
 575502,0x142c17fb8,0x142c4c8d8,2,PTR_strchr_142c17fb8
 575503,0x141029d90,0x1410abaa0,4,"CombatGroup::FindMemberNearLocation(BGSWorldLocation&,float,Actor*)"
 575530,0x141bfd160,0x141c7ceb0,4,Face
-575553,0x146542bc8,0x1436ffda8,2,BSConnectPoint__ChildOrigin
+575553,0x146542bc8,0x1465a3d28,3,BSConnectPoint__ChildOrigin
 575559,0x14308b8e8,0x1430ab378,3,BSImagespaceShaderCopyVisAlpha_2
 575576,0x1401bdf50,0x1401c5fb0,4,"BipedAnim::RemovePart(BIPOBJECT*,bool)"
 575587,0x141b8eff0,0x141c0e400,4,BSResource::ReadBuffer::Deallocate(void*)
@@ -34643,7 +34644,7 @@ id,fo4,vr,status,name
 576109,0x140b6edc0,0x140b76190,2,"ModManager::DownloadCallbackFn(BSPlatform::BNetResult,unsigned___int64,char*)"
 576114,0x14657d42c,0x1465de5fc,2,DAT_14657d42c
 576133,0x14040f290,0x1403f75a0,4,TESObjectREFR::GetWorldSpace(void)
-576136,0x146733090,0x143927ef0,2,BSFogProperty
+576136,0x146733090,0x14689b3a0,3,BSFogProperty
 576147,0x140aad310,0x140ab2d90,2,BSTValueEventSource<CurrentRadsDisplayMagnitude>::BSTValueEventSource<CurrentRadsDisplayMagnitude>(void)
 576219,0x1418e3fd0,0x141966280,4,hkUnionFind::findRootOfNode(int)
 576225,0x1430441b8,0x143084378,2,s_Development_1430441b8
@@ -35008,7 +35009,7 @@ id,fo4,vr,status,name
 582456,0x1404805d0,0x1404696f0,4,TESObjectREFR::QBoundInsideMultibound(BSMultiBound*)
 582472,0x140cdacc0,0x140d23980,4,BGSSaveLoadFileEntry::GetScreenShotsSize(void)
 582490,0x141a16dc0,0x141a99730,2,hkbInternal::hksf_ftell(hkbInternal::HksFile*)
-582508,0x145c0a110,0x143884f58,2,BSSkin__BoneData
+582508,0x145c0a110,0x145c62a50,3,BSSkin__BoneData
 582516,0x142108780,0x1421925e0,4,"Scaleform::ArrayDataBase<Scaleform::GFx::MovieImpl::IndirectTransPair,Scaleform::AllocatorLH<Scaleform::GFx::MovieImpl::IndirectTransPair,2>,Scaleform::ArrayDefaultPolicy>::ResizeNoConstruct(void*,unsigned___int64)"
 582562,0x14385b4c0,0x1438ba440,2,hkbCharacterSkinInfo
 582567,0x142c7ad68,0x142cafc78,2,s_Activator_142c7ad68
@@ -35614,7 +35615,7 @@ id,fo4,vr,status,name
 592511,0x14377c988,0x1437abf78,3,Scaleform__GFx__FunctionHandler
 592517,0x14307dc40,0x14309df00,2,s_Failed_to_write_Null_object_to_s_14307dc40
 592526,0x14371bc30,0x143743e48,2,DAT_14371bc30
-592572,0x145c0b968,0x143886da8,2,NiBSplineColorInterpolator
+592572,0x145c0b968,0x145c64278,3,NiBSplineColorInterpolator
 592573,0x1406849c0,0x140672b80,4,ExtractWrinkleDataFunctor::operator()(BSGeometry*)
 592575,0x1438167f0,0x143852520,2,BSScript__NativeFunction1_Actor_bool_BGSKeyword_
 592585,0x142df2708,0x142e34278,2,s_hkQuaternion:mul_142df2708
@@ -35818,7 +35819,7 @@ id,fo4,vr,status,name
 595570,0x142eb3a48,0x142ef97a8,2,s_flash.geom.PerspectiveProjection_142eb3a48
 595604,0x1419b7150,0x141a39a50,4,"hkbSharedEventQueue::sortDeterministically(hkPointerMap<hkbCharacter*,int,hkContainerHeapAllocator>&)"
 595612,0x1420551d0,0x1420df030,4,"Scaleform::HashSetBase<Scaleform::HashNode<Scaleform::GFx::AS3::GASRefCountBase*,Scaleform::GFx::AS3::WeakProxy*,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::GASRefCountBase*>>,Scaleform::HashNode<Scaleform::GFx::AS3::GASRefCountBase*,Scaleform::GFx::AS3::WeakProxy*,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::GASRefCountBase*>>::NodeHashF,Scaleform::HashNode<Scaleform::GFx::AS3::GASRefCountBase*,Scaleform::GFx::AS3::WeakProxy*,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::GASRefCountBase*>>::NodeAltHashF,Scaleform::AllocatorGH<Scaleform::GFx::AS3::GASRefCountBase*,2>,Scaleform::HashsetCachedNodeEntry<Scaleform::HashNode<Scaleform::GFx::AS3::GASRefCountBase*,Scaleform::GFx::AS3::WeakProxy*,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::GASRefCountBase*>>,Scaleform::HashNode<Scaleform::GFx::AS3::GASRefCountBase*,Scaleform::GFx::AS3::WeakProxy*,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::GASRefCountBase*>>::NodeHashF>>::add<Scaleform::HashNode<Scaleform::GFx::AS3::GASRefCountBase*,Scaleform::GFx::AS3::WeakProxy*,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::GASRefCountBase*>>>(void*,Scaleform::HashNode<Scaleform::GFx::AS3::GASRefCountBase*,Scaleform::GFx::AS3::WeakProxy*,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::GASRefCountBase*>>&,unsigned___int64)"
-595658,0x14385c5a8,0x1438b50c0,2,hkbTestIdSelector
+595658,0x14385c5a8,0x1438bb528,3,hkbTestIdSelector
 595707,0x14123cdf0,0x1412beba0,4,CombatAIFormulas::CalcCoverAttackStopChance(Actor*)
 595725,0x1430953a4,0x1430b4f60,2,DAT_1430953a4
 595788,0x14058d740,0x140578260,4,void BGSScene::CheckforScenePackage(Actor* a_actor)
@@ -36066,7 +36067,7 @@ id,fo4,vr,status,name
 599770,0x142e3eca8,0x142e84308,3,bhkCollisionFilter_0
 599780,0x146723300,0x146885d88,2,DAT_146723300
 599782,0x14241abc0,0x1424a4cd0,4,Scaleform::GFx::AS3::IMEManager::GetCandidateListSprite(void)
-599793,0x143855978,0x14387b040,2,bhkMemorySystem
+599793,0x143855978,0x1438b2338,3,bhkMemorySystem
 599794,0x142d298b8,0x142d5fdb0,2,s_Animate_142d298b8
 599811,0x1437f4c20,0x143830a30,2,CombatPathRequest_CombatPathingRequestMultiGoal_
 599815,0x143740588,0x143768918,2,DAT_143740588
@@ -36284,10 +36285,10 @@ id,fo4,vr,status,name
 603105,0x14270e840,0x1426dcf30,4,BSScript::Internal::WritableStringTable::Clear(void)
 603112,0x145a5cd10,0x145abd950,2,DAT_145a5cd10
 603121,0x143824258,0x14385ffe8,2,BSTEventSink_TESObjectLoadedEvent_
-603139,0x14609a088,0x14388ac38,2,BSBoneMap
+603139,0x14609a088,0x1460f1d98,3,BSBoneMap
 603143,0x141b20c40,0x141bacce0,4,"BSInputEnableManager::GetLayerFromIDAlways(uint,BSTSmartPointer<BSInputEnableLayer,BSTSmartPointerIntrusiveRefCount>&)"
 603147,0x1401a34e0,0x1401ab540,4,InventoryInterface::Handle::operator=(uint&)
-603152,0x145c0bfb8,0x143888100,2,NiPSysAirFieldSpreadCtlr
+603152,0x145c0bfb8,0x145c648c8,3,NiPSysAirFieldSpreadCtlr
 603171,0x142c8a028,0x142cbf358,3,TESWaterForm_0
 603174,0x1426f4010,0x1426c2700,4,"BSScript::ObjectTypeInfo::GetStateFunction(BSFixedString&,BSFixedString&,BSTSmartPointer<BSScript::IFunction,BSTSmartPointerIntrusiveRefCount>&,bool)"
 603209,0x14093c240,0x14092ef40,2,"CombatMathUtilities::CalculateSupport<CombatMathUtilities::Capsule,CombatMathUtilities::SweptShape<CombatMathUtilities::Point>>(CombatMathUtilities::Capsule&,CombatMathUtilities::SweptShape<CombatMathUtilities::Point>&,NiPoint3&)"
@@ -37026,7 +37027,7 @@ id,fo4,vr,status,name
 615992,0x140316780,0x1402fc770,4,TESFurniture::HandleMultiActorFurnitureFullRevert(TESObjectREFR&)
 616057,0x14078a020,0x1407782f0,4,"NavMeshSearchHide::NavMeshSearchHide(PathingRequestHide&,BSScrapArray<BSNavmeshInfo*>&,BSScrapArray<BSFastNavmeshEdgeHandle>&)"
 616059,0x142defd90,0x142e318f0,2,s_YtweldingModifier_142defd90
-616096,0x1459de7c0,0x14375b760,2,BSFaceGenAnimationData
+616096,0x1459de7c0,0x145a3fe00,3,BSFaceGenAnimationData
 616101,0x141bb7ae0,0x141c38220,3,NiObject* NiBillboardNode::CreateObject()
 616108,0x141a4edb0,0x141ad1720,4,hkbInternal::hks::StructProto::findSlot(hkbInternal::hks::InternString*)
 616130,0x140c51200,0x140c98030,4,"BSTArray<BSTSmartPointer<ActiveEffect,BSTSmartPointerIntrusiveRefCount>,BSTArrayHeapAllocator>::ForEach<`anonymous_namespace'::FindAppropriateDisplaceEffect>(`anonymous_namespace'::FindAppropriateDisplaceEffect&)"
@@ -37383,7 +37384,7 @@ id,fo4,vr,status,name
 622271,0x142c97648,0x142ccc9b8,3,ConcreteObjectFormFactory_TESGlobal_11_58_4__0
 622274,0x142701630,0x1426cfd20,2,"BSTBTreePolicy<BSFixedString,BSFixedString,BSTScrapSet<BSFixedString>::Entry,BSTObjectArenaScrapAlloc,128,0>::MoveToNode(BSTBTreePolicy<BSFixedString,BSFixedString,BSTScrapSet<BSFixedString>::Entry,BSTObjectArenaScrapAlloc,128,0>::Node*,uint,BSTBTreePolicy<BSFixedString,BSFixedString,BSTScrapSet<BSFixedString>::Entry,BSTObjectArenaScrapAlloc,128,0>::Node*,uint,uint)"
 622276,0x14609a290,0x1460f1fa0,2,DAT_14609a290
-622284,0x145c0c1c0,0x143888600,2,NiPSysGrowFadeModifier
+622284,0x145c0c1c0,0x145c64ad0,3,NiPSysGrowFadeModifier
 622287,0x14210a830,0x142194690,4,Scaleform::GFx::MovieImpl::StopDragCharacter(Scaleform::GFx::InteractiveObject*)
 622298,0x140b05ed0,0x140b246b0,4,ButtonBarMenu::HideButtons(ButtonHintBar&)
 622331,0x1403a63a0,0x14038cb90,4,TESObjectLAND::InitDistantTextureBlending(void)
@@ -37578,7 +37579,7 @@ id,fo4,vr,status,name
 625375,0x142eb42a0,0x142efa010,2,s_returnType_142eb42a0
 625376,0x14371530c,0x14373cc8c,2,DAT_14371530c
 625395,0x1438caf70,0x14392c940,2,BSParticleShader
-625401,0x145c0ba50,0x143887258,2,NiLightColorController
+625401,0x145c0ba50,0x145c64360,3,NiLightColorController
 625460,0x1418951a0,0x141917450,4,"hknpSolverUtil::allocateSolverTemps(hknpSimulationThreadContext&,hknpCsJacGridSchedulerInfo*,hknpCsAbstractJacGrid*,int,hkBlockStream<uchar>*,hkBlockStream<uchar>*)"
 625471,0x140c00320,0x140c13320,4,"BSTArray<BSTTuple<NiPointer<nsInventory3DManager::NewInventoryMenuItemLoadTask>,NiPoint3>,BSTArrayHeapAllocator>::Remove(uint,uint)"
 625486,0x142dd7fc0,0x142e19870,2,s_class_142dd7fc0
@@ -37812,7 +37813,7 @@ id,fo4,vr,status,name
 629130,0x141b8ced0,0x141c0c2e0,4,BSResource::MemoryFileLocation::MemoryFileLocation(char*)
 629137,0x14307c3b0,0x14309c610,2,s_Error_reading_debug_source_modif_14307c3b0
 629159,0x141752740,0x1417d51e0,4,"hknpMotionUtil::updateCellIdx(hknpWorld*,hknpMotion*,hknpMotionId)"
-629194,0x145c0a0d8,0x143884ee8,2,NiGeometryData
+629194,0x145c0a0d8,0x145c62a18,3,NiGeometryData
 629195,0x140e89ee0,0x140edece0,4,FUN_140e89ee0
 629206,0x141d2ed10,0x141db71c0,4,"BSVisit::TraverseScenegraphGeometries<_lambda_4716c5ec0df63c0c0027c3cea10cc820_>(NiAVObject*,_lambda_4716c5ec0df63c0c0027c3cea10cc820_&)"
 629244,0x141947ec0,0x1419ca7c0,4,"hkgpMesh::fetchPositions(hkArray<hkVector4f,hkContainerHeapAllocator>&)"
@@ -38115,7 +38116,7 @@ id,fo4,vr,status,name
 634497,0x142daac78,0x142dec538,3,BSScript__NativeLatentFunction1_TESObjectREFR_void_float__0
 634508,0x143713cbc,0x14373b57c,2,DAT_143713cbc
 634523,0x141bd3720,0x141c4ec10,4,"NiParticlesData::ReplaceSubTextureOffsets(NiColorA*,uint)"
-634536,0x145c0a400,0x143885b98,2,NiSkinPartition
+634536,0x145c0a400,0x145c62e48,3,NiSkinPartition
 634542,0x143760bf0,0x14378b420,3,BSTSingletonSDM_BSTGlobalEvent__EventSource_BSTValueRequestEvent_DirectionalHitIndicatorResultEvent___BSTSingletonSDMOpStaticBuffer_
 634565,0x142d90448,0x142dd1c88,3,GameScript__LOSEventHandler_0
 634566,0x141cce2e0,0x141d4dd30,4,BSCullingProcess::ProcessNonRecurse(NiAVObject*)
@@ -38209,7 +38210,7 @@ id,fo4,vr,status,name
 636069,0x14371c368,0x143744580,2,DAT_14371c368
 636103,0x1408a24c0,0x1408951c0,4,"CombatController::SetBehaviorTree(BSFixedString&,CombatBehaviorTree*)"
 636110,0x141d91a30,0x141e1a180,4,"`anonymous_namespace'::TGenerateCombinedShape<hkLocalArray<hknpBodyCinfo>>(hkLocalArray<hknpBodyCinfo>&,hkVector4f&)"
-636118,0x145c0c0a0,0x143888320,2,NiPSysEmitterDeclinationCtlr
+636118,0x145c0c0a0,0x145c649b0,3,NiPSysEmitterDeclinationCtlr
 636134,0x142df2e40,0x142e349b0,2,s_hkQsTransform:isApproximatelyEqu_142df2e40
 636141,0x141475890,0x1414fac00,4,"GameScript::Internal::StatsEventList::DumpEventInformationToLog(char*,char*,unsigned___int64,BSFixedString&,BSScript::ErrorLogger&)"
 636155,0x1438be1a8,0x143913888,2,DAT_1438be1a8
@@ -38543,7 +38544,7 @@ id,fo4,vr,status,name
 641937,0x145a6bc8c,0x145ace33c,2,DAT_145a6bc8c
 641958,0x14382c7c8,0x143868628,2,DAT_14382c7c8
 641979,0x1437cba70,0x143807810,2,CombatPathT_CombatCoveredPath_CombatPathRequestGeneric_CombatPathingGoalPolicyFindTargetLocation_CombatPathingSearchPolicyStandard__CombatPathDestinationActor_
-642019,0x146733260,0x14392cd30,2,BSLightingShaderPropertyFloatController
+642019,0x146733260,0x14689b920,3,BSLightingShaderPropertyFloatController
 642039,0x141470900,0x1414f5c70,4,"BSTBinaryHeap<BSTSmartPointer<GameScript::Internal::ScriptTimer,BSTSmartPointerIntrusiveRefCount>,GameScript::TimerEventHandler::ScriptTimerCompare,BSTArrayHeapAllocator>::ConditionalRemoveImpl<GameScript::`anonymous_namespace'::RemoveTimerItemWithObjectFunctor>(GameScript::`anonymous_namespace'::RemoveTimerItemWithObjectFunctor&)"
 642040,0x142cdf4cc,0x142d1385c,2,DAT_142cdf4cc
 642057,0x1421aca00,0x142236b10,4,Scaleform::GFx::ASStringNode::ReleaseNode(void)
@@ -38931,7 +38932,7 @@ id,fo4,vr,status,name
 648194,0x1411bc8a0,0x14123e650,4,CombatBehaviorFindCover::Enter(void)
 648203,0x141b7fcc0,0x141bff0d0,4,"BSResource::TraverseNameTextList<_lambda_b84b2d7c5718d0dd3dbbd6fa14dd7d62_>(char*,_lambda_b84b2d7c5718d0dd3dbbd6fa14dd7d62_&)"
 648212,0x141a16f90,0x141a99900,4,"hkbInternal::replace_with_slash(char*,char,char)"
-648230,0x145c0a2e0,0x143885870,2,BSSegmentedTriShape
+648230,0x145c0a2e0,0x145c62c30,3,BSSegmentedTriShape
 648235,0x143760ad0,0x14378b300,3,BSTSingletonSDMOpStaticBuffer_BSTGlobalEvent__EventSource_HUDModeEvent__
 648242,0x140140ab0,0x1401476e0,4,"LoadBGSIdleCollectionHelper::LoadIdleArray(TESFile*,uchar,TESIdleForm**&)"
 648261,0x143807d50,0x143843a68,2,DAT_143807d50
@@ -39554,7 +39555,7 @@ id,fo4,vr,status,name
 658361,0x142d4b658,0x142d8c138,3,ActorKnowledge_0
 658365,0x1424902a0,0x14251a200,4,"BSPathing::ComputeInitialTangentForActor(float,BSPathingLocation&,BSPathingLocation&,float)"
 658369,0x140e38000,0x140e8c2d0,4,AIProcess::RemoveDetectionEvent(void)
-658386,0x145c0bb38,0x143887528,2,NiRotData
+658386,0x145c0bb38,0x145c64448,3,NiRotData
 658403,0x1406d84d0,0x1406c66d0,4,"BSTArrayRefCounted<BSPathingAvoidNode,BSTArrayHeapAllocator>::DecRefCount(void)"
 658438,0x14385cee8,0x1438bbe88,2,hkMeshTexture
 658449,0x141b05f90,0x141b88910,4,OAPIPELINE::MatrixMixFromInt16QuadTo5Point1Safe(OAPIPELINE::SMatrixMixParameters*)
@@ -40259,7 +40260,7 @@ id,fo4,vr,status,name
 670669,0x142ec3a90,0x142f09b50,2,DAT_142ec3a90
 670700,0x140c2a340,0x140c3e410,4,BGSLocation::ForEachSpecialRef<_lambda_dce3c2e47ac3a8c08604a10971c43ac9_>(_lambda_dce3c2e47ac3a8c08604a10971c43ac9_&)
 670715,0x140151a10,0x140158640,2,BSStaticArray<TESFile*>::SetSize(uint)
-670721,0x14609bef8,0x14388b938,2,BSPSysStripUpdateModifier
+670721,0x14609bef8,0x1460f3c18,3,BSPSysStripUpdateModifier
 670727,0x1401a5350,0x1401ad3b0,2,"BSTArray<BGSInventoryInterface::Agent,BSTArrayHeapAllocator>::Remove(uint,uint)"
 670732,0x143818cb0,0x1438549e0,2,BSScript__NativeFunction1_BGSSoundCategory_void_float_
 670784,0x140c63450,0x140caa4b0,4,"MagicCaster::CastWornEnchantment(MagicItem*,TESBoundObject*,bool)"
@@ -40356,7 +40357,7 @@ id,fo4,vr,status,name
 672065,0x143823cb8,0x14385fa48,2,BSTEventSink_Workshop__PowerOnEvent_
 672070,0x14376f620,0x143789ea0,3,BSTGlobalEvent__EventSource_HUDPerkVaultBoySwfDisplayEvent_
 672084,0x142c96ea0,0x142ccc240,2,s_<null>_142c96ea0
-672099,0x145c0ba18,0x143887060,2,NiFloatsExtraDataPoint3Controller
+672099,0x145c0ba18,0x145c64328,3,NiFloatsExtraDataPoint3Controller
 672131,0x140f32aa0,0x140fb00e0,4,ActiveSetForGraphDrivenAnimationDrivenActorWithControlsDescription::ActiveSetForGraphDrivenAnimationDrivenActorWithControlsDescription(void)
 672136,0x143809488,0x143844eb8,2,DAT_143809488
 672142,0x143754df0,0x14377da80,3,CombatBehaviorTreeNodeObjectBase_CombatBehaviorLoopFallbackSelector_NextChildSelector__
@@ -40583,7 +40584,7 @@ id,fo4,vr,status,name
 675843,0x145a68210,0x145ac9f00,2,DAT_145a68210
 675874,0x1437cea00,0x14380a7e0,2,CombatBehaviorTreeConditionalNode_CombatBehaviorExpression_CombatBehaviorMemberFunc_CombatBehaviorEquipContext_bool_CombatBehaviorEquipContext____void____
 675902,0x141a16d50,0x141a996c0,4,"hkbInternal::hksf_wrapFileHandle(hkbInternal::_iobuf*,void*_(*)(void*,void*,unsigned___int64,unsigned___int64),void*)"
-675927,0x145c0a0a0,0x1437003e8,2,NiAlphaProperty
+675927,0x145c0a0a0,0x145c629e0,3,NiAlphaProperty
 675928,0x14141ff50,0x1414a50a0,2,"BSScript::ArrayWrapper<TESObjectREFR*>::ReplaceArray<BSScrapArrayAllocator>(BSTArray<TESObjectREFR*,BSScrapArrayAllocator>&,BSScript::IVirtualMachine&)"
 675931,0x142752e50,0x142721540,2,"BSTBTreePolicy<BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTScrapSet<BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>>::Entry,BSTObjectArenaScrapAlloc,128,0>::InsertEntryAtRoot<BSTBTreePolicy<BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTScrapSet<BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>>::Entry,BSTObjectArenaScrapAlloc,128,0>::NoOpFunctor>(BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>&,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>&,BSTBTreePolicy<BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTScrapSet<BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>>::Entry,BSTObjectArenaScrapAlloc,128,0>::NoOpFunctor&,bool)"
 675934,0x143760890,0x14378b0c0,3,BSTGlobalEvent__EventSource_HUDModeEvent_
@@ -41034,6 +41035,7 @@ id,fo4,vr,status,name
 683419,0x145b057e4,0x145b66414,2,DAT_145b057e4
 683498,0x140d643b0,0x140db4df0,2,BSAnimationGraphManager::ForEachAnimationGraph<RagdollSystemUtils::SetPhysicsWorldFunctor>(RagdollSystemUtils::SetPhysicsWorldFunctor&)
 683505,0x1438abaa0,0x1439084d0,2,MovementStateTweener
+683530,0x140ae6290,0x140b00860,3,void Interface3D::Renderer::MainScreen_ClearLights()
 683557,0x14250ab50,0x142594c20,4,MovementAgentPathFollowerStandard::GetCurrentGoalFaceTarget(BSPathingFaceTarget&)
 683560,0x143789298,0x1437c11c0,2,PTR_LAB_143789298
 683573,0x142d651b0,0x142da5db0,3,AutoRegisterFactory_BSTDerivedCreator_CombatTargetSelectorStandard_CombatObjectBase__BSTCreateFactoryManager_unsignedint_CombatObjectBase_512___0
@@ -41522,7 +41524,7 @@ id,fo4,vr,status,name
 691246,0x142d58b58,0x142d996e0,3,VATS_0
 691250,0x140e45500,0x140e997e0,4,AIProcess::ClearScriptHeadTrackTarget(Actor*)
 691257,0x145a5c978,0x145abd5b8,2,DAT_145a5c978
-691291,0x145c0bc20,0x1438878a0,2,BSFrustumFOVController
+691291,0x145c0bc20,0x145c64530,3,BSFrustumFOVController
 691295,0x143762410,0x14378cc40,3,BSTSingletonSDMOpStaticBuffer_BSTGlobalEvent__EventSource_BSTValueRequestEvent_ExperienceMeterDisplayEvent___
 691347,0x142c7c878,0x142cb1788,3,TESObjectBOOK_4
 691399,0x14065d030,0x14064b3c0,2,AiFormulas::GetFollowRadiusWalk(float)
@@ -41761,7 +41763,7 @@ id,fo4,vr,status,name
 695013,0x142c4f188,0x142c85b68,3,IngredientItem_2
 695042,0x14243b0d0,0x1424c51e0,4,"Scaleform::Render::MeshCache::MoveToCacheListFront(Scaleform::Render::MeshCacheListType,Scaleform::Render::MeshCacheItem*)"
 695055,0x142d49dc8,0x142d8a858,3,SneakHandler_0
-695070,0x145c0a2a8,0x143885828,2,NiIntegersExtraData
+695070,0x145c0a2a8,0x145c62be8,3,NiIntegersExtraData
 695071,0x1424e2350,0x14256c420,4,"BSTArray<DynamicNavmesh::OperationRecord,BSTArrayHeapAllocator>::CopyTo<DynamicNavmesh::OperationRecord,BSTArrayHeapAllocator>(BSTArray<DynamicNavmesh::OperationRecord,BSTArrayHeapAllocator>&)"
 695079,0x142054280,0x1420de0e0,4,"Scaleform::HashSetBase<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>>,Scaleform::AllocatorLH<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>,2>,Scaleform::HashsetCachedEntry<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>>>>::Set<Scaleform::GFx::AS3::Object*>(void*,Scaleform::GFx::AS3::Object*&)"
 695087,0x140bb8650,0x140bc91e0,2,SPECIALMenuEvent::RegisterSink(BSTEventSink<SPECIALMenuEvent::NameChangedEvent>*)
@@ -42221,7 +42223,7 @@ id,fo4,vr,status,name
 702107,0x140cdce20,0x140d26720,4,BGSSaveLoadGame::HasReferenceChangedCells(uint)
 702109,0x1401b0bb0,0x1401b8c10,2,BSTEventSource<BGSInventoryListEvent::Event>::Notify(BGSInventoryListEvent::Event&)
 702114,0x1424f1730,0x14257b800,4,`anonymous_namespace'::AddAgentToArbiters::operator()(MovementAgent*)
-702146,0x145c0c270,0x1438887f0,2,NiPSysPositionModifier
+702146,0x145c0c270,0x145c64b80,3,NiPSysPositionModifier
 702171,0x140fe7990,0x14106b2e0,3,void VATSUtils::SpendCriticalCharge()
 702205,0x14071f130,0x14070d370,4,DialoguePackage::DialoguePackage(void)
 702225,0x14379bb70,0x1437d7750,2,WeaponSheatheHandler
@@ -42526,7 +42528,7 @@ id,fo4,vr,status,name
 707041,0x142488ba0,0x142512b00,2,BSTEventSource<BSMusicEvent>::UnregisterSink(BSTEventSink<BSMusicEvent>*)
 707050,0x141ffaad0,0x142091c70,4,"hkSimdInt<512>::setAdd(hkSimdInt<512>&,hkSimdInt<512>&)"
 707063,0x14375ac28,0x1437843b0,3,FlatScreenModel
-707089,0x146723170,0x14391fd08,2,BSPackedCombinedGeomDataExtra
+707089,0x146723170,0x146885bc8,3,BSPackedCombinedGeomDataExtra
 707098,0x1459d9c08,0x145a3b298,2,DAT_1459d9c08
 707125,0x14182ce30,0x1418afe00,2,"hkgpAbstractMeshDefinitions::List<hkgpConvexHullImpl::Vertex,hkgpAbstractMeshDefinitions::List<hkgpConvexHullImpl::Vertex,hkgpConvexHull::Vertex,hkGeometryProcessing::PoolAllocator<hkgpConvexHullImpl::Vertex,32,hkContainerHeapAllocator>>::Item,hkGeometryProcessing::PoolAllocator<hkgpConvexHullImpl::Vertex,32,hkContainerHeapAllocator>>::release(hkgpConvexHullImpl::Vertex*)"
 707130,0x1409db6b0,0x1409ce3c0,4,sub_1409DB6B0
@@ -43014,7 +43016,7 @@ id,fo4,vr,status,name
 714253,0x1420618a0,0x1420eb700,4,"Scaleform::GFx::AS3::Multiname::Multiname(Scaleform::GFx::AS3::VM&,Scaleform::StringDataPtr&)"
 714260,0x14221df10,0x1422a8020,4,Scaleform::GFx::AS3::Instances::fl_events::Event::Clone(void)
 714273,0x1438c99d0,0x143924b20,2,PTR_s_BINORMAL_ATTRIBUTE_1438c99d0
-714276,0x145c0a4b0,0x1438859f8,2,NiBSPNode
+714276,0x145c0a4b0,0x145c62d88,3,NiBSPNode
 714277,0x143815338,0x143851068,2,BSTEventSink_TESFormIDRemapEvent_
 714282,0x143760ca0,0x14378b4d0,3,BSTSingletonSDMBase_BSTSDMTraits_BSTGlobalEvent__EventSource_BSTValueRequestEvent_DirectionalHitIndicatorResultEvent___BSTSingletonSDMOpStaticBuffer_BSTGlobalEvent__EventSource_BSTValueRequestEvent_DirectionalHitIndicatorResultEvent_____
 714309,0x142318ad0,0x1423a2be0,4,Scaleform::Render::ComplexFill::ComplexFill(Scaleform::Render::ComplexFill&)
@@ -43441,7 +43443,7 @@ id,fo4,vr,status,name
 721624,0x141a2e6a0,0x141ab1010,4,hkbInternal::hks::CompilerFuncInner
 721649,0x14382c878,0x1438686d8,2,hkErrStream
 721682,0x145a57f18,0x145ab8b18,2,DAT_145a57f18
-721721,0x146733310,0x14392d020,2,BSPSysLODModifier
+721721,0x146733310,0x14689b9d0,3,BSPSysLODModifier
 721742,0x141b0ea30,0x141b913b0,4,MemoryManager::GetHeapForPhysicalPointer(void*)
 721750,0x1421acab0,0x142236bc0,4,Scaleform::GFx::ASStringNode::ResolveLowercase_Impl(void)
 721771,0x14071a080,0x1407082c0,4,TESPackage::GetCustomPackageData(void)
@@ -43592,7 +43594,7 @@ id,fo4,vr,status,name
 724141,0x141700a30,0x141781370,4,"hkbRagdollDriver::updateRagdollPoseWS(hkbContext&,float)"
 724162,0x142761ed0,0x1427305c0,2,"BSTLocklessQueue::PtrMultiProdCons<BSScript::Internal::SuspendedStack,256,0>::Add(BSScript::Internal::SuspendedStack*)"
 724173,0x141acd050,0x141b4f9d0,4,"BSAudioManager::MasterVolumeChangedSinkRegistrar(bool,BSTEventSink<BSAudioUtil::MasterVolumeChangedEvent>*)"
-724194,0x145c0bd08,0x143886de0,2,NiBSplineInterpolator
+724194,0x145c0bd08,0x145c64618,3,NiBSplineInterpolator
 724235,0x142422300,0x1424ac410,4,Scaleform::Render::PNG::LibPNGInput::StartImage(void)
 724239,0x14029df10,0x1402841d0,4,_lambda_2964c14f2b551bd6e10a5ddbc50f738e_::operator()
 724280,0x142d23be0,0x142d59810,2,s_LArmCondition_142d23be0
@@ -43930,7 +43932,7 @@ id,fo4,vr,status,name
 729485,0x1404824f0,0x14046b610,4,TESObjectREFR::DetachFromParentRef3D(void)
 729522,0x142063420,0x1420ed280,4,Scaleform::GFx::AS3::SlotInfo::SlotInfo(Scaleform::GFx::AS3::SlotInfo&)
 729532,0x14609a100,0x1460f1e10,2,DAT_14609a100
-729542,0x145c0c030,0x143888210,2,NiPSysColliderManager
+729542,0x145c0c030,0x145c64940,3,NiPSysColliderManager
 729552,0x142df2dd0,0x142e34940,2,s_hkQsTransform:setMulInverseMul_142df2dd0
 729563,0x141b138a0,0x141b96220,4,BSTObjectArenaScrapAlloc::Allocate(uint)
 729651,0x142d16af0,0x142d4ba00,3,BSTEventSink_ShowHUDMessageEvent__0
@@ -44714,7 +44716,7 @@ id,fo4,vr,status,name
 743200,0x1408a2330,0x140895030,4,CombatController::UnCacheActorHandles(void)
 743202,0x142c97398,0x142ccc708,3,TESGlobal_0
 743214,0x142d9f370,0x142de0c30,2,"s_Game_setting_\%s\""_does_not_exist_142d9f370"""
-743219,0x145c0bf10,0x143887a30,2,NiPSysModifier
+743219,0x145c0bf10,0x145c64820,3,NiPSysModifier
 743222,0x143762700,0x14378cf30,3,BSTSingletonSDM_BSTGlobalEvent__EventSource_BSTValueRequestEvent_ExplosiveIndicatorResultEvent___BSTSingletonSDMOpStaticBuffer_
 743230,0x1412b9090,0x141338540,2,BSTEventSource<BlurEvent>::UnregisterSink(BSTEventSink<BlurEvent>*)
 743254,0x1438be018,0x1439136f8,2,DAT_1438be018
@@ -44956,7 +44958,7 @@ id,fo4,vr,status,name
 746830,0x145ad68c8,0x145b38108,2,DAT_145ad68c8
 746837,0x1430970a0,0x1430b7338,2,s_Textures\AnimObjects\Pipboy\Pipb_1430970a0
 746932,0x142dfe750,0x142e402e0,2,s_0123456789._142dfe750
-746954,0x145c0a598,0x143885d18,2,NiTriStripsData
+746954,0x145c0a598,0x145c62ed0,3,NiTriStripsData
 746956,0x140e8a3a0,0x140edf1a0,2,"AIProcess::ForEachEquippedItem<_lambda_0d0b60ed39e666b5abc2ea85ed77d604_>(uchar,_lambda_0d0b60ed39e666b5abc2ea85ed77d604_&)"
 746962,0x141b72b60,0x141bf1f70,4,"ClearArray<BSResource::SDirectory2::Cursor,BSTArrayHeapAllocator>(BSTArray<BSResource::SDirectory2::Cursor*,BSTArrayHeapAllocator>&,bool)"
 746983,0x140a4fc10,0x140a53580,2,nsHUDModes::QVaultBoyConditionImageModesA(void)
@@ -45053,7 +45055,7 @@ id,fo4,vr,status,name
 748549,0x14371c500,0x143744718,2,DAT_14371c500
 748565,0x14376fe40,0x143799e10,3,BSTSingletonSDM_BSTGlobalEvent__EventSource_ShowingPerkVaultBoyState__BSTSingletonSDMOpStaticBuffer_
 748575,0x1430710f8,0x1430938b8,3,bnet__TokenUpgradeRequest_0
-748596,0x145c0c238,0x143888728,2,NiPSysModifierActiveCtlr
+748596,0x145c0c238,0x145c64b48,3,NiPSysModifierActiveCtlr
 748612,0x1426f4290,0x1426c2980,4,BSScript::ObjectTypeInfo::GetVariableCount(void)
 748627,0x143755610,0x14377e2a0,3,CombatBehaviorTreeConditionalNode_CombatBehaviorExpression_CombatBehaviorMemberFunc_CombatBehaviorContextGun_bool_CombatBehaviorContextGun____void____
 748654,0x1414bbf50,0x141542570,4,hknpWorld::~hknpWorld(void)
@@ -45876,7 +45878,7 @@ id,fo4,vr,status,name
 762218,0x141cf7c40,0x141d79ad0,4,"BSBezierCurve::GetPositionAtDistance(float,NiPoint3&)"
 762239,0x14371c3e0,0x1437445f8,2,DAT_14371c3e0
 762275,0x1437c3660,0x1437ff3e0,2,AutoRegisterCombatObject_CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterChameleon__
-762285,0x145c0c118,0x143888458,2,NiPSysEmitterPlanarAngleVarCtlr
+762285,0x145c0c118,0x145c64a28,3,NiPSysEmitterPlanarAngleVarCtlr
 762294,0x141b746e0,0x141bf3af0,4,BSResource::Archive2::Index::Index(BSResource::Archive2::Index::Pager*)
 762318,0x143809b88,0x1438455f0,2,MessageBoxData
 762324,0x142422710,0x1424ac820,2,Scaleform::Render::PNG::png_read_data
@@ -45983,7 +45985,7 @@ id,fo4,vr,status,name
 763900,0x1402ba7f0,0x1402a0a40,2,"BSVisit::TraverseScenegraphAVObjects<_lambda_ab6f60cbc39b9cd0dc5a8242edfda9a3_>(NiAVObject*,_lambda_ab6f60cbc39b9cd0dc5a8242edfda9a3_&)"
 763906,0x145a58104,0x145ab8d04,2,DAT_145a58104
 763915,0x142d4d8d8,0x142d8e458,2,s_PlayerBedEnterHandler_142d4d8d8
-763922,0x14609be88,0x14388afe8,2,BSReference
+763922,0x14609be88,0x1460f3ba8,3,BSReference
 763923,0x140b14ee0,0x140b34f30,4,ExamineConfirmMenu::SetConfirmCallback(ExamineConfirmMenu::ICallback*)
 763948,0x1401f8cd0,0x1402085e0,4,"Workshop::GetSelectedWorkshopMenuNode(uint,uint&)"
 763983,0x142d330a8,0x142d6fce8,3,TargetValueModifierEffect_0
@@ -46963,7 +46965,7 @@ id,fo4,vr,status,name
 779730,0x14148e6a0,0x141513c40,4,std::vector<std::string>::_Reallocate(unsigned___int64)
 779737,0x142f13c28,0x142f59df8,2,DAT_142f13c28
 779769,0x140099bd0,0x14009a7e0,2,ExtraDataList::SetPowerArmorCollisionGroup(uint)
-779786,0x145c0a680,0x143885ce0,2,NiTriBasedGeomData
+779786,0x145c0a680,0x145c62f90,3,NiTriBasedGeomData
 779832,0x141840490,0x1418c3670,4,"hkcdSimdTreeUtils::Build::IRefit::_refitBranch<hkcdSimdTreeUtils::Build::GetLeafAabbFromAabbs>(hkcdSimdTreeUtils::Build::GetLeafAabbFromAabbs&,hkcdSimdTree::Node*,int,int)"
 779846,0x140886270,0x140878f70,2,"CombatBehaviorContextChild<CombatBehaviorContextMovementRequest,CombatBehaviorAction>::GetContext(void)"
 779851,0x141249690,0x1412cb4e0,3,void PlayerCamera::UpdateCamera()
@@ -47068,7 +47070,7 @@ id,fo4,vr,status,name
 781390,0x140e99540,0x140f02540,2,PlayerCharacter::Sleep(int)
 781391,0x142cf8500,0x142d2cbc0,2,s_AllowedTargets_142cf8500
 781409,0x142701790,0x1426cfe80,2,"BSTScatterTableBase<BSTScatterTableTraits<BSFixedString,BSScript::BoundScript::SimpleValue,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BSScript::BoundScript::SimpleValue,BSTScatterTableDefaultKVStorage>>,8>>::ReserveImpl(uint)"
-781420,0x145c0c320,0x143888978,2,NiPSysTurbulenceFieldModifier
+781420,0x145c0c320,0x145c64c30,3,NiPSysTurbulenceFieldModifier
 781438,0x1438c4e34,0x14391adfc,2,DAT_1438c4e34
 781441,0x142d3ea28,0x142d7bd00,3,__MiscStatIncrementer_BobbleheadCollected__Event__0
 781451,0x142d92368,0x142dd3ba8,3,BSScript__IProfilePolicy_0
@@ -47603,7 +47605,7 @@ id,fo4,vr,status,name
 790431,0x145a68e40,0x145acac10,2,DAT_145a68e40
 790442,0x142123b70,0x1421adc80,4,Scaleform::StringBuffer::operator=(char*)
 790494,0x1408a10f0,0x140893df0,4,"CombatController::CheckMovement(NiPoint3&,float)"
-790497,0x146098da0,0x14388a748,2,BSOcclusionBox
+790497,0x146098da0,0x1460f0ac0,3,BSOcclusionBox
 790509,0x143815b58,0x143851888,2,__BaseCallbackAdapter
 790510,0x145c0acd0,0x145c635e0,2,DAT_145c0acd0
 790525,0x142d3d3d8,0x142d7a5f0,3,PlayerSleepWaitMovementControllerAdapter__SwitchToUnloadedSetControllerFunctor_0
@@ -47901,7 +47903,7 @@ id,fo4,vr,status,name
 795403,0x1408a66d0,0x1408993d0,2,"RemoveFirstEqual<CombatViewController*,BSTArrayHeapAllocator,CombatViewController*>(BSTArray<CombatViewController*,BSTArrayHeapAllocator>&,CombatViewController*&)"
 795424,0x142cef078,0x142d23748,3,BGSPackageDataObjectList_0
 795430,0x143766aa0,0x1437912d0,3,BSTEventSource_HUDInventoryChangeMessageEvent_
-795487,0x146565560,0x1438b1f58,2,BSPistonController
+795487,0x146565560,0x1465c66c0,3,BSPistonController
 795528,0x1437f34f0,0x14382f300,2,BSTDerivedCreator_CombatPathT_CombatCoveredPath_CombatPathRequestStandard_CombatPathDestinationActor__CombatObjectBase_
 795542,0x14038fc60,0x140376350,4,"BGSShaderParticleGeometryData::GetWindVector(float,float,NiPoint3&)"
 795554,0x141a3b840,0x141abe1b0,4,hkbInternal::hks::io_lines_iterator
@@ -48593,7 +48595,7 @@ id,fo4,vr,status,name
 807198,0x1437ceda0,0x14380ab80,2,CombatBehaviorTreeAvoidThreat
 807235,0x1418ae3c0,0x141930670,4,hkbClipGenerator::hkbClipGenerator(hkFinishLoadedObjectFlag)
 807241,0x1422717e0,0x1422fb8f0,4,"Scaleform::Render::Text::TextFormat::SetFontName(char*,unsigned___int64)"
-807245,0x145c0a440,0x143885ae8,2,NiShadeProperty
+807245,0x145c0a440,0x145c62df8,3,NiShadeProperty
 807246,0x1414202f0,0x1414a5440,4,BSStorage::Write<float>(float)
 807286,0x142de3dc8,0x142e25928,2,s_Couldn't_find_partition_for_mapp_142de3dc8
 807376,0x1436d8290,0x1436fe880,3,BGSHavokGeometryAttach
@@ -48769,7 +48771,7 @@ id,fo4,vr,status,name
 810470,0x143715bb9,0x14373d539,2,DAT_143715bb9
 810481,0x142d4d8a0,0x142d8e420,3,AutoRegisterFactory_BSTDerivedCreator_PlayerBedEnterHandler_IHandlerFunctor_Actor_BSFixedString___BSTCreateFactoryManager_BSFixedString_IHandlerFunctor_Actor_BSFixedString__256___0
 810485,0x1410aaf50,0x14112cc90,4,"BSTScatterTableBase<BSTScatterTableTraits<uint,NiPointer<CombatThreat>,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<uint>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<uint,NiPointer<CombatThreat>,BSTScatterTableDefaultKVStorage>>,8>>::ForEachImpl<_lambda_382bbbf87f95e89384b6439a3acf70c8_>(_lambda_382bbbf87f95e89384b6439a3acf70c8_&)"
-810489,0x14609be50,0x14388a5b8,2,BSInstanceTriShape
+810489,0x14609be50,0x1460f3b70,3,BSInstanceTriShape
 810519,0x14386c548,0x1438c8f08,2,DAT_14386c548
 810541,0x14380b7f0,0x143847510,2,BSTSingletonSDMBase_BSTSDMTraits_GameScript__CombatEventHandler_BSTSingletonSDMOpStaticBuffer_GameScript__CombatEventHandler___
 810545,0x14002f160,0x14002fd60,2,BSTEventSource<AnimationDataCleanupEvent>::RegisterSink(BSTEventSink<AnimationDataCleanupEvent>*)
@@ -49961,7 +49963,7 @@ id,fo4,vr,status,name
 830861,0x140b12ca0,0x140b32c30,4,"AddUnique<BSTTuple<NiAVObject*,BGSKeyword*>,BSTArrayHeapAllocator>(BSTArray<BSTTuple<NiAVObject*,BGSKeyword*>,BSTArrayHeapAllocator>&,BSTTuple<NiAVObject*,BGSKeyword*>&)"
 830862,0x142971cf0,0x142996b60,2,NiCollisionObject::SaveBinary(NiStream&)
 830880,0x142d9efd8,0x142de08f8,3,BSScript__NativeFunction2_BSScript__StaticFunctionTag_void_BGSCameraShot_TESObjectREFR__0
-830883,0x145c0bb78,0x143887708,2,NiStringPalette
+830883,0x145c0bb78,0x145c64488,3,NiStringPalette
 830904,0x141a0b410,0x141a8dd80,4,"hkbInternal::hks_obj_getmetatable(hkbInternal::lua_State*,hkbInternal::HksObject*,hkbInternal::HksObject*)"
 830968,0x1411e9e30,0x14126bbe0,2,CombatEventSource::NotifyInternal<CombatPathTeleportEvent>(CombatPathTeleportEvent&)
 830973,0x142d23a50,0x142d59680,2,s_modifier_142d23a50
@@ -50478,7 +50480,7 @@ id,fo4,vr,status,name
 839830,0x1436e16e0,0x143708470,3,ConcreteObjectFormFactory_BGSBendableSpline_53_105_4_
 839831,0x145ad6858,0x145b38098,2,DAT_145ad6858
 839884,0x146594838,0x1465f5a38,2,DAT_146594838
-839955,0x145c0a528,0x143885b18,2,NiParticleMeshesData
+839955,0x145c0a528,0x145c62e18,3,NiParticleMeshesData
 839976,0x14008c660,0x14008d270,2,ExtraDataList::GetAttachRefChildren(void)
 839994,0x1400dffa0,0x1400e0ba0,2,DoorTeleportData::GetTeleportRotation(void)
 840001,0x140aa34e0,0x140aa8210,2,BSTEventSource<QuickContainerStateRequiresUpdate>::Notify(QuickContainerStateRequiresUpdate&)
@@ -50577,7 +50579,7 @@ id,fo4,vr,status,name
 841471,0x141884450,0x1419083c0,4,"hknpEaseConstraintsAction::hknpEaseConstraintsAction(hknpWorld*,hkHandle<uint,2147483647,hknpConstraintIdDiscriminant>*,int)"
 841477,0x142e27fc8,0x142e6ba98,3,NiPSysAirFieldAirFrictionCtlr_0
 841487,0x14171b720,0x14179c140,2,"BSTObjectArena<BSTSmartPointer<hkbBehaviorGraph,BSTSmartPointerHavokRefCount>,BSTObjectArenaHeapAlloc,256>::Reserve(void)"
-841510,0x146542b98,0x1438ae7f0,2,BSConnectPoint__Children
+841510,0x146542b98,0x1465a3cf8,3,BSConnectPoint__Children
 841522,0x1413348d0,0x1413b9510,4,"GameScript::Internal::LOSDirectEventData::LOSDirectEventData(BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>&,unsigned___int64,unsigned___int64,GameScript::Internal::LOSEventData::EventType,BSFixedString&,BSFixedString&)"
 841530,0x14302ab60,0x143070d30,2,s_fixed_point_overflow_in_14302ab60
 841533,0x142d057c0,0x142d39f90,3,CachedRaycastData_0
@@ -51763,7 +51765,7 @@ id,fo4,vr,status,name
 860592,0x142d4bef0,0x142d8ca70,3,LeftHandSpellFireHandler_0
 860599,0x1410a95a0,0x14112b2e0,4,CombatThreatMap::AddThreat(CombatThreatData&)
 860603,0x1428bdeb0,0x1428f9d90,4,BSMultiIndexTriShape::BSMultiIndexTriShape(BSTriShape*)
-860612,0x145c0c3d0,0x143888758,2,NiPSysModifierBoolCtlr
+860612,0x145c0c3d0,0x145c64ce0,3,NiPSysModifierBoolCtlr
 860629,0x140142ba0,0x1401497d0,4,BGSOpenCloseForm::IsOpenCloseForm(TESForm*)
 860631,0x1406246d0,0x14060f020,2,"BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,TOPIC_INFO_QUESTSTAGEDATA,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,TOPIC_INFO_QUESTSTAGEDATA,BSTScatterTableDefaultKVStorage>>,8>>::ConditionalRemoveAt<BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,TOPIC_INFO_QUESTSTAGEDATA,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,TOPIC_INFO_QUESTSTAGEDATA,BSTScatterTableDefaultKVStorage>>,8>>::AlwaysMatchFunctor>(BSTScatterTableEntry<TESTopicInfo*,TOPIC_INFO_QUESTSTAGEDATA,BSTScatterTableDefaultKVStorage>*,uint,TESTopicInfo*&,BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,TOPIC_INFO_QUESTSTAGEDATA,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,TOPIC_INFO_QUESTSTAGEDATA,BSTScatterTableDefaultKVStorage>>,8>>::AlwaysMatchFunctor&)"
 860648,0x143809e40,0x1438458a8,2,DAT_143809e40
@@ -52106,7 +52108,7 @@ id,fo4,vr,status,name
 866355,0x1421593f0,0x1421e3500,2,Scaleform::GFx::AS3::ClassTraits::fl::QName::MakeClassTraits(Scaleform::GFx::AS3::VM&)
 866358,0x140b01150,0x140b1f760,4,BGSInventoryItem::ForEachStack<_lambda_398977dde4d210e6651f5186c9f9a1a0_>(_lambda_398977dde4d210e6651f5186c9f9a1a0_&)
 866370,0x142d8d488,0x142dce388,3,RefHandleUIData_0
-866374,0x1458d4c08,0x14373d228,2,BSTransformExtra
+866374,0x1458d4c08,0x145936ce8,3,BSTransformExtra
 866405,0x1438ac130,0x143908b60,2,AutoRegisterCreator_MovementTweenerAgentTargetPosAndVel_BSTCreateFactoryManager_BSFixedString_MovementAgent_64__
 866443,0x142cbe5c0,0x142cf2690,2,s_FOIslandActivationListener_142cbe5c0
 866447,0x141b47dc0,0x141bc76d0,4,BSSystemFileAsyncFunctor::Wait(bool)
@@ -52258,7 +52260,7 @@ id,fo4,vr,status,name
 868840,0x1437c34d0,0x1437ff250,2,AutoRegisterFactory_BSTDerivedCreator_CombatInventoryItemMagicT_CombatInventoryItemPotion_CombatMagicCasterChameleon__CombatObjectBase__BSTCreateFactoryManager_unsignedint_CombatObjectBase_512__
 868843,0x14609a058,0x1460f1d68,2,DAT_14609a058
 868852,0x1401a34b0,0x1401ab510,2,InventoryInterface::Handle::Handle(uint&)
-868857,0x145c0bf88,0x143888048,2,NiPSysAirFieldInheritVelocityCtlr
+868857,0x145c0bf88,0x145c64898,3,NiPSysAirFieldInheritVelocityCtlr
 868859,0x143816e10,0x143852b40,2,BSScript__NativeFunction0_Actor_TESObjectREFR_
 868876,0x140bba330,0x140bcb4b0,2,SPECIALMenu::TryAccept(void)
 868892,0x143755360,0x14377dff0,3,CombatBehaviorTreeNodeObjectBase_CombatBehaviorGunReloadBehindCover_
@@ -52466,7 +52468,7 @@ id,fo4,vr,status,name
 871932,0x1405dd5f0,0x1405c80b0,2,TESQuest::GetInstanceData(uint)
 871943,0x1437c2d60,0x1437feae0,2,BSTDerivedCreator_CombatMagicCasterChameleon_CombatObjectBase_
 871951,0x142327250,0x1423b1360,4,Scaleform::Render::RenderSync::ReleaseOutstandingFrames(void)
-871961,0x145c0b818,0x1438865f8,2,NiKeyBasedInterpolator
+871961,0x145c0b818,0x145c64128,3,NiKeyBasedInterpolator
 871974,0x14008d950,0x14008e560,2,ExtraDataList::SetLeveledItemBase(TESLevItem*)
 871976,0x142c89888,0x142cbebb8,3,AnimationStreamSaveGame_0
 871985,0x141d83d90,0x141e0c4e0,2,bhkPhysicsSystem::accessWorld(void)
@@ -53335,7 +53337,7 @@ id,fo4,vr,status,name
 886489,0x140f591c0,0x140fdbc70,4,SpectatorPackage::SpectatorPackage(void)
 886514,0x14200dfa0,0x1420a5140,4,"BSReverseSpineTwistModifierUtils::modifyInternal(BSReverseSpineTwistModifier&,hkbGeneratorOutput&,hkQsTransformf*)"
 886552,0x143815378,0x1438510a8,2,BSTEventSink_TESInitScriptEvent_
-886553,0x145c0a4f0,0x143885a90,2,NiFogProperty
+886553,0x145c0a4f0,0x145c62dc8,3,NiFogProperty
 886562,0x142df1290,0x142e32e00,2,DAT_142df1290
 886596,0x1401e7f40,0x1401f59a0,2,VatsEffectTarget::AddTargetObject(NiPointer<NiAVObject>&)
 886611,0x14209a9f0,0x142124850,4,"Scaleform::GFx::AS3::FindFixedSlot(Scaleform::GFx::AS3::Traits&,Scaleform::GFx::ASString&,Scaleform::GFx::AS3::Instances::fl::Namespace&,unsigned___int64&,Scaleform::GFx::AS3::Object*)"
@@ -53451,7 +53453,7 @@ id,fo4,vr,status,name
 888178,0x1420b6ec0,0x142140d20,2,Scaleform::GFx::AS3::VM::MakeArray(void)
 888183,0x1438cb6b0,0x14392b410,2,NiTArray_ImageSpaceEffect__EffectInput_NiTMallocInterface_ImageSpaceEffect__EffectInput__
 888185,0x142d9f5f0,0x142de0eb0,2,s_LearnNextEffect_142d9f5f0
-888190,0x145c0c190,0x143888588,2,NiPSysGravityFieldModifier
+888190,0x145c0c190,0x145c64aa0,3,NiPSysGravityFieldModifier
 888194,0x141c28df0,0x141ca8b40,4,"NiBlendAccumTransformInterpolator::CalculateValue(uchar,float,NiObjectNET*)"
 888198,0x14210a800,0x142194660,4,Scaleform::GFx::MovieImpl::StopDrag(uint)
 888244,0x14209c690,0x1421264f0,4,Scaleform::GFx::AS3::Slots::FindSlotValues(Scaleform::GFx::ASString&)
@@ -53986,7 +53988,7 @@ id,fo4,vr,status,name
 897297,0x142e5fa50,0x142eb1db0,2,s_endBoneIndex_142e5fa50
 897309,0x143822de0,0x14385eb60,2,BSScript__NativeFunction0_BSScript__StaticFunctionTag_TESWeather_
 897313,0x141b80520,0x141bff930,4,BSResource::`anonymous_namespace'::GlobalPaths::GlobalPaths(void)
-897326,0x146098c10,0x1436fffe0,2,BSOcclusionShape
+897326,0x146098c10,0x1460f0930,3,BSOcclusionShape
 897350,0x142df18e0,0x142e33450,2,s_hkVector4:equals3_142df18e0
 897360,0x141b123b0,0x141b94d30,4,"BSTArray<float,BSTSmallArrayHeapAllocator<12>>::ConstructItems<float&>(uint,uint,float&)"
 897364,0x142d90b88,0x142dd23c8,3,BSScript__Internal__CachedErrorMessageImpl__lambda_911f8ecd3382cb7f1385e89dbf10f842___0
@@ -54186,7 +54188,7 @@ id,fo4,vr,status,name
 900289,0x142ca2c70,0x142ce0320,2,DAT_142ca2c70
 900296,0x1407f9570,0x1407e9d50,4,BGSStoryTeller::BeginShutDownQuest(TESQuest*)
 900329,0x141bd36f0,0x141c4ebe0,2,NiParticlesData::ReplaceTextureIndices(uchar*)
-900344,0x145c0a3d0,0x1438858c8,2,NiTriBasedGeom
+900344,0x145c0a3d0,0x145c62d20,3,NiTriBasedGeom
 900348,0x142108a40,0x1421928a0,4,"Scaleform::ArrayDataBase<Scaleform::Ptr<Scaleform::GFx::InteractiveObject>,Scaleform::AllocatorLH<Scaleform::Ptr<Scaleform::GFx::InteractiveObject>,327>,Scaleform::ArrayDefaultPolicy>::ResizeNoConstruct(void*,unsigned___int64)"
 900360,0x1406226d0,0x14060d020,4,TESTopicInfo::GetSceneStartPhaseIndex(void)
 900362,0x140b040e0,0x140b22740,2,UserEvents::QYButton(void)
@@ -54817,7 +54819,7 @@ id,fo4,vr,status,name
 911102,0x1403bf430,0x1403a5b00,2,DAT_1403bf430
 911107,0x142c95ea8,0x142ccb248,2,s_GetPathingOffset:_Wrong_axis_val_142c95ea8
 911120,0x142df81cc,0x142e39d4c,2,DAT_142df81cc
-911123,0x145c0aa20,0x143886a90,2,BSBlendTreadTransfInterpolator
+911123,0x145c0aa20,0x145c63330,3,BSBlendTreadTransfInterpolator
 911175,0x142c7b678,0x142cb0588,3,ConcreteObjectFormFactory_TESObjectARMA_105_57_1__0
 911185,0x1459d97e4,0x145a3ae74,2,DAT_1459d97e4
 911188,0x1403f8540,0x1403e07a0,4,TESObjectREFR::GetScale(void)
@@ -55101,7 +55103,7 @@ id,fo4,vr,status,name
 915626,0x14371c218,0x143744430,2,DAT_14371c218
 915646,0x142e00108,0x142e41c98,2,s_StCastMove_142e00108
 915649,0x1403c0960,0x1403a7030,4,TESObjectCELL::GetNorthRotation(void)
-915656,0x14609a020,0x14388ab80,2,BSParticleSystemManager
+915656,0x14609a020,0x1460f1d30,3,BSParticleSystemManager
 915708,0x141b67100,0x141be6510,4,BSSocket::Disconnect(void)
 915750,0x14193c920,0x1419bec50,2,"hkDataObjectToNative::CopyInfoOut::addPointer(hkDataObject&,void*,uint)"
 915759,0x14065d360,0x14064b6f0,4,"AiFormulas::ComputePickpocketSuccess(float,float,uint,float,Actor*,Actor*,TESForm*,bool)"
@@ -55611,7 +55613,7 @@ id,fo4,vr,status,name
 923942,0x14376f710,0x143789f90,3,BSTSingletonSDMBase_BSTSDMTraits_BSTGlobalEvent__EventSource_HUDPerkVaultBoySwfDisplayEvent__BSTSingletonSDMOpStaticBuffer_BSTGlobalEvent__EventSource_HUDPerkVaultBoySwfDisplayEvent____
 923944,0x142eb4358,0x142efa0c8,2,DAT_142eb4358
 923966,0x142c96f90,0x142ccc330,2,s_GetInIronSights:_%0.f_142c96f90
-923981,0x145c0bb08,0x143887498,2,NiQuaternionInterpolator
+923981,0x145c0bb08,0x145c64418,3,NiQuaternionInterpolator
 923982,0x14035f7c0,0x140345e20,4,"BSResource::REntryCache<BSResource::EntryCacheTraits<BGSCombinedCellGeometryDB::ModelDB::DBTraits::StorageType,BSResource::EntryDBTraits<BGSCombinedCellGeometryDB::ModelDB::DBTraits,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>::CArgs,BSResource::DAP,64>>::Acquire<void_(BSResource::Entry<BGSCombinedCellGeometryDB::ModelDB::DBTraits::StorageType,BSResource::EntryDBTraits<BGSCombinedCellGeometryDB::ModelDB::DBTraits,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>::CArgs>&)>(BSResource::ID&,void_(&)(BSResource::Entry<BGSCombinedCellGeometryDB::ModelDB::DBTraits::StorageType,BSResource::EntryDBTraits<BGSCombinedCellGeometryDB::ModelDB::DBTraits,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>::CArgs>&))"
 924060,0x145adbee8,0x145b3d2c8,2,DAT_145adbee8
 924097,0x142c61eb0,0x142c98e20,2,s_Critical_Strikes_142c61eb0
@@ -55963,7 +55965,7 @@ id,fo4,vr,status,name
 929388,0x141a18ae0,0x141a9b450,4,hkbInternal::hks::dlmalloc::release_unused_segments
 929399,0x140739520,0x1407277e0,2,RemoveEffectAt
 929400,0x1438cb350,0x14392cfb0,2,BSNiAlphaPropertyTestRefController
-929404,0x145c0be30,0x143887d80,2,NiPSysCylinderEmitter
+929404,0x145c0be30,0x145c64740,3,NiPSysCylinderEmitter
 929432,0x1438098a0,0x1438452d0,2,BSTSingletonSDM_BSTGlobalEvent__EventSource_BGSAppPausedEvent__BSTSingletonSDMOpStaticBuffer_
 929453,0x1419fe2b0,0x141a80c20,4,hkbLuaBase::hkVector4_open(hkbInternal::lua_State*)
 929464,0x140a44090,0x140a47a40,2,BSTValueEventSource<CanDisplayNextHUDMessage>::BroadcastEvent(void)
@@ -56468,7 +56470,7 @@ id,fo4,vr,status,name
 937703,0x1438310a0,0x14386cf00,2,hkcdSimdTreeUtils__Build__RefitT_hkcdSimdTreeUtils__Build__GetLeafAabbFromAabbs_
 937738,0x1422801a0,0x14230a2b0,4,Scaleform::Render::Text::StyledText::SetDefaultTextFormat(Scaleform::Render::Text::TextFormat*)
 937765,0x142971b60,0x1429969d0,4,NiBSScrapAdapter::AllocateFromBSScrap(uint)
-937783,0x145c0b9e8,0x143886f88,2,NiBSplineTransformInterpolator
+937783,0x145c0b9e8,0x145c642f8,3,NiBSplineTransformInterpolator
 937803,0x1426f3a40,0x1426c2130,4,"bool BSScript::ObjectTypeInfo::PropertyHasUserFlag(const BSFixedString& a_property, const BSFixedString& a_flag, bool a_validOnly)"
 937816,0x1438bdaf0,0x1439131d0,2,BSScript__Internal__CachedErrorMessageImpl__lambda_03f6be1707c4dadc1e6a4f21830461d0__
 937836,0x142d30cd8,0x142d6d8e0,3,NonActorMagicTarget_0
@@ -56689,7 +56691,7 @@ id,fo4,vr,status,name
 941498,0x1422df580,0x142369690,4,Scaleform::GFx::AddSearchInfo_3
 941500,0x14148e090,0x141513640,2,"std::_Tree<std::_Tset_traits<std::string,std::less<std::string>,std::allocator<std::string>,0>>::_Lrotate(std::_Tree_node<std::string,void*>*)"
 941516,0x1401ae9b0,0x1401b6a10,4,"BSTArray<BGSInventoryItem,BSTArrayHeapAllocator>::Add<TESBoundObject*,BGSInventoryItem::Stack>(TESBoundObject*,BGSInventoryItem::Stack)"
-941553,0x145c0a070,0x143884e60,2,BSPositionData
+941553,0x145c0a070,0x145c629b0,3,BSPositionData
 941561,0x140f91e50,0x141016580,4,"BGSAnimationSystemUtils::IsAnimationSubGraphLoaded(Actor&,BSTSmallArray<SubgraphHandle,2>&,IO_TASK_PRIORITY&)"
 941571,0x140e29120,0x140e7d3f0,4,AIProcess::ComputeLastTimeProcessed(void)
 941578,0x142318690,0x1423a27a0,4,"Scaleform::HashSet<uint,Scaleform::FixedSizeHash<uint>,Scaleform::FixedSizeHash<uint>,Scaleform::AllocatorLH<uint,2>,Scaleform::HashsetCachedEntry<uint,Scaleform::FixedSizeHash<uint>>>::Add<uint>(uint&)"
@@ -57621,7 +57623,7 @@ id,fo4,vr,status,name
 956941,0x142dac468,0x142dedd28,2,s_GetLength_142dac468
 956950,0x1437154ac,0x14373ce2c,2,DAT_1437154ac
 956952,0x142eb4440,0x142efa218,3,BSGFxShaderFXTarget_1
-956969,0x145c0bbf0,0x143887828,2,BSRotAccumTransfInterpolator
+956969,0x145c0bbf0,0x145c64500,3,BSRotAccumTransfInterpolator
 956986,0x1458dfdc4,0x145941d0c,2,DAT_1458dfdc4
 957007,0x141b66da0,0x141be61b0,4,IDDQueueCollection::UnregisterQueue(IGCQueue&)
 957024,0x141bba6e0,0x141c3ae20,4,"bool NiStream::GetNextSearchPath(char* a_path, std::uint32_t a_size)"
@@ -57984,7 +57986,7 @@ id,fo4,vr,status,name
 962872,0x14377bd30,0x1437aafe0,3,BSTEventSink_BSTValueRequestEvent_ShowingWideSubtitleEvent__
 962873,0x142c4fbf0,0x142c865d0,3,MagicItem_3
 962883,0x14307cfe8,0x14309d220,2,s_Error_reading_property_type_from_14307cfe8
-962934,0x146098de0,0x14388a7d0,2,BSBehaviorGraphExtraData
+962934,0x146098de0,0x1460f0b00,3,BSBehaviorGraphExtraData
 962968,0x1401414e0,0x140148110,4,BGSKeywordForm::GetFormAsKeywordFormConst(TESForm*)
 962975,0x141630b70,0x1416b8530,2,"BSTScatterTableBase<BSTScatterTableTraits<BSFixedString,BShkbUtils::ClipGeneratorSaveData,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BShkbUtils::ClipGeneratorSaveData,BSTScatterTableDefaultKVStorage>>,8>>::BSTScatterTableBase<BSTScatterTableTraits<BSFixedString,BShkbUtils::ClipGeneratorSaveData,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BShkbUtils::ClipGeneratorSaveData,BSTScatterTableDefaultKVStorage>>,8>>(uint)"
 962983,0x142d90d58,0x142dd2598,3,GameScript____ProfileCallQueryTranslator_0
@@ -59288,7 +59290,7 @@ id,fo4,vr,status,name
 984213,0x142dac228,0x142dedae8,3,BSScript__NativeFunction1_TESObjectREFR_unsignedint_TESForm__0
 984223,0x142eb4200,0x142ef9f70,2,s_metadata_142eb4200
 984233,0x14009af00,0x14009bb10,2,ExtraDataList::GetProjectedDecalWidthScale(void)
-984248,0x145c0b9b0,0x143886f48,2,NiBSplineCompTransformInterpolator
+984248,0x145c0b9b0,0x145c642c0,3,NiBSplineCompTransformInterpolator
 984280,0x142d919f8,0x142dd3238,2,s_%s:_%s._142d919f8
 984282,0x143809420,0x143844e50,2,DAT_143809420
 984312,0x143747970,0x14376fd60,3,AutoRegisterCreator_PathingRequestRotate_BSTSmartPointerPathingFactoryManager_BSPathingRequest_64__
@@ -59464,7 +59466,7 @@ id,fo4,vr,status,name
 986990,0x142926de0,0x142980af0,4,BSSystemMonitor::StopTimer(BSSystemMonitor::TIMER)
 987017,0x142da7a08,0x142de92c8,3,GameScript__ConcreteDelayFunctorFactory_GameScript____ApplyHavokImpulseFunctor_16__0
 987039,0x142c92618,0x142cc7978,3,BGSSoundOutput_0
-987057,0x1467332e0,0x14392cf70,2,BSEffectShaderPropertyColorController
+987057,0x1467332e0,0x14689b9a0,3,BSEffectShaderPropertyColorController
 987060,0x142ce5f58,0x142d1a298,2,s_TAG_FOR_SEARCH_142ce5f58
 987075,0x1427a3880,0x142771f70,4,"BSTScatterTableKernel<BSTScatterTableTraits<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage>>,8>>::SetAt<BSTScatterTableKernel<BSTScatterTableTraits<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor>(BSTScatterTableEntry<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage>*,uint,BSFixedString&,BSScript::PropertyTypeInfo&,BSTScatterTableKernel<BSTScatterTableTraits<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<BSFixedString>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<BSFixedString,BSScript::PropertyTypeInfo,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor&)"
 987082,0x1423157b0,0x14239f8c0,4,"Scaleform::GFx::PlaceObject2Tag::ComputeDataSize(Scaleform::GFx::Stream*,uint)"
@@ -59988,7 +59990,7 @@ id,fo4,vr,status,name
 994953,0x145a5cd58,0x145abd998,2,DAT_145a5cd58
 994960,0x1438242a0,0x143860030,2,BSTEventSink_TESPickpocketFailedEvent_
 994978,0x14609a0d0,0x1460f1de0,2,DAT_14609a0d0
-994989,0x145c0c000,0x1438881a8,2,NiPSysBoundUpdateModifier
+994989,0x145c0c000,0x145c64910,3,NiPSysBoundUpdateModifier
 995017,0x141ff5280,0x14208c420,4,"hkcdPlanarGeometryPredicates::approximateEdgeDirectionFast(hkcdPlanarGeometryPrimitives::Plane&,hkcdPlanarGeometryPrimitives::Plane&,hkIntVector&)"
 995025,0x141b671b0,0x141be65c0,4,"BSSocket::Receive(uchar*,unsigned___int64,unsigned___int64&)"
 995027,0x1401e9a50,0x1401f75c0,4,"VatsEffectControl::EnableVatsSegments(VatsEffectTarget&,NiAVObject&)"
@@ -60493,7 +60495,7 @@ id,fo4,vr,status,name
 1003411,0x145a54481,0x145ab5281,2,DAT_145a54481
 1003415,0x142971d30,0x142996ba0,4,NiCollisionObject::IsEqual(NiObject*)
 1003420,0x1401a30e0,0x1401ab140,2,hknpSphereShape::getType(void)
-1003424,0x145c0bbb8,0x143887780,2,BSAnimNotes
+1003424,0x145c0bbb8,0x145c644c8,3,BSAnimNotes
 1003425,0x142cea980,0x142d1ecd0,3,BSQueuedResourceCollection_BSResource__EntryDB_BSFaceGenDB__TRI__DBTraits__2__1
 1003476,0x142d30ea8,0x142d6dab8,3,OpenEffect_0
 1003512,0x145adbf98,0x145b3d370,2,DAT_145adbf98
@@ -60817,7 +60819,7 @@ id,fo4,vr,status,name
 1008681,0x14021eaa0,0x14022e580,2,"BSTArray<TESObjectREFR*,BSScrapArrayAllocator>::Add<BSPointerHandleSmartPointer<BSPointerHandleManagerInterface<TESObjectREFR,HandleManager>>>(BSPointerHandleSmartPointer<BSPointerHandleManagerInterface<TESObjectREFR,HandleManager>>)"
 1008721,0x140e457c0,0x140e99aa0,2,AIProcess::ClearAllHeadTrackTargets(Actor*)
 1008745,0x142e00098,0x142e41c28,2,s_LtCharacterProxyIntegrate_142e00098
-1008766,0x145c0bee0,0x143887e30,2,NiPSysData
+1008766,0x145c0bee0,0x145c647f0,3,NiPSysData
 1008767,0x142ceaca8,0x142d1eff8,2,s_head_skin_142ceaca8
 1008798,0x1414c9010,0x14154f630,2,"`anonymous_namespace'::unwrapMaskedShapeClosestPointsFunc<0>(hknpCollisionQueryContext*,hknpClosestPointsQuery&,hknpShapeQueryInfo&,hknpShape*,hknpQueryFilterData&,hknpShapeQueryInfo&,hkTransformf&,bool,hknpCollisionQueryCollector*)"
 1008804,0x140352780,0x140338c10,4,"WeaponUtils::CalculateWeaponAnimationTime(TESNPC&,TESObjectREFR*,TESObjectWEAP&,BGSKeywordForm*,DEFAULT_OBJECT,char*,BSFixedString&)"
@@ -60843,7 +60845,7 @@ id,fo4,vr,status,name
 1008995,0x141425e40,0x1414aaf90,2,"BSScript::NativeFunction2<TESObjectREFR,BSScript::ArrayWrapper<Actor*>,BGSKeyword*,BGSKeyword*>::NativeFunction2<TESObjectREFR,BSScript::ArrayWrapper<Actor*>,BGSKeyword*,BGSKeyword*>(char*,char*,BSScript::ArrayWrapper<Actor*>_(*)(BSScript::IVirtualMachine*,uint,TESObjectREFR*,BGSKeyword*,BGSKeyword*),BSTSmartPointer<BSScript::IVirtualMachine,BSTSmartPointerIntrusiveRefCount>&)"
 1009002,0x1429153b0,0x14296e6a0,4,Umbra::PortalCuller::getFreeCell(int)
 1009033,0x140031370,0x140031f70,4,SubGraphData::SubGraphData(SubGraphData&)
-1009062,0x1467218b0,0x143717818,2,BSTextureSet
+1009062,0x1467218b0,0x146877fc0,3,BSTextureSet
 1009067,0x14374bf50,0x1437747c0,3,BSTSingletonSDM_SynchronizedAnimationSingleton_BSTSingletonSDMOpStaticBuffer_
 1009080,0x142791e50,0x142760540,4,BSScript::UnlinkedTypes::DebugInfo::~DebugInfo(void)
 1009131,0x143731720,0x143759970,2,PTR_s_You_cannot_sleep_while_being_ask_143731720
@@ -61077,7 +61079,7 @@ id,fo4,vr,status,name
 1012391,0x145ad6898,0x145b380d8,2,DAT_145ad6898
 1012400,0x142d71cd0,0x142db28e8,2,s_Check_Unreachable_Target_Sequenc_142d71cd0
 1012423,0x1436d4308,0x1436f2778,2,DAT_1436d4308
-1012518,0x145c0a568,0x143885c50,2,NiStringsExtraData
+1012518,0x145c0a568,0x145c62ea0,3,NiStringsExtraData
 1012537,0x1416e4a60,0x141765390,4,hknpBodyManager::clearAllPropertiesFromAllBodies(void)
 1012580,0x140e6fb40,0x140ec3e80,2,AIProcess::SetCurrentPackageSpell(MagicItem*)
 1012598,0x14384e500,0x14388a590,2,DAT_14384e500
@@ -61180,7 +61182,7 @@ id,fo4,vr,status,name
 1014156,0x143715ac4,0x14373d444,2,DAT_143715ac4
 1014176,0x142327c40,0x1423b1d50,2,"Scaleform::Render::ShadowFilter::ShadowFilter(Scaleform::Render::BlurFilterParams&,float,float)"
 1014178,0x1401a3730,0x1401ab790,2,BGSInventoryInterface::IsValidHandle(uint&)
-1014188,0x145c0c208,0x1438886b0,2,NiPSysInitialRotSpeedCtlr
+1014188,0x145c0c208,0x145c64b18,3,NiPSysInitialRotSpeedCtlr
 1014190,0x143817090,0x143852dc0,2,BSScript__NativeFunction1_Actor_bool_EffectSetting_
 1014201,0x1420561e0,0x1420e0040,4,"Scaleform::HashSetBase<Scaleform::HashNode<int,Scaleform::AutoPtr<Scaleform::ArrayLH<Scaleform::WeakPtr<Scaleform::GFx::DisplayObject>,2,Scaleform::ArrayDefaultPolicy>>,Scaleform::IdentityHash<int>>,Scaleform::HashNode<int,Scaleform::AutoPtr<Scaleform::ArrayLH<Scaleform::WeakPtr<Scaleform::GFx::DisplayObject>,2,Scaleform::ArrayDefaultPolicy>>,Scaleform::IdentityHash<int>>::NodeHashF,Scaleform::HashNode<int,Scaleform::AutoPtr<Scaleform::ArrayLH<Scaleform::WeakPtr<Scaleform::GFx::DisplayObject>,2,Scaleform::ArrayDefaultPolicy>>,Scaleform::IdentityHash<int>>::NodeAltHashF,Scaleform::AllocatorLH<int,2>,Scaleform::HashsetNodeEntry<Scaleform::HashNode<int,Scaleform::AutoPtr<Scaleform::ArrayLH<Scaleform::WeakPtr<Scaleform::GFx::DisplayObject>,2,Scaleform::ArrayDefaultPolicy>>,Scaleform::IdentityHash<int>>,Scaleform::HashNode<int,Scaleform::AutoPtr<Scaleform::ArrayLH<Scaleform::WeakPtr<Scaleform::GFx::DisplayObject>,2,Scaleform::ArrayDefaultPolicy>>,Scaleform::IdentityHash<int>>::NodeHashF>>::add<Scaleform::HashNode<int,Scaleform::AutoPtr<Scaleform::ArrayLH<Scaleform::WeakPtr<Scaleform::GFx::DisplayObject>,2,Scaleform::ArrayDefaultPolicy>>,Scaleform::IdentityHash<int>>::NodeRef>(void*,Scaleform::HashNode<int,Scaleform::AutoPtr<Scaleform::ArrayLH<Scaleform::WeakPtr<Scaleform::GFx::DisplayObject>,2,Scaleform::ArrayDefaultPolicy>>,Scaleform::IdentityHash<int>>::NodeRef&,unsigned___int64)"
 1014204,0x1406d8ba0,0x1406c6da0,4,BGSProcedureFlightGrab::UpdateExecState(BGSProcessContext&)
@@ -61416,7 +61418,7 @@ id,fo4,vr,status,name
 1017890,0x14036b960,0x140352000,2,"BSBTreeFile::PageBasics<BGSCombinedCellGeometryDB::CDXInfoKey,4096>::MoveLeft(BSBTreeFile::PageBasics<BGSCombinedCellGeometryDB::CDXInfoKey,4096>::InteriorNode*,uint,uint,uint)"
 1017899,0x141b80270,0x141bff680,4,BSResource::`anonymous_namespace'::DevNull::DevNull(void)
 1017911,0x1410a7a60,0x1411297a0,4,CombatThreatMap::CombatThreatMap(void)
-1017925,0x145c0a890,0x143710550,2,NiColorData
+1017925,0x145c0a890,0x145c631a0,3,NiColorData
 1017934,0x140ab0c60,0x140ab6710,2,BSTValueEventSource<CurrentRadsPercentOfLethal>::SetValueIfDifferent(float&)
 1017939,0x140466520,0x14044f240,4,BSStorage::PrepareStreamBuffer(unsigned___int64)
 1017956,0x1419a93d0,0x141a2bcd0,4,"hkaSkeletonMapperUtils::checkRotation(hkaSkeletonMapperUtils::Params&,hkaSkeleton*,hkaSkeleton*,short,short,hkQsTransformf&,hkQsTransformf&)"
@@ -61575,7 +61577,7 @@ id,fo4,vr,status,name
 1020951,0x141a16dd0,0x141a99740,2,"hkbInternal::hksf_ungetc(int,hkbInternal::HksFile*)"
 1020961,0x140d81f50,0x140dd29e0,4,"Actor::InitiateFavorPackage(TESObjectREFR*,COMMAND_TYPE)"
 1020970,0x1438c9640,0x143924530,2,DAT_1438c9640
-1020974,0x145c0a120,0x143884f80,2,BSSkin__Instance
+1020974,0x145c0a120,0x145c62a60,3,BSSkin__Instance
 1020993,0x140e291d0,0x140e7d4a0,4,"AIProcess::SetLastTimeProcessed(float,bool)"
 1021001,0x141b11990,0x141b94310,2,BSTAlignedScrapArrayAllocatorBase::~BSTAlignedScrapArrayAllocatorBase(void)
 1021037,0x14655f3d0,0x1465c0530,2,DAT_14655f3d0
@@ -61988,7 +61990,7 @@ id,fo4,vr,status,name
 1027852,0x14371c3b0,0x1437445c8,2,DAT_14371c3b0
 1027858,0x145a5ce40,0x145abda80,2,DAT_145a5ce40
 1027893,0x141b20d70,0x141bace10,2,BSInputEnableManager::OtherEventEnabled(uint)
-1027899,0x145c0c0e8,0x1438883e0,2,NiPSysEmitterLifeSpanCtlr
+1027899,0x145c0c0e8,0x145c649f8,3,NiPSysEmitterLifeSpanCtlr
 1027901,0x142ceaeb0,0x142d1f210,2,DAT_142ceaeb0
 1027939,0x142e9a108,0x142edf878,3,bhkCharacterStateFloating_0
 1027944,0x143056778,0x14308c3b8,3,bnet__UgcListBlacklistedRequest_0
@@ -62157,7 +62159,7 @@ id,fo4,vr,status,name
 1030854,0x140001060,0x140001060,2,BGSAIWorldLocation::~BGSAIWorldLocation(void)
 1030855,0x141e601d0,0x141ee8b00,2,"hclBoneSpaceSkinPOperator::executeCpu(hclTransformSet&,hclBuffer&)"
 1030925,0x1438cae98,0x14392ac80,2,BSUtilityShader
-1030930,0x145c0b978,0x143886e18,2,NiBSplineCompColorInterpolator
+1030930,0x145c0b978,0x145c64288,3,NiBSplineCompColorInterpolator
 1030932,0x1424e3a20,0x14256daf0,2,"BSTObjectArena<BSTSmartPointer<NavMesh,BSTSmartPointerIntrusiveRefCount>,BSTObjectArenaScrapAlloc,32>::~BSTObjectArena<BSTSmartPointer<NavMesh,BSTSmartPointerIntrusiveRefCount>,BSTObjectArenaScrapAlloc,32>(void)"
 1030944,0x1401f6890,0x1402061a0,4,void Workshop::ExtraData::AddItem(TESObjectREFR& a_item)
 1030952,0x142537360,0x1425c1430,4,"MovementCorrection::ComputeCorrectionTargetPosVelAndIdle(IMovementState&,MovementCorrectionData&)"
@@ -62634,7 +62636,7 @@ id,fo4,vr,status,name
 1039191,0x142d8d4c8,0x142dce3c8,3,LoadingMenuData_0
 1039226,0x141d725e0,0x141dfad00,4,bhkWorld::RemovePhysicsSystem(hknpPhysicsSystem&)
 1039237,0x142c172f0,0x142c4c240,2,PTR_TryEnterCriticalSection_142c172f0
-1039253,0x140ae6960,0x140b00860,3,void Interface3D::Renderer::Offscreen_ClearLights()
+1039253,0x140ae6960,0x140b00f30,3,void Interface3D::Renderer::Offscreen_ClearLights()
 1039292,0x142d65880,0x142da6480,3,AutoRegisterCombatObject_CombatThreatLOF__0
 1039298,0x1410c2f30,0x141144cb0,2,"BSTArray<CombatBehaviorThread*,BSTArrayHeapAllocator>::Remove(uint,uint)"
 1039303,0x145a696a0,0x145acb430,2,DAT_145a696a0
@@ -63119,7 +63121,7 @@ id,fo4,vr,status,name
 1047166,0x140d307e0,0x140d7ae20,2,"BSTLocklessQueue::PtrMultiProdCons<TESBoundObject*,128,0>::Next(void)"
 1047167,0x142e004a8,0x142e42038,2,s_%s:%i_142e004a8
 1047187,0x1438cb810,0x14392b5f8,2,ImageSpaceEffectDepthOfField
-1047190,0x145c0c2f0,0x143888908,2,NiPSysSphereEmitter
+1047190,0x145c0c2f0,0x145c64c00,3,NiPSysSphereEmitter
 1047193,0x143762ae0,0x14378d310,3,BSTGlobalEvent__EventSource_ExplosiveIndicatorResultEvent_
 1047208,0x142d3e9f8,0x142d7bcd0,3,__MiscStatIncrementer_SandmanKill__Event__0
 1047235,0x142c83954,0x142cb89c4,2,DAT_142c83954
@@ -65661,7 +65663,7 @@ id,fo4,vr,status,name
 1088335,0x14292bbe0,0x1429857a0,2,BSGameDataSystemUtility::IsDLCMasterOrCCFile(char*)
 1088344,0x14148ffb0,0x1415154d0,4,"std::string::append(char*,unsigned___int64)"
 1088377,0x140eecaf0,0x140f67400,2,BSTEventSource<HUDExperienceUpdateEvent>::Notify(HUDExperienceUpdateEvent&)
-1088383,0x14609a060,0x14388abd0,2,BSMergeInstancedTriShape
+1088383,0x14609a060,0x1460f1d70,3,BSMergeInstancedTriShape
 1088391,0x1438cb4b0,0x14392bab0,2,BSShadowDirectionalLight
 1088393,0x140f40430,0x140fbd940,4,"BSTArray<BSTTuple<BSPathingSolution*,BSTSmartPointer<BSPathingSolution,BSTSmartPointerIntrusiveRefCount>>,BSScrapArrayAllocator>::Add<BSPathingSolution*,BSTSmartPointer<BSPathingSolution,BSTSmartPointerIntrusiveRefCount>>(BSPathingSolution*,BSTSmartPointer<BSPathingSolution,BSTSmartPointerIntrusiveRefCount>)"
 1088414,0x142d3e698,0x142d7b970,3,__ObjectiveStateToMiscStatHandler_0
@@ -65967,7 +65969,7 @@ id,fo4,vr,status,name
 1093767,0x142cf8498,0x142d2cb58,2,s_AllowWandering_142cf8498
 1093788,0x1406319d0,0x14061c320,4,"BSTArray<FOCollisionListener::ObjectDamageImpactData,BSTArrayHeapAllocator>::~BSTArray<FOCollisionListener::ObjectDamageImpactData,BSTArrayHeapAllocator>(void)"
 1093791,0x142972430,0x1429972a0,4,NiString::NiString(char*)
-1093808,0x145c0c2b8,0x143888898,2,NiPSysRotationModifier
+1093808,0x145c0c2b8,0x145c64bc8,3,NiPSysRotationModifier
 1093829,0x142c8a328,0x142cbf658,3,ConcreteObjectFormFactory_TESWaterForm_87_29_7__0
 1093843,0x1438be3c0,0x143913aa0,2,BSScript__Internal__CachedErrorMessageImpl__lambda_c5582e3d579d368083e3ddddf8321e64__
 1093869,0x140af8bb0,0x140b17160,4,"MapMarker::GetPlayerMapPosition(NiPoint3&,TESWorldSpace*,NiAVObject*)"
@@ -66880,7 +66882,7 @@ id,fo4,vr,status,name
 1109155,0x1400aa7a0,0x1400ab3b0,2,BSSimpleList<RunOncePackage*>::~BSSimpleList<RunOncePackage*>(void)
 1109162,0x1410b8420,0x14113a160,4,"CombatUtilities::IsInAttackRange(Actor*,TESObjectREFR*,float)"
 1109167,0x140748940,0x140736c00,2,"BSTScatterTableBase<BSTScatterTableTraits<ushort,ushort,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<ushort>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<ushort,ushort,BSTScatterTableDefaultKVStorage>>,8>>::SetAtImpl(ushort&,ushort&)"
-1109191,0x14609bf08,0x14388b968,2,BSPSysSubTexModifier
+1109191,0x14609bf08,0x1460f3c28,3,BSPSysSubTexModifier
 1109201,0x142329870,0x1423b3980,4,"Scaleform::HashSetBase<Scaleform::Render::PrimitiveFill*,Scaleform::Render::PrimitiveFill::PtrHashFunctor,Scaleform::Render::PrimitiveFill::PtrHashFunctor,Scaleform::AllocatorLH<Scaleform::Render::PrimitiveFill*,2>,Scaleform::HashsetCachedEntry<Scaleform::Render::PrimitiveFill*,Scaleform::Render::PrimitiveFill::PtrHashFunctor>>::RemoveAlt<Scaleform::Render::PrimitiveFill*>(Scaleform::Render::PrimitiveFill*&)"
 1109218,0x142df4bd8,0x142e36748,2,DAT_142df4bd8
 1109304,0x1405aabb0,0x140595690,4,TESIdleManager::GetIdleAnimRoot(TESObjectREFR&)
@@ -67599,7 +67601,7 @@ id,fo4,vr,status,name
 1121189,0x140c7bed0,0x140cc2b80,4,ReferenceEffect::InitializeBipedAnimHitEffect(ReferenceEffect*)
 1121197,0x1437c35c0,0x1437ff340,2,BSTDerivedCreator_CombatInventoryItemMagicT_CombatInventoryItemPotion_CombatMagicCasterChameleon__CombatObjectBase_
 1121200,0x14609a148,0x1460f1e58,2,DAT_14609a148
-1121213,0x145c0c078,0x1438882b8,2,NiPSysDragModifier
+1121213,0x145c0c078,0x145c64988,3,NiPSysDragModifier
 1121226,0x141a0b910,0x141a8e280,4,"hkbInternal::hks_obj_rawgeti(hkbInternal::lua_State*,hkbInternal::HksObject*,int,hkbInternal::HksObject*)"
 1121274,0x1417e1130,0x141863df0,4,saveFileHeader
 1121301,0x14379b978,0x1437d7558,2,AttackStopHandler
@@ -67783,7 +67785,7 @@ id,fo4,vr,status,name
 1124164,0x142c507e8,0x142c871c8,2,s_You_don't_have_enough_Magicka_142c507e8
 1124181,0x142c49ddc,0x142c806cc,2,DAT_142c49ddc
 1124212,0x1437c2e50,0x1437febd0,2,AutoRegisterCreator_CombatInventoryItemMagicT_CombatInventoryItemMagic_CombatMagicCasterChameleon__BSTCreateFactoryManager_unsignedint_CombatObjectBase_512__
-1124229,0x145c0b908,0x143886c70,2,NiBlendQuaternionInterpolator
+1124229,0x145c0b908,0x145c64218,3,NiBlendQuaternionInterpolator
 1124230,0x140e8b710,0x140ee0ea0,2,AIPerkData::AIPerkData(void)
 1124317,0x14379b208,0x1437d6af0,2,EscortActorPackageData
 1124327,0x14123d500,0x1412bf2b0,2,CombatAIFormulas::CalcPerchAttackTime(Actor*)
@@ -67919,7 +67921,7 @@ id,fo4,vr,status,name
 1126526,0x1409b7bb0,0x1409aa8c0,2,"CombatController::NotifyGroupMembers<CombatSuppressiveFireRequest>(CombatSuppressiveFireRequest&,Actor*)"
 1126530,0x1424f1860,0x14257b930,4,MovementControllerAI::KillAgentFunctor::operator()(MovementControllerAI::ActiveAgentSmartPtr&)
 1126546,0x142d4bec0,0x142d8ca40,3,AttackStopHandler_0
-1126560,0x145c0c3a0,0x143888010,2,NiPSysModifierFloatCtlr
+1126560,0x145c0c3a0,0x145c64cb0,3,NiPSysModifierFloatCtlr
 1126606,0x1401e9df0,0x1401f7da0,4,"`anonymous_namespace'::AccumulateSceneWithoutSkinnedDecals(NiCamera*,NiAVObject*,BSCullingProcess&)"
 1126626,0x143748360,0x143770750,3,AutoRegisterPathBuilderFactory_PathingRequestFlee_PathBuilderFlee__PathBuilderFleePath_
 1126633,0x143851dbb,0x1438ae77b,2,DAT_143851dbb
@@ -68747,7 +68749,7 @@ id,fo4,vr,status,name
 1140884,0x141ac8310,0x141b4ac90,4,"BSSoundHandle::SetSoundCategory(BSISoundCategory*,ushort)"
 1140896,0x1437be510,0x1437fa290,2,BSTDerivedCreator_CombatInventoryItemMagicT_CombatInventoryItemStaff_CombatMagicCasterStagger__CombatObjectBase_
 1140905,0x1438c64e8,0x14391c4f8,2,BSImagespaceShaderHDRDownSample16Lum
-1140909,0x146733118,0x14392a660,2,BSInstanceGroup
+1140909,0x146733118,0x14689b458,3,BSInstanceGroup
 1140928,0x140d719e0,0x140dc2300,4,Actor::DoesSwim(void)
 1140943,0x143804a38,0x1438408a8,2,DAT_143804a38
 1140944,0x14241d5c0,0x1424a76d0,4,"Scaleform::HeapPT::Granulator::Granulator(Scaleform::SysAllocPaged*,unsigned___int64,unsigned___int64,unsigned___int64)"
@@ -69465,7 +69467,7 @@ id,fo4,vr,status,name
 1152465,0x142daad38,0x142dec5f8,3,BSScript__NativeFunction2_TESObjectREFR_void_ActorValueInfoconst_float__0
 1152470,0x143822760,0x14385e4e0,2,BSScript__NativeFunction0_TESQuest_unsignedint_
 1152498,0x1438c99e0,0x143924b30,2,PTR_s_COLOR_ATTRIBUTE_1438c99e0
-1152502,0x145c0a4c0,0x143885a18,2,NiColorExtraData
+1152502,0x145c0a4c0,0x145c62d98,3,NiColorExtraData
 1152551,0x142de3e48,0x142e259a8,2,s_Creating_partition_map_142de3e48
 1152572,0x141c0c8f0,0x141c8c640,4,"NiControllerManager::NiControllerManager(NiAVObject*,bool)"
 1152623,0x140eb5fc0,0x140f242d0,4,PlayerCharacter::SetCurrentCommandTarget(TESObjectREFR*)
@@ -69561,7 +69563,7 @@ id,fo4,vr,status,name
 1154090,0x14137ad90,0x1413ff9a0,4,"BSTScatterTableBase<BSTScatterTableTraits<unsigned___int64,BSTSmallSharedArray<GameScript::ObjectBindPolicy::QueuedObject>,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<unsigned___int64>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<unsigned___int64,BSTSmallSharedArray<GameScript::ObjectBindPolicy::QueuedObject>,BSTScatterTableDefaultKVStorage>>,8>>::KillTable<void_(unsigned___int64&,BSTSmallSharedArray<GameScript::ObjectBindPolicy::QueuedObject>&)>(void_(&)(unsigned___int64&,BSTSmallSharedArray<GameScript::ObjectBindPolicy::QueuedObject>&),bool)"
 1154099,0x142d4bc80,0x142d8c800,2,s_BackupResponse_142d4bc80
 1154105,0x141bd5480,0x141c55c00,4,"NiSwitchStringExtraData::CopyMembers(NiSwitchStringExtraData*,NiCloningProcess&)"
-1154122,0x145c0c160,0x143888510,2,NiPSysFieldMagnitudeCtlr
+1154122,0x145c0c160,0x145c64a70,3,NiPSysFieldMagnitudeCtlr
 1154129,0x142df2f00,0x142e34a70,2,s_hkQsTranform_can_only_be_initial_142df2f00
 1154138,0x140624460,0x14060edb0,2,"BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::ConditionalRemoveAt<BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::AlwaysMatchFunctor>(BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>*,uint,TESTopicInfo*&,BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::AlwaysMatchFunctor&)"
 1154140,0x1424834b0,0x14250d5c0,4,png_do_write_intrapixel
@@ -69653,7 +69655,7 @@ id,fo4,vr,status,name
 1155667,0x1421414d0,0x1421cb5e0,4,"Scaleform::Render::ContextImpl::Context::destroyNativeNodes(Scaleform::List2<Scaleform::Render::ContextImpl::Entry,Scaleform::Render::ContextImpl::EntryListAccessor>&)"
 1155677,0x142d75568,0x142db6178,3,AutoRegisterFactory_BSTDerivedCreator_CombatPathT_CombatPath_CombatPathRequestGeneric_CombatPathingGoalPolicySearchWander_CombatPathingSearchPolicyStandard__CombatPathDestinationNone__CombatObjectBase__BSTCreateFactoryManager_unsignedint_CombatObjectBase_512___0
 1155734,0x14292da50,0x142988520,4,"futSetLastError(FutErrorCodeE,std::string)"
-1155790,0x14609bed0,0x14388b8e8,2,BSWArray
+1155790,0x14609bed0,0x1460f3bf0,3,BSWArray
 1155802,0x141a6e3f0,0x141af0d60,4,hknpCharacterProxyInternals::QueryCollector::reset(void)
 1155805,0x143872fd4,0x1438cf9a4,2,DAT_143872fd4
 1155807,0x141423cb0,0x1414a8e00,2,"BSScript::NativeFunction1<GameScript::RefrOrInventoryObj,bool,bool>::NativeFunction1<GameScript::RefrOrInventoryObj,bool,bool>(char*,char*,bool_(*)(BSScript::IVirtualMachine*,uint,GameScript::RefrOrInventoryObj*,bool),BSTSmartPointer<BSScript::IVirtualMachine,BSTSmartPointerIntrusiveRefCount>&)"
@@ -70060,7 +70062,7 @@ id,fo4,vr,status,name
 1162623,0x140fa0f10,0x141025640,4,"hkBitFieldBase<hkBitFieldStorage<hkArray<uint,hkContainerHeapAllocator>>>::trySetSize(int,int,int)"
 1162633,0x142c971a0,0x142ccc540,2,s_GetTransmitterDistance_>>_%0.2f_142c971a0
 1162647,0x142809160,0x1427df7b0,2,"BSPreCulledObjects::UpdateIDto3DMap(uint,NiAVObject*)"
-1162649,0x145c0bd18,0x143887288,2,NiPoint3InterpController
+1162649,0x145c0bd18,0x145c64628,3,NiPoint3InterpController
 1162739,0x142d23bf0,0x142d59820,2,s_RArmCondition_142d23bf0
 1162748,0x145adc0f8,0x145b3d4c8,2,DAT_145adc0f8
 1162758,0x1438a35f0,0x1438fffc0,2,__PathSmootherRayCastBuildNodesForLargeZDelta
@@ -70106,7 +70108,7 @@ id,fo4,vr,status,name
 1163300,0x14377bb30,0x1437aade0,2,DAT_14377bb30
 1163308,0x14015bb10,0x140162760,4,"TESLeveledList::AddLeveledObject(ushort,ushort,uchar,TESForm*,ContainerItemExtra*)"
 1163338,0x1437143cc,0x14373bcdc,2,DAT_1437143cc
-1163350,0x146098be0,0x14388a2f0,2,BSWindModifier
+1163350,0x146098be0,0x1460f0900,3,BSWindModifier
 1163374,0x141abea40,0x141b413c0,4,hkTrackerLayoutCalculator::_calcTypeSizeFromMember(hkTrackerTypeTreeNode*)
 1163376,0x1401412e0,0x140147f10,4,BGSKeywordForm::GetInstanceKeywordData(TBO_InstanceData*)
 1163378,0x141474300,0x1414f9670,4,"BSTBinaryHeap<GameScript::TimerEventHandler::WaitingTimer,GreaterThanOperator<GameScript::TimerEventHandler::WaitingTimer>,BSTArrayHeapAllocator>::PopImpl(void)"
@@ -70311,7 +70313,7 @@ id,fo4,vr,status,name
 1166288,0x1465946b0,0x1465f58b0,2,DAT_1465946b0
 1166302,0x1412d1d50,0x141356b60,4,"BSTArray<BSTSmartPointer<GameScript::Internal::LatentAnimationCallback,BSTSmartPointerIntrusiveRefCount>,BSTArrayHeapAllocator>::Clear(bool)"
 1166354,0x1408a07c0,0x1408934c0,4,"CombatController::CheckLOS(ActorStance&,NiPoint3&,NiPoint3&)"
-1166364,0x145c0a3a0,0x1438858f0,2,NiGeometry
+1166364,0x145c0a3a0,0x145c62cf0,3,NiGeometry
 1166392,0x140cc0720,0x140d07d70,4,FUN_140cc0720
 1166420,0x141893af0,0x141915da0,4,hkBaseSystem::quit(void)
 1166448,0x14384e338,0x14388a3c8,2,BSDebrisNode
@@ -70871,7 +70873,7 @@ id,fo4,vr,status,name
 1175845,0x142d5dde8,0x142d9e9e8,3,BSTDerivedCreator_CombatInventoryItemMagicT_CombatInventoryItemStaff_CombatMagicCasterWard__CombatObjectBase__0
 1175851,0x1406439e0,0x14062e610,4,"BSTArray<ActiveTriggers::TrapTriggerInfo,BSTArrayHeapAllocator>::Add(ActiveTriggers::TrapTriggerInfo&)"
 1175865,0x142014960,0x14204ad30,4,"hkaPredictiveBlockCompression::ScalarDecoder::decodeAdjacentFrames(uchar*,int,short*)"
-1175876,0x145a00eb0,0x14375c3e8,2,BSFaceGenBaseMorphExtraData
+1175876,0x145a00eb0,0x145a620f0,3,BSFaceGenBaseMorphExtraData
 1175878,0x143075d70,0x1430966e0,2,DAT_143075d70
 1175880,0x141a1db60,0x141aa04d0,4,"hkbInternal::hks::BytecodeWriter::dumpBlock(void*,unsigned___int64)"
 1175889,0x142c9c338,0x142cd1828,2,s_No_script_attached_to_object_con_142c9c338
@@ -72303,7 +72305,7 @@ id,fo4,vr,status,name
 1199339,0x142eb2cd8,0x142ef8a38,2,DAT_142eb2cd8
 1199364,0x14030a800,0x1402f0920,4,"DoorLock::IsAnOwner(Actor*,bool)"
 1199367,0x141b1f110,0x141ba1a70,4,AbstractHeap::CleanEnd(void)
-1199378,0x145c0a488,0x143885998,2,NiBinaryExtraData
+1199378,0x145c0a488,0x145c62d60,3,NiBinaryExtraData
 1199411,0x1422b7d50,0x142341e60,2,"Scaleform::GFx::AS3::VectorBase<ulong>::Splice<Scaleform::GFx::AS3::Instances::fl_vec::Vector_uint>(Scaleform::GFx::AS3::Value&,uint,Scaleform::GFx::AS3::Value*,Scaleform::GFx::AS3::Instances::fl_vec::Vector_uint&)"
 1199435,0x141351470,0x1413d6080,4,"GameScript::QuestMgrInternal::WaitingOnQuestStartScripts::AddWaitingScript(bool,uint,uint,BSScript::IVirtualMachine*)"
 1199460,0x14123c080,0x1412bde30,4,"CombatAIFormulas::CalcAdvanceRanges(Actor*,Actor*,CombatRange&)"
@@ -72500,7 +72502,7 @@ id,fo4,vr,status,name
 1202524,0x141011130,0x141092e00,4,CombatCoverActorUtilities::GetCoverType(Actor&)
 1202530,0x14302c760,0x143072930,2,s_Insufficient_memory_to_store_zTX_14302c760
 1202538,0x141b90bc0,0x141c0ffd0,4,bool NiMatrix3::SlowToEulerAngleXYZ(NiPoint3& a_angles)
-1202574,0x14609be98,0x14388b0b0,2,BSNodeReferences
+1202574,0x14609be98,0x1460f3bb8,3,BSNodeReferences
 1202629,0x1400e3840,0x1400e4440,4,ModelLoader::ModelLoader(void)
 1202650,0x14178f540,0x141812180,2,"`anonymous_namespace'::hknpClosestPointFuncs::compoundVsShape(hknpCollisionQueryContext*,hknpClosestPointsQuery&,hknpShapeQueryInfo&,hknpShape*,hknpQueryFilterData&,hknpShapeQueryInfo&,hkTransformf&,bool,hknpCollisionQueryCollector*)"
 1202717,0x1436dbc18,0x143703130,2,DAT_1436dbc18
@@ -74067,7 +74069,7 @@ id,fo4,vr,status,name
 1229058,0x142db8970,0x142dfa290,2,s_Missing_'}'_or_object_member_nam_142db8970
 1229082,0x14249c860,0x1425267c0,2,BSPathingSolution::GetType(void)
 1229098,0x142dab558,0x142dece18,2,s_ForceAddRagdollToWorld_142dab558
-1229119,0x146098db0,0x1436fffb8,2,BSOcclusionPlane
+1229119,0x146098db0,0x1460f0ad0,3,BSOcclusionPlane
 1229121,0x145b02d08,0x145b63ec8,2,DAT_145b02d08
 1229129,0x141d90670,0x141e18dc0,4,"`anonymous_namespace'::GatherConnectedBodies(hknpBSWorld&,hknpBodyId,hkArray<hknpBodyId,hkContainerHeapAllocator>&)"
 1229140,0x142753a90,0x142722180,4,"BSTScatterTableBase<BSTScatterTableTraits<unsigned___int64,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<unsigned___int64>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<unsigned___int64,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>,BSTScatterTableDefaultKVStorage>>,8>>::KillTable<void_(unsigned___int64&,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>&)>(void_(&)(unsigned___int64&,BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>&),bool)"
@@ -75245,7 +75247,7 @@ id,fo4,vr,status,name
 1249231,0x143080068,0x1430a0398,2,s_Cannot_do_integer_negation_on_a_n_143080068
 1249241,0x141329080,0x1413adcc0,4,GameScript::Internal::InventoryFilter::RemoveFilter(TESForm*)
 1249269,0x142546b90,0x1425d0c70,2,"BSTObjectArena<VelocityObstacle::ObstacleMovingSphere,BSTObjectArenaScrapAlloc,32>::Reserve(void)"
-1249278,0x14609be60,0x14388ab50,2,BSSegmentDataStorage
+1249278,0x14609be60,0x1460f3b80,3,BSSegmentDataStorage
 1249310,0x140626090,0x1406109e0,2,"BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::SetAt<BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor>(BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>*,uint,TESTopicInfo*&,BSTArray<uint,BSTArrayHeapAllocator>*&,BSTScatterTableKernel<BSTScatterTableTraits<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<TESTopicInfo*>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<TESTopicInfo*,BSTArray<uint,BSTArrayHeapAllocator>*,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor&)"
 1249330,0x142cdf740,0x142d13ad0,2,DAT_142cdf740
 1249372,0x142e8e998,0x142edd5b8,3,hclTaperedCapsuleShape_0
@@ -75966,8 +75968,8 @@ id,fo4,vr,status,name
 1261196,0x142c5e2c8,0x142c94fb0,2,s_FurnitureMarker_142c5e2c8
 1261200,0x141876e40,0x1418fadb0,4,"hkaSkeletonMapper::setMulWithScaling(hkaSkeletonMapperData::MappingType,hkQsTransformf&,hkQsTransformf&,hkQsTransformf&)"
 1261236,0x14292bc20,0x142985820,4,BSGameDataSystemUtility::ShouldRegisterArchive(char*)
-1261285,0x14609a0a0,0x1437c8df0,2,BSSceneGraph
-1261305,0x145c0bfd0,0x143888138,2,NiPSysAgeDeathModifier
+1261285,0x14609a0a0,0x1460f1db0,3,BSSceneGraph
+1261305,0x145c0bfd0,0x145c648e0,3,NiPSysAgeDeathModifier
 1261328,0x1437b6100,0x1437f1e30,2,BSTDerivedCreator_CombatPathingRequestGeneric_CombatPathingGoalPolicyFindCover_CombatPathingSearchPolicyStandard__BSPathingRequest_
 1261342,0x141ccfeb0,0x141d511e0,2,"BSTArray<CullingJob::BatchCull::BatchParam,BSTArrayHeapAllocator>::~BSTArray<CullingJob::BatchCull::BatchParam,BSTArrayHeapAllocator>(void)"
 1261348,0x140834280,0x140824a50,4,"HK2NINS(NiTransform&,hkQsTransformf&)"
@@ -76842,7 +76844,7 @@ id,fo4,vr,status,name
 1275651,0x142dab520,0x142decde0,2,s_FindAllReferencesOfType_142dab520
 1275674,0x14014e890,0x1401554c0,4,void TESContainer::FreeObjectList()
 1275678,0x14030b020,0x1402f1140,4,ActorLockData::operator=(ActorLockData&)
-1275681,0x146098d78,0x14388a718,2,BSFurnitureMarkerNode
+1275681,0x146098d78,0x1460f0a98,3,BSFurnitureMarkerNode
 1275686,0x1438ca1c8,0x143925fa0,2,BSWaterShaderMaterial
 1275700,0x142df1a48,0x142e335b8,2,s_hkVector4:setDot3_142df1a48
 1275710,0x142d3d3b0,0x142d7a5c8,3,CharacterCollisionMessagePlayerAdapter_0
@@ -77101,7 +77103,7 @@ id,fo4,vr,status,name
 1280270,0x14302ab70,0x143070d40,2,s_flow_in_14302ab70
 1280298,0x142daca50,0x142dee310,2,s_GetPositionY_142daca50
 1280327,0x140e386a0,0x140e8c970,4,"AIProcess::AreInitialSubGraphsLoaded(Actor&,IO_TASK_PRIORITY)"
-1280339,0x145c0c1d8,0x143888638,2,NiPSysInitialRotAngleCtlr
+1280339,0x145c0c1d8,0x145c64ae8,3,NiPSysInitialRotAngleCtlr
 1280369,0x1438be2e0,0x1439139c0,2,BSScript__Internal__CachedErrorMessageImpl__lambda_0ea3f8189c538f92a2fb24da35641954__
 1280398,0x1459daf9c,0x145a3c61c,2,DAT_1459daf9c
 1280433,0x142d779f0,0x142db8600,2,s_Change_Direction_142d779f0
@@ -77268,7 +77270,7 @@ id,fo4,vr,status,name
 1283239,0x14302a400,0x1430705d0,2,DAT_14302a400
 1283253,0x141d4aed0,0x141dd4ae0,2,BSD3DResourceCreator::ReleaseBufferRequested(BSGraphics::Buffer*)
 1283277,0x142280220,0x14230a330,4,"Scaleform::Render::Text::Paragraph::SetFormat(Scaleform::Render::Text::Allocator*,Scaleform::Render::Text::ParagraphFormat&)"
-1283316,0x145c0ba68,0x1438872c0,2,NiLightDimmerController
+1283316,0x145c0ba68,0x145c64378,3,NiLightDimmerController
 1283317,0x1438168f0,0x143852620,2,BSScript__NativeFunction1_Actor_bool_SpellItem_
 1283327,0x142df2808,0x142e34378,2,s_hkQuaternion:getAngle_142df2808
 1283333,0x141a0b300,0x141a8dc70,4,"hkbInternal::hks_obj_getfenv(hkbInternal::lua_State*,hkbInternal::HksObject*,hkbInternal::HksObject*)"
@@ -77512,7 +77514,7 @@ id,fo4,vr,status,name
 1287084,0x1418ae070,0x141930320,4,hkbClipGenerator::checkAtEnd(void)
 1287092,0x1438c9610,0x1439242c0,2,BSDFPrePassShader
 1287093,0x142271490,0x1422fb5a0,4,Scaleform::Render::Text::TextFormat::SetFontHandle(Scaleform::Render::Text::FontHandle*)
-1287097,0x145c0a0f0,0x143884f18,2,BSGeometry
+1287097,0x145c0a0f0,0x145c62a30,3,BSGeometry
 1287102,0x1437608e0,0x14378b110,3,BSTSingletonSDM_BSTGlobalEvent__EventSource_HUDModeEvent__BSTSingletonSDMOpStaticBuffer_
 1287124,0x141b11960,0x141b942e0,4,BSTAlignedScrapArrayAllocatorBase::Deallocate(void)
 1287159,0x141405770,0x14148a8c0,4,"GameScript::`anonymous_namespace'::mem_ObjectReference_FindAllReferencesOfType(BSScript::IVirtualMachine*,uint,TESObjectREFR*,TESForm*,float)"
@@ -77552,7 +77554,7 @@ id,fo4,vr,status,name
 1287697,0x14233f150,0x1423c9260,4,Scaleform::Render::MatrixPoolImpl::MatrixPool::MatrixPool(Scaleform::MemoryHeap*)
 1287729,0x1437191b0,0x1437410d8,2,DAT_1437191b0
 1287734,0x141a768f0,0x141af9260,4,hknpRagdollKeyFrameHierarchyController::updateControlData(hknpRagdollKeyFrameHierarchyUtility::ControlData&)
-1287767,0x145c08ee8,0x143884b20,2,BSGeometrySegmentData
+1287767,0x145c08ee8,0x145c61828,3,BSGeometrySegmentData
 1287774,0x142defc88,0x142e317e8,2,s_MiskippedSinceNoPredictedHit_142defc88
 1287784,0x140bb7290,0x140bc7f00,3,FUN_140bb7290
 1287817,0x1401322b0,0x140138eb0,2,TESFile::GetThreadSafeFile(uint)
@@ -77814,7 +77816,7 @@ id,fo4,vr,status,name
 1292380,0x1405888b0,0x1405733d0,4,BGSRelationship::GetFamilyRelationship(void)
 1292409,0x1427b3f20,0x142784c90,4,BSPrecomputedVisibility::BackgroundQuery::~BackgroundQuery(void)
 1292415,0x142c958a0,0x142ccac40,2,s_Reference_%s_is_not_in_dialogue_s_142c958a0
-1292428,0x145c0a418,0x143885bc8,2,NiSkinData
+1292428,0x145c0a418,0x145c62e60,3,NiSkinData
 1292433,0x142ea5850,0x142eecb20,2,s_The_BSLookAtModifier_requires_at_142ea5850
 1292439,0x1401f5330,0x140204c40,4,bool Workshop::RequestScrapPlacementItem(ContextData& a_context)
 1292464,0x140c0c100,0x140c1f600,4,PipboyInventoryData::SortItems(PipboyInventoryData::SORT_ON_FIELD)
@@ -77915,7 +77917,7 @@ id,fo4,vr,status,name
 1293960,0x14371c380,0x143744598,2,DAT_14371c380
 1293994,0x140b131e0,0x140b33170,4,"ArrayQuickSortRecursive<WorkbenchMenuBase::ModChoiceData,_lambda_139aa64f2301610636e3611088f8e106_,BSTArrayHeapAllocator>(BSTArray<WorkbenchMenuBase::ModChoiceData,BSTArrayHeapAllocator>&,_lambda_139aa64f2301610636e3611088f8e106_&,uint,uint)"
 1294006,0x143816f40,0x143852c70,2,BSScript__NativeFunction1_Actor_int_Actor_
-1294007,0x145c0c0b8,0x143888360,2,NiPSysEmitterDeclinationVarCtlr
+1294007,0x145c0c0b8,0x145c649c8,3,NiPSysEmitterDeclinationVarCtlr
 1294022,0x142537aa0,0x1425c1b70,4,"MovementCorrection::ComputeCorrectionFixedDelta(IMovementState&,MovementCorrectionData&)"
 1294041,0x1438be1c0,0x1439138a0,2,BSScript__CompiledScriptLoader
 1294104,0x1438a3990,0x143900360,2,DAT_1438a3990
@@ -78108,7 +78110,7 @@ id,fo4,vr,status,name
 1296961,0x140379e30,0x140360520,4,BGSLoadedReferenceCollection::BGSLoadedReferenceCollection(void)
 1296966,0x142c50828,0x142c87208,2,s_You_can_only_cast_Powers_once_pe_142c50828
 1296982,0x1423e8e30,0x142472f40,4,Scaleform::Render::Text::Highlighter::SetSelectColor(Scaleform::Render::Color&)
-1297030,0x145c0b948,0x143886d48,2,NiBSplineBasisData
+1297030,0x145c0b948,0x145c64258,3,NiBSplineBasisData
 1297042,0x142537330,0x1425c1400,4,MovementCorrection::SetTargetLocation(NiPoint3&)
 1297076,0x141c6ead0,0x141cee8f0,4,"NiPSysDragFieldModifier::UpdateNoAttenuationNoDirNoDist(float,NiPSysData*)"
 1297095,0x140344dd0,0x14032b080,4,TESObjectMISC::GetDefaultMod(void)
@@ -78279,7 +78281,7 @@ id,fo4,vr,status,name
 1299822,0x1400f73d0,0x1400f7470,4,"TES::MoveInteriorCellToBufferPosition(TESObjectCELL*,uint)"
 1299823,0x14142a3f0,0x1414af540,2,"BSScript::NativeLatentFunction3<TESObjectREFR,BGSLocation*,BGSKeyword*,BGSMessage*,BGSLocation*>::NativeLatentFunction3<TESObjectREFR,BGSLocation*,BGSKeyword*,BGSMessage*,BGSLocation*>(char*,char*,bool_(*)(BSScript::IVirtualMachine*,uint,TESObjectREFR*,BGSKeyword*,BGSMessage*,BGSLocation*),BSTSmartPointer<BSScript::IVirtualMachine,BSTSmartPointerIntrusiveRefCount>&)"
 1299846,0x14019e650,0x1401a66b0,2,"AddUnique<SubgraphIdentifier,BSScrapArrayAllocator>(BSTArray<SubgraphIdentifier,BSScrapArrayAllocator>&,SubgraphIdentifier&)"
-1299851,0x146733278,0x14392cdc0,2,BSLightingShaderPropertyUShortController
+1299851,0x146733278,0x14689b938,3,BSLightingShaderPropertyUShortController
 1299868,0x1438658f0,0x1438c0638,2,hknpLodShape
 1299869,0x142d39830,0x142d76850,2,DAT_142d39830
 1299873,0x1403ae720,0x140394f10,2,TESObjectCELL::GetGroupBlockKey(void)
@@ -79610,7 +79612,7 @@ id,fo4,vr,status,name
 1321193,0x142d478e8,0x142d87cb8,3,MovementControllerNPC_5
 1321196,0x140e34290,0x140e88560,4,"BSTArray<EquippedItem,BSTArrayHeapAllocator>::DestructItems(uint,uint)"
 1321208,0x1424dfe70,0x142569f40,4,"`anonymous_namespace'::BreakNavmeshAlongCellBoundaries(BSTSmartPointer<NavMesh,BSTSmartPointerIntrusiveRefCount>&,BSScrapArray<BSTSmartPointer<NavMesh,BSTSmartPointerIntrusiveRefCount>>&)"
-1321210,0x1458e29d8,0x143706f08,2,BSDismembermentExtraData
+1321210,0x1458e29d8,0x145944508,3,BSDismembermentExtraData
 1321216,0x141b70390,0x141bef7a0,2,BSResource::Archive2::KillSDM(void)
 1321220,0x1425337b0,0x1425bd880,2,BSTEventSource<BSPathEvent>::~BSTEventSource<BSPathEvent>(void)
 1321281,0x1421a02a0,0x14222a3b0,2,Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::XML>::SetPtr(Scaleform::GFx::AS3::Instances::fl::XML*)
@@ -81949,7 +81951,7 @@ id,fo4,vr,status,name
 1359488,0x14302ac20,0x143070df0,2,DAT_14302ac20
 1359515,0x145a5cfe0,0x145abdc20,2,DAT_145a5cfe0
 1359547,0x1438cb7a8,0x14392b520,2,ImageSpaceEffectRefraction
-1359552,0x145c0c288,0x143888828,2,NiPSysRadialFieldModifier
+1359552,0x145c0c288,0x145c64b98,3,NiPSysRadialFieldModifier
 1359613,0x1402f1dd0,0x1402d7ba0,2,BGSMod::Attachment::Mod::GetLooseMod(void)
 1359618,0x142e39550,0x142e7eac0,2,DAT_142e39550
 1359650,0x140230310,0x1402403e0,2,"`anonymous_namespace'::hknpCastShapeFuncs::shapeCastFlipped<&`anonymous_namespace'::hknpCastShapeFuncs::castShapeFunc<hknpHeightFieldShape>(hknpCollisionQueryContext*,hknpShapeCastQuery&,hknpShapeQueryInfo&,hknpShape*,hknpQueryFilterData&,hknpShapeQueryInfo&,hkTransformf&,bool,hknpCollisionQueryCollector*,hknpCollisionQueryCollector*)>(hknpCollisionQueryContext*,hknpShapeCastQuery&,hknpShapeQueryInfo&,hknpShape*,hknpQueryFilterData&,hknpShapeQueryInfo&,hkTransformf&,bool,hknpCollisionQueryCollector*,hknpCollisionQueryCollector*)"
@@ -82159,7 +82161,7 @@ id,fo4,vr,status,name
 1363188,0x143822bb0,0x14385e930,2,BSScript__NativeFunction2_BSScript__StaticFunctionTag_void_unsignedint_float_
 1363192,0x1437141cc,0x14373badc,2,DAT_1437141cc
 1363204,0x1410a7ae0,0x141129820,4,CombatThreatMap::UpdateThreats(void)
-1363217,0x145c0a910,0x143886788,2,NiBlendTransformInterpolator
+1363217,0x145c0a910,0x145c63220,3,NiBlendTransformInterpolator
 1363278,0x1459d96d4,0x145a3ad64,2,DAT_1459d96d4
 1363310,0x142d76128,0x142db6d38,3,CombatPathingRequestGeneric_CombatPathingGoalPolicySearchWander_CombatPathingSearchPolicyStandard__0
 1363333,0x142ed1a40,0x142f17b10,2,s_displaying_142ed1a40
@@ -82237,7 +82239,7 @@ id,fo4,vr,status,name
 1364343,0x140155450,0x14015c080,4,"BGSTypedFormValuePair::Clear(BSTArray<BSTTuple<TESForm*,BGSTypedFormValuePair::SharedVal>,BSTArrayHeapAllocator>*&)"
 1364360,0x1401a8d90,0x1401b0df0,2,BGSInventoryItemEvent::`anonymous_namespace'::QEventSource(void)
 1364369,0x140846f30,0x140839c30,4,CombatBehaviorContextChargingMovement::CalcAllowSprintChance(void)
-1364429,0x146723188,0x14391fd78,2,BSPackedCombinedSharedGeomDataExtra
+1364429,0x146723188,0x146885be0,3,BSPackedCombinedSharedGeomDataExtra
 1364431,0x1421a9d40,0x142233e50,2,"Scaleform::ArrayDataBase<Scaleform::GFx::AS3::Abc::MetadataInfo*,Scaleform::AllocatorLH_POD<Scaleform::GFx::AS3::Abc::MetadataInfo*,338>,Scaleform::ArrayDefaultPolicy>::Reserve(void*,unsigned___int64)"
 1364445,0x1459d9c20,0x145a3b2b0,2,DAT_1459d9c20
 1364451,0x142c750a8,0x142ca9df8,3,ConcreteFormFactory_TESAmmo_44__0
@@ -82951,7 +82953,7 @@ id,fo4,vr,status,name
 1376336,0x140e37ec0,0x140e8c190,4,"AIProcess::SetActorsDetectionEvent(Actor*,NiPoint3&,int,TESObjectREFR*)"
 1376347,0x142327430,0x1423b1540,4,"Scaleform::ArrayDataBase<Scaleform::Ptr<Scaleform::Render::Fence>,Scaleform::AllocatorLH<Scaleform::Ptr<Scaleform::Render::Fence>,2>,Scaleform::ArrayConstPolicy<128,64,1>>::ResizeNoConstruct(void*,unsigned___int64)"
 1376350,0x1438caf18,0x14392af18,2,BSMultiIndexTriShape
-1376354,0x145c0b9f8,0x143886fe0,2,NiColorExtraDataController
+1376354,0x145c0b9f8,0x145c64308,3,NiColorExtraDataController
 1376355,0x140e8b800,0x140ee0f90,2,`anonymous_namespace'::EditorDeadClothCacheExtraData::EditorDeadClothCacheExtraData(void)
 1376367,0x14008db30,0x14008e740,2,ExtraDataList::GetAshPileRef(void)
 1376378,0x14072bcd0,0x140719f10,4,CONDITION_ITEM_DATA::GetLinkedKeyword(void)
@@ -83591,7 +83593,7 @@ id,fo4,vr,status,name
 1387083,0x140c28560,0x140c3c630,4,_lambda_dce3c2e47ac3a8c08604a10971c43ac9_::operator()
 1387084,0x1438242e8,0x143860078,2,BSTEventSink_TESQuestInitEvent_
 1387106,0x14609a118,0x1460f1e28,2,DAT_14609a118
-1387119,0x145c0c048,0x143888248,2,NiPSysColorModifier
+1387119,0x145c0c048,0x145c64958,3,NiPSysColorModifier
 1387126,0x142ea7480,0x142eee740,2,DAT_142ea7480
 1387157,0x1400e1ac0,0x1400e26c0,4,QueuedReference::QueueModels(void)
 1387190,0x1437fc6a0,0x1438384b0,2,BSTDerivedCreator_CombatPathT_CombatSharedPathT_CombatCoveredPath__CombatPathRequestFlight_CombatPathDestinationActor__CombatObjectBase_
@@ -83635,7 +83637,7 @@ id,fo4,vr,status,name
 1387720,0x14308a530,0x1430a9fc0,3,BSImagespaceShaderBlurY5_270CS_1
 1387722,0x142d65190,0x142da5d90,3,BSTDerivedCreator_CombatTargetSelectorStandard_CombatObjectBase__0
 1387728,0x142cb0af8,0x142cdfa58,2,s_Disable_142cb0af8
-1387733,0x145fff0a8,0x143889ee0,2,BSMultiBound
+1387733,0x145fff0a8,0x1460571c0,3,BSMultiBound
 1387735,0x145a68fb0,0x145acad80,2,DAT_145a68fb0
 1387749,0x142c4fd20,0x142c86700,3,TESModelDB__TESQueuedHandles_1
 1387750,0x142123ce0,0x1421addf0,4,Scaleform::String::operator+=(Scaleform::String&)
@@ -83930,7 +83932,7 @@ id,fo4,vr,status,name
 1392391,0x1423351c0,0x1423bf2d0,2,"Scaleform::ArrayDataBase<Scaleform::Render::HAL::MaskStackEntry,Scaleform::AllocatorLH<Scaleform::Render::HAL::MaskStackEntry,2>,Scaleform::ArrayConstPolicy<0,8,1>>::ResizeNoConstruct(void*,unsigned___int64)"
 1392412,0x142d4be90,0x142d8ca10,3,AttackWinStartHandler_0
 1392417,0x142c977f8,0x142cccb68,3,TESLoadScreen_0
-1392431,0x145c0c370,0x143888a20,2,BSPSysRecycleBoundModifier
+1392431,0x145c0c370,0x145c64c80,3,BSPSysRecycleBoundModifier
 1392463,0x140677fb0,0x140666270,4,"std::vector<FanFgResidualS>::_Destroy(FanFgResidualS*,FanFgResidualS*)"
 1392465,0x1421b1c60,0x14223bd70,4,"Scaleform::ArrayBase<Scaleform::ArrayData<Scaleform::GFx::AS3::Abc::MetadataInfo::Item,Scaleform::AllocatorLH<Scaleform::GFx::AS3::Abc::MetadataInfo::Item,338>,Scaleform::ArrayDefaultPolicy>>::PushDefault(void)"
 1392476,0x1411f7a40,0x1412797f0,4,"CombatPathUtilities::CreatePath(Actor*,BSPathingLocation&,float,CombatFlagsT<__int64>)"
@@ -84443,7 +84445,7 @@ id,fo4,vr,status,name
 1400790,0x142c17ce8,0x142c4cd48,2,PTR__HUGE_142c17ce8
 1400834,0x14192b430,0x1419ad760,4,hkpFixedConstraintData* hkpFixedConstraintData::ctor()
 1400903,0x1412c64c0,0x14134b2d0,4,GameScript::FormOrInventoryObj::FormOrInventoryObj(unsigned___int64)
-1400916,0x146099ff8,0x143889f58,2,BSNiNode
+1400916,0x146099ff8,0x1460f3b60,3,BSNiNode
 1400931,0x145c0bf28,0x145c64838,2,NiPSysMeshUpdateModifier
 1400933,0x142ceacf0,0x142d1f040,3,BSFaceGenModel_0
 1400944,0x142df2cc8,0x142e34838,2,s_hkQsTransform:getTranslation_142df2cc8
@@ -84689,7 +84691,7 @@ id,fo4,vr,status,name
 1404634,0x140cdb160,0x140d249d0,4,BGSSaveLoadFormIDMap::AddFormID(uint)
 1404647,0x142eb2e00,0x142ef8b60,2,PTR_FUN_142eb2e00
 1404655,0x1420b52e0,0x14213f140,4,Scaleform::GFx::AS3::IsScaleformGFx(Scaleform::GFx::AS3::Instances::fl::Namespace&)
-1404667,0x145c0a5b0,0x143885d48,2,NiTriStrips
+1404667,0x145c0a5b0,0x145c62ee8,3,NiTriStrips
 1404668,0x1414205e0,0x1414a56b0,2,"GameScript::`anonymous_namespace'::WriteInventoryObj<_lambda_ace49bd87ed911e5fb91d96451d08c3e_>(TESObjectREFR&,ushort,_lambda_ace49bd87ed911e5fb91d96451d08c3e_&)"
 1404698,0x1417eca80,0x14186f780,4,`anonymous_namespace'::Writer::writeObjectReference(hkDataObject&)
 1404709,0x141cce490,0x141d4dee0,2,"BSCullingProcess::ProcessNonRecurse(NiCamera*,NiAVObject*)"
@@ -84776,7 +84778,7 @@ id,fo4,vr,status,name
 1406189,0x141327540,0x1413ac180,4,"GameScript::InventoryEventHandler::RemoveAllInventoryEventFilters(BSTSmartPointer<BSScript::Object,BSTSmartPointerIntrusiveRefCount>&)"
 1406203,0x1438244f0,0x143860280,2,BSTEventSink_TESOnPCDialogueTargetEvent_
 1406216,0x142e00408,0x142e41f98,3,hkServerProcessHandler_1
-1406233,0x145c0c250,0x143888790,2,NiPSysPlanarCollider
+1406233,0x145c0c250,0x145c64b60,3,NiPSysPlanarCollider
 1406250,0x1424835a0,0x14250d6b0,4,png_do_write_transformations
 1406261,0x142d92298,0x142dd3ad8,3,BSScript__IObjectHandlePolicy_0
 1406270,0x141b67400,0x141be6810,4,BSUDPSocket::BSUDPSocket(void)
@@ -85608,7 +85610,7 @@ id,fo4,vr,status,name
 1419906,0x14371c3f8,0x143744610,2,DAT_14371c3f8
 1419925,0x1410559c0,0x1410d76f0,4,"CombatMagicCasterWard::CheckForHostileTarget(CombatController*,bool)"
 1419936,0x142d4bc50,0x142d8c7d0,3,DoNothingUnhandledPolicy_BSFixedString__0
-1419954,0x145c0c130,0x143888498,2,NiPSysEmitterSpeedCtlr
+1419954,0x145c0c130,0x145c64a40,3,NiPSysEmitterSpeedCtlr
 1419977,0x141b139a0,0x141b96320,4,"BSTimer::SetGlobalTimeMultiplier(float,bool)"
 1419991,0x14002d510,0x14002e110,2,BSTGlobalEvent::EventSource<AnimationDataSetupEvent>::EventSource<AnimationDataSetupEvent>(BSTGlobalEvent::KillSDMEventSource*)
 1420001,0x1409f0a50,0x1409efd90,2,BGSObjectInstanceExtra::ForEachModIndexData<_lambda_6698172e58550aaf5232b719c08ca633_>(_lambda_6698172e58550aaf5232b719c08ca633_&)
@@ -85787,7 +85789,7 @@ id,fo4,vr,status,name
 1422949,0x141326cb0,0x1413ab8f0,4,"GameScript::InventoryEventHandler::SaveGame(BSScript::IVMSaveLoadInterface&,BSStorage&)"
 1422957,0x1409b71d0,0x1409a9ee0,4,"ArrayQuickSortRecursive<BSTTuple<float,CombatController*>,_lambda_906c912406b860f26c3f0094a73ca3e5_,BSTArrayHeapAllocator>(BSTArray<BSTTuple<float,CombatController*>,BSTArrayHeapAllocator>&,_lambda_906c912406b860f26c3f0094a73ca3e5_&,uint,uint)"
 1422969,0x142eb4210,0x142ef9f80,2,s_optional_142eb4210
-1422991,0x145c0b9c0,0x143886e90,2,NiBSplineFloatInterpolator
+1422991,0x145c0b9c0,0x145c642d0,3,NiBSplineFloatInterpolator
 1423012,0x142df2760,0x142e342d0,2,s_hkQuaternion:setAxisAngle_142df2760
 1423023,0x141631820,0x1416b91e0,4,"BSTScatterTableDefaultKVStorage<BSFixedString,BShkbUtils::SavedSyncClipGenData>::BSTScatterTableDefaultKVStorage<BSFixedString,BShkbUtils::SavedSyncClipGenData>(BSFixedString&,BShkbUtils::SavedSyncClipGenData&)"
 1423025,0x140b056d0,0x140b23ea0,4,ButtonHintDataVector::ButtonHintDataVector(Scaleform::GFx::Movie&)
@@ -85974,7 +85976,7 @@ id,fo4,vr,status,name
 1425819,0x142eaf9f0,0x142ef5750,2,PTR_FUN_142eaf9f0
 1425822,0x142dfb358,0x142e3ced8,2,s_tostring_did_not_return_a_string_142dfb358
 1425834,0x1438c66c0,0x14391c6d0,2,BSImagespaceShaderHDRTonemapBlendCinematic
-1425837,0x1467332f0,0x14392cfb0,2,BSNiAlphaPropertyTestRefController
+1425837,0x1467332f0,0x14689b9b0,3,BSNiAlphaPropertyTestRefController
 1425846,0x142ea25d8,0x142ee98a8,2,s_TthkbAnimatedSkeletonGenerator::_142ea25d8
 1425865,0x1404b6770,0x14049f7e0,2,"BSSimpleList<MESSAGEBOX_BUTTON*>::RemoveAll(void_(*)(BSSimpleList<MESSAGEBOX_BUTTON*>*,void*),void*)"
 1425899,0x1403f4cc0,0x1403dcf60,4,TESObjectREFR::SetVisibleDistant(bool)
@@ -86147,7 +86149,7 @@ id,fo4,vr,status,name
 1428325,0x142ec1950,0x142f07a10,2,PTR_LAB_142ec1950
 1428340,0x14270e570,0x1426dcc60,2,BSScript::Internal::ReadableStringTable::GetScrapPageArena(void)
 1428366,0x140c7bb40,0x140cc27d0,4,ReferenceEffect::~ReferenceEffect(void)
-1428388,0x145c0bce8,0x143886868,2,NiExtraDataController
+1428388,0x145c0bce8,0x145c645f8,3,NiExtraDataController
 1428390,0x143816b70,0x1438528a0,2,BSScript__NativeFunction0_Actor_Actor_
 1428433,0x1412aba50,0x141327780,2,BSTEventSource<BGSAppPausedEvent>::Notify(BGSAppPausedEvent&)
 1428447,0x1402f1830,0x1402d7600,2,BGSMod::Attachment::Mod::Data::GetSaveSize(void)
@@ -86815,7 +86817,7 @@ id,fo4,vr,status,name
 1438953,0x142113d10,0x14219de40,4,"MenuCursor::GetCursorConstraints(float&,float&,float&,float&)"
 1438956,0x141ac95d0,0x141b4bf50,4,BSAudioManager::SyncedPlaybackManager::HandleStop(BSGameSound&)
 1438975,0x146577d68,0x1465d9228,2,DAT_146577d68
-1438983,0x1458e2e98,0x1437080b8,2,BGSAddonNodeSoundHandleExtra
+1438983,0x1458e2e98,0x1459449a8,3,BGSAddonNodeSoundHandleExtra
 1438990,0x1401f30f0,0x140202a20,2,Workshop::DumpPowerGrids(TESObjectREFR&)
 1439008,0x140c09f70,0x140c1d470,2,"BSTScatterTableKernel<BSTScatterTableTraits<int,PipboyInventoryData::ItemEntry*,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<int>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<int,PipboyInventoryData::ItemEntry*,BSTScatterTableDefaultKVStorage>>,8>>::NoOpFunctor(int&,PipboyInventoryData::ItemEntry*&)"
 1439036,0x142d80eb8,0x142dc1ad8,3,CombatPathT_CombatSharedPathT_CombatPath__CombatPathRequestFlight_CombatPathDestinationActor__0
@@ -86828,7 +86830,7 @@ id,fo4,vr,status,name
 1439182,0x1422d4430,0x14235e540,4,Scaleform::Render::DICommand_FillRect::DICommand_FillRect(Scaleform::Render::DICommand_FillRect&)
 1439186,0x140c7c190,0x140cc2e40,4,ReferenceEffect::CheckAge(void)
 1439199,0x141b20fc0,0x141bad060,2,BSInputEnableManager::EndSaveLoad(void)
-1439210,0x145c0c338,0x1438889b8,2,NiPSysVortexFieldModifier
+1439210,0x145c0c338,0x145c64c48,3,NiPSysVortexFieldModifier
 1439224,0x1438c4e4c,0x14391ae14,2,DAT_1438c4e4c
 1439227,0x142d3ea40,0x142d7bd18,3,BSTEventSink_AssaultCrime__Event__0
 1439245,0x141c1bb80,0x141c9b8d0,4,NiQuatTransform::HierInvert(NiQuatTransform&)
@@ -87002,7 +87004,7 @@ id,fo4,vr,status,name
 1442279,0x145a5c920,0x145abd560,2,DAT_145a5c920
 1442287,0x142cf7da8,0x142d2c468,3,BGSProcedurePursue_0
 1442297,0x141accf10,0x141b4f890,4,BSAudioManager::GetListenerDistance(NiPoint3&)
-1442326,0x145c0bbc8,0x1438877d0,2,BSGrabIKNote
+1442326,0x145c0bbc8,0x145c644d8,3,BSGrabIKNote
 1442352,0x1426f3c20,0x1426c2310,4,"BSScript::ObjectTypeInfo::GetStaticFunction(BSFixedString&,BSTSmartPointer<BSScript::IFunction,BSTSmartPointerIntrusiveRefCount>&,bool)"
 1442370,0x14029ddd0,0x140284090,4,_lambda_8f881acc21f704ae5ecdcf7d9954108e_::operator()
 1442410,0x14384fb60,0x1438abe40,2,BSSmallBlockAllocatorUtil__TLockingUserPool_48_BSGraphics__ResourceCacheAllocator_BSNonReentrantSpinLock_
@@ -87349,7 +87351,7 @@ id,fo4,vr,status,name
 1448007,0x141b6b150,0x141bea560,4,sub_141B6B150
 1448026,0x141bbea90,0x141c3f1d0,4,"NiTLargeArray<BSFixedString,NiTNewInterface<BSFixedString>>::RemoveAll(void)"
 1448039,0x1403fdac0,0x1403e5dc0,4,"TESObjectREFR::InitWorn(BSTSmartPointer<BipedAnim,BSTSmartPointerIntrusiveRefCount>&)"
-1448044,0x1467218c0,0x1437177e8,2,BSShaderTextureSet
+1448044,0x1467218c0,0x146877fd0,3,BSShaderTextureSet
 1448091,0x143846b20,0x143882c30,2,BSSystemFileStreamer__Streamer__PhysicalReadThread
 1448097,0x141ec9600,0x141f76f10,4,"hkaSplineCompressedAnimation::deinterleaveTransform(hkQsTransformf*,int,int,int,int,hkArray<hkVector4f,hkContainerHeapAllocator>&,hkArray<hkVector4f,hkContainerHeapAllocator>&,hkArray<hkVector4f,hkContainerHeapAllocator>&)"
 1448098,0x142c663c8,0x142c9d4c8,3,Workshop__WorkshopReferenceEventSink_0
@@ -87549,7 +87551,7 @@ id,fo4,vr,status,name
 1451490,0x1413865c0,0x14140b190,3,"bool GameScript::`anonymous_namespace'::PlayIdleAction(Actor* a_actor, BGSAction* a_action, TESObjectREFR* a_target, BSScript::IVirtualMachine* a_vm, std::uint32_t a_stackID)"
 1451503,0x1413d9f00,0x14145f050,4,"GameScript::`anonymous_namespace'::mem_ScriptObject_UnregisterForAllRemoteEvents(BSScript::IVirtualMachine*,uint,BSScript::Object*)"
 1451525,0x14190f250,0x141991500,4,"hknpCollision2DFastProcessUtil::collideWithInteriorTriangle(hknpSimulationThreadContext&,hknpModifierSharedData&,hkTransformf&,uint,hknpCdBody&,hknpCdBody&,hknpGskCollisionCache*,hknpGskCollisionCache*,hknpManifold*)"
-1451554,0x145c0a578,0x143885c80,2,NiSwitchStringExtraData
+1451554,0x145c0a578,0x145c62eb0,3,NiSwitchStringExtraData
 1451583,0x140c0c260,0x140c1f760,4,PipboyInventoryData::GetIndexFromObjectID(uint)
 1451604,0x1424744b0,0x1424fe5c0,4,"Scaleform::Render::GlyphQueue::Init(Scaleform::Render::GlyphEvictNotifier*,uint,uint,uint,uint,uint,bool)"
 1451605,0x1437a7290,0x1437e2e70,2,AutoRegisterCreator_StopFloatingHandler_BSTCreateFactoryManager_BSFixedString_IHandlerFunctor_Actor_BSFixedString__256__
@@ -88083,14 +88085,14 @@ id,fo4,vr,status,name
 1459867,0x1418c88e0,0x14194ab90,2,hkbAttachmentTargets::~hkbAttachmentTargets(void)
 1459899,0x140e43a10,0x140e97ce0,4,"AIProcess::ChangePackage(Actor*,TESPackage*)"
 1459927,0x141a16de0,0x141a99750,2,"hkbInternal::hksf_fgets(char*,int,hkbInternal::HksFile*)"
-1459949,0x145c0a130,0x143884fa8,2,NiIntegerExtraData
+1459949,0x145c0a130,0x145c62a70,3,NiIntegerExtraData
 1459972,0x141b119a0,0x141b94320,4,"BSTSmallArrayHeapAllocatorCore::Allocate(uint,uint,uint)"
 1460040,0x145ada510,0x145b3bcc0,2,DAT_145ada510
 1460046,0x142d75948,0x142db6558,3,BSTDerivedCreator_CombatPathT_CombatPath_CombatPathRequestGeneric_CombatPathingGoalPolicyInvestigateLocation_CombatPathingSearchPolicyStandard__CombatPathDestinationLocation__CombatObjectBase__0
 1460049,0x1437ed370,0x1437f2640,2,AutoRegisterFactory_BSTDerivedCreator_CombatPathT_CombatCoveredPath_CombatPathRequestGeneric_CombatPathingGoalPolicyFindFlankCover_CombatPathingSearchPolicyStandard__CombatPathDestinationNone__CombatObjectBase__BSTCreateFactoryManager_unsignedint_CombatObjectBase_512__
 1460054,0x141b4aab0,0x141bca450,2,"BSTLocklessQueue::PtrMultiProdCons<BSSystemFileStreamer::ControlRequest,16384,0>::Add(BSSystemFileStreamer::ControlRequest*)"
 1460064,0x140eb5c30,0x140f23f20,3,NiPoint3 PlayerCharacter::GetLookingAtLocation()
-1460083,0x1437dff58,0x1437ef4a8,2,CombatDisableActionController
+1460083,0x1437dff58,0x14381bd68,3,CombatDisableActionController
 1460109,0x1422e36f0,0x14236d800,4,Scaleform::GFx::TextField::IsIMEEnabled(void)
 1460131,0x143826480,0x143862280,2,BSScript__Internal__CachedErrorMessageImpl__lambda_a066242f84b30c708d1a072e17408fc6__
 1460139,0x1420655d0,0x1420ef430,4,"Scaleform::GFx::AS3::VMAbcFile::VMAbcFile(Scaleform::GFx::AS3::VM&,Scaleform::Ptr<Scaleform::GFx::AS3::Abc::File>&,Scaleform::GFx::AS3::VMAppDomain&)"
@@ -88233,7 +88235,7 @@ id,fo4,vr,status,name
 1462236,0x140053bf0,0x140054830,2,"BSVisit::TraverseScenegraphGeometries<_lambda_1124bcae12c14478265424f115fa184c_>(NiAVObject*,_lambda_1124bcae12c14478265424f115fa184c_&)"
 1462260,0x142dab440,0x142decd00,2,s_EnableLinkChain_142dab440
 1462263,0x141f59fe0,0x142007560,4,hkMemoryMeshMaterial::reserveTextureSlot(hkMeshTexture*)
-1462288,0x146098c98,0x14388a378,2,BSRangeNode
+1462288,0x146098c98,0x1460f09b8,3,BSRangeNode
 1462297,0x1417fa4b0,0x14187d1b0,4,retargetClassInplace
 1462302,0x142d9e028,0x142ddf888,3,BSScript__NativeFunction1_BSScript__StaticFunctionTag_unsignedint_unsignedint__0
 1462316,0x142054ba0,0x1420dea00,4,"Scaleform::HashSetBase<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>>,Scaleform::AllocatorLH<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>,2>,Scaleform::HashsetCachedEntry<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::GASRefCountBase>>>>::add<Scaleform::GFx::AS3::Object*>(void*,Scaleform::GFx::AS3::Object*&,unsigned___int64)"
@@ -88361,7 +88363,7 @@ id,fo4,vr,status,name
 1464259,0x140f1d170,0x140f9a7d0,2,RefrInteraction::EndInteractionFinalize(TESObjectREFR&)
 1464260,0x142d7c130,0x142dbcd50,3,__AutoRegisterCombatPath_CombatPathRequestStraightPath_CombatPathDestinationLocation__0
 1464278,0x1414524c0,0x1414d7610,2,"GameScript::`anonymous_namespace'::latentST_Utility_WaitMenuMode(BSScript::IVirtualMachine*,uint,void*,float)"
-1464315,0x145ac6478,0x1437c8dc8,2,SceneGraph
+1464315,0x145ac6478,0x145b27978,3,SceneGraph
 1464343,0x14074f4d0,0x14073d790,4,NavMeshInfoMap::AddNavMeshInfo(NavMeshInfo*)
 1464361,0x1427be4d0,0x142792aa0,4,BSShaderData::SetupDataEffectMaterial(BSEffectShaderProperty*)
 1464379,0x140cd8160,0x140d20e40,4,"BGSSaveLoadChangesMap::GetChanges(uint,BGSFormChanges&)"
@@ -88718,7 +88720,7 @@ id,fo4,vr,status,name
 1470008,0x140d90bd0,0x140de1820,4,Actor::ShouldAttackWithoutCrime(Actor*)
 1470015,0x1412725e0,0x1412f5210,4,_lambda_eaef85d283fa556c9c45e047921135dd_::operator()
 1470043,0x1414d5ed0,0x14155c4f0,2,"hkSignal2<hknpWorld*,hknpBodyId>::subscribe<`anonymous_namespace'::hknpActionManagerEx,void_(A0xf0a6284e::hknpActionManagerEx::*)(hknpWorld*,hknpBodyId)>(`anonymous_namespace'::hknpActionManagerEx*,void_(A0xf0a6284e::hknpActionManagerEx::*)(hknpWorld*,hknpBodyId),char*)"
-1470050,0x145c0b988,0x143886e58,2,NiBSplineCompFloatInterpolator
+1470050,0x145c0b988,0x145c64298,3,NiBSplineCompFloatInterpolator
 1470076,0x142d919d0,0x142dd3210,3,BSScript__Internal__CachedErrorMessageImpl__lambda_336031ded9834cecd57097a98ff4cd86___0
 1470084,0x142903990,0x14295cc80,4,Umbra::QueryContext::findCell(Umbra::Vector3&)
 1470136,0x142edfed0,0x142f25fb0,2,"s__RIGHTMARGIN=\{0}\""_142edfed0"""
@@ -89470,7 +89472,7 @@ id,fo4,vr,status,name
 1482456,0x145ac7bb7,0x145b29106,2,DAT_145ac7bb7
 1482460,0x14372b358,0x143753590,2,DAT_14372b358
 1482505,0x1404233e0,0x14040b6f0,2,"BSVisit::TraverseScenegraphAVObjects<_lambda_6436565b7883ff176c77bf483b1e3a58_>(NiAVObject*,_lambda_6436565b7883ff176c77bf483b1e3a58_&)"
-1482533,0x14609bd48,0x14388b560,2,BSProceduralLightningController
+1482533,0x14609bd48,0x1460f3a58,3,BSProceduralLightningController
 1482552,0x142057c50,0x1420e1ab0,4,"Scaleform::HashSetBase<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>>,Scaleform::AllocatorLH<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>,2>,Scaleform::HashsetCachedEntry<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>,Scaleform::FixedSizeHash<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>>>>::add<Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>>(void*,Scaleform::GFx::AS3::SPtr<Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript>&,unsigned___int64)"
 1482561,0x1403b5270,0x14039b940,2,TESObjectCELL::SetImageSpace(TESImageSpace*)
 1482581,0x142d93cc0,0x142dd5510,2,s_Attempted_to_add_invalid_perk_to_142d93cc0
@@ -90400,7 +90402,7 @@ id,fo4,vr,status,name
 1498372,0x142d03b38,0x142d382f8,2,s_%sNode_'%s'_has_reached_its_maxi_142d03b38
 1498407,0x1438227e0,0x14385e560,2,BSScript__NativeFunction0_TESQuest_bool_
 1498411,0x140046150,0x140046da0,4,"ExtraDataList::RemoveExtra(BSExtraData*,bool)"
-1498443,0x145c0a540,0x143885b50,2,NiParticleMeshes
+1498443,0x145c0a540,0x145c62e30,3,NiParticleMeshes
 1498454,0x142df12e0,0x142e32e50,2,DAT_142df12e0
 1498467,0x140b04250,0x140b228b0,2,"BSTScatterTableBase<BSTScatterTableTraits<uint,int,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<uint>,BSTScatterTableHeapAllocator<BSTScatterTableEntry<uint,int,BSTScatterTableDefaultKVStorage>>,8>>::Rehash(void)"
 1498517,0x141aa3c40,0x141b265c0,4,hkMakeSumRecursive
@@ -90501,7 +90503,7 @@ id,fo4,vr,status,name
 1499990,0x1421931f0,0x14221d300,4,Scaleform::GFx::AS3::Instances::fl::Namespace::GetNextPropIndex(Scaleform::GFx::AS3::GlobalSlotIndex)
 1499999,0x140387ae0,0x14036e1d0,4,QueuedPromoteLocationReferencesTask::QueuedPromoteLocationReferencesTask(BGSLocation*)
 1500000,0x140b8e890,0x140b9af00,4,PipboyInventoryMenu::UpdatePageFilter(void)
-1500010,0x146542bb0,0x1438ae820,2,BSConnectPoint__Parents
+1500010,0x146542bb0,0x1465a3d10,3,BSConnectPoint__Parents
 1500012,0x14308b8d0,0x1430ab360,3,BSImagespaceShaderCopyVisAlpha_1
 1500022,0x1413e8f80,0x14146e0d0,2,"GameScript::BindTESCombatStyleTypeToScript(BSTSmartPointer<BSScript::IVirtualMachine,BSTSmartPointerIntrusiveRefCount>&)"
 1500034,0x142db9e70,0x142dfba20,2,DAT_142db9e70
@@ -90590,7 +90592,7 @@ id,fo4,vr,status,name
 1501651,0x1427c4da0,0x142798d20,4,`anonymous_namespace'::ParseColorHelper(char*)
 1501669,0x1421cdfa0,0x1422580b0,4,Scaleform::Render::TreeNode::GetRendererString(void)
 1501687,0x1422218e0,0x1422ab9f0,4,"Scaleform::GFx::AS3::Instances::fl_events::EventDispatcher::ForEachChild_GC(Scaleform::GFx::AS3::RefCountCollector<328>*,void_(*)(Scaleform::GFx::AS3::RefCountCollector<328>*,Scaleform::GFx::AS3::RefCountBaseGC<328>**))"
-1501691,0x14609bf50,0x14388ba30,2,BSCombinedTriShape
+1501691,0x14609bf50,0x1460f3c70,3,BSCombinedTriShape
 1501693,0x142f0a010,0x142f501e0,2,DAT_142f0a010
 1501694,0x1418b1e00,0x1419340b0,4,hkbBehaviorLinkingUtils::unlinkCharacterAndBehaviors(hkbCharacter&)
 1501697,0x1420b8bb0,0x142142a10,4,"Scaleform::GFx::AS3::Tracer::MergeValues(unsigned___int64,Scaleform::GFx::AS3::TR::State&,Scaleform::GFx::AS3::TR::State&,Scaleform::GFx::AS3::TR::MergeSet)"
@@ -91633,7 +91635,7 @@ id,fo4,vr,status,name
 1519010,0x143715ca4,0x14373d624,2,DAT_143715ca4
 1519021,0x142d4bf08,0x142d8ca88,3,RightHandSpellFireHandler_0
 1519039,0x143817270,0x143852fa0,2,BSScript__NativeFunction2_Actor_void_TESForm_int_
-1519040,0x145c0c3e8,0x1438887c0,2,NiPSysCollider
+1519040,0x145c0c3e8,0x145c64cf8,3,NiPSysCollider
 1519081,0x1429043f0,0x14295d6e0,4,Umbra::QueryState::findTomeByClusterPortal(int)
 1519082,0x142e9a408,0x142edfb78,3,bhkCharacterStateJumping_0
 1519117,0x142e32ca4,0x142e77210,2,DAT_142e32ca4
@@ -92174,7 +92176,7 @@ id,fo4,vr,status,name
 1527361,0x14009b4f0,0x14009c100,4,ExtraDataList::ClearUnrecoverableSubgraphs(void)
 1527367,0x14609a070,0x1460f1d80,2,BSMultiBoundNode
 1527371,0x1420b6cd0,0x142140b30,4,"Scaleform::GFx::LogBase<Scaleform::GFx::DisplayObjectBase>::LogScriptWarning(char*,...)"
-1527378,0x145c0bfa0,0x143888098,2,NiPSysAirFieldModifier
+1527378,0x145c0bfa0,0x145c648b0,3,NiPSysAirFieldModifier
 1527385,0x140dd7710,0x140e28640,4,"AIProcess::ForEachEquippedItem<_lambda_78a1ec2ed37058c5f4995dbb844b8bf0_>(uchar,_lambda_78a1ec2ed37058c5f4995dbb844b8bf0_&)"
 1527434,0x1413b3ce0,0x141438960,2,"BSScript::NativeFunction1<BGSRefCollectionAlias,TESObjectREFR*,uint>::NativeFunction1<BGSRefCollectionAlias,TESObjectREFR*,uint>(char*,char*,TESObjectREFR*_(*)(BSScript::IVirtualMachine*,uint,BGSRefCollectionAlias*,uint),BSTSmartPointer<BSScript::IVirtualMachine,BSTSmartPointerIntrusiveRefCount>&)"
 1527468,0x14379b8a0,0x1437d7480,2,IHandlerFunctor_Actor_BSFixedString_
@@ -92376,7 +92378,7 @@ id,fo4,vr,status,name
 1531069,0x1400a6f90,0x1400a7ba0,2,BGSLoadGameBuffer::LoadFormID<BGSSoundOutput>(BGSSoundOutput*&)
 1531094,0x142dfe7e0,0x142e40370,2,DAT_142dfe7e0
 1531102,0x142c95ab0,0x142ccae50,2,s_%s_is_flying_142c95ab0
-1531116,0x145c0a628,0x143885db0,2,BSLODTriShape
+1531116,0x145c0a628,0x145c62f68,3,BSLODTriShape
 1531126,0x1401f5540,0x140204e50,4,"Workshop::AdjustScrapComponentCount(TESBoundObject*,TESForm&,uint)"
 1531134,0x1416e4b20,0x141765450,4,hknpBodyManager::getActiveBodies(void)
 1531135,0x14008c760,0x14008d370,4,ExtraDataList::SetAttachNodeInitialTransform(NiTransform&)
@@ -92837,7 +92839,7 @@ id,fo4,vr,status,name
 1539196,0x14104f9c0,0x1410d16e0,4,"CombatInventoryItemTorch::CombatInventoryItemTorch(TESForm*,float,float)"
 1539229,0x1402a5750,0x14028bad0,4,"Entry* BGSCharacterTint::Entry::Create(EntryType a_type, std::uint16_t a_templateID)"
 1539231,0x142ea1568,0x142ee8838,2,s_Class_mismatch__cannot_resolve_l_142ea1568
-1539238,0x1438648f8,0x1438b96e0,2,hkcdPlanarSolid
+1539238,0x1438648f8,0x1438c14b8,3,hkcdPlanarSolid
 1539239,0x142d38838,0x142d75728,2,s_Mid_Low_142d38838
 1539243,0x1437b0260,0x1437ebe70,2,DAT_1437b0260
 1539279,0x142d2b420,0x142d61ab0,2,s_pipboyExamineStop_142d2b420
@@ -93237,7 +93239,7 @@ id,fo4,vr,status,name
 1546433,0x1437c36f0,0x1437ff470,2,AutoRegisterCreator_CombatInventoryItemMagicT_CombatInventoryItemScroll_CombatMagicCasterChameleon__BSTCreateFactoryManager_unsignedint_CombatObjectBase_512__
 1546438,0x14609a278,0x1460f1f88,2,DAT_14609a278
 1546446,0x142d9f608,0x142de0ec8,3,BSScript__NativeFunction0_IngredientItem_void__0
-1546451,0x145c0c1a8,0x1438885c8,2,NiPSysGravityStrengthCtlr
+1546451,0x145c0c1a8,0x145c64ab8,3,NiPSysGravityStrengthCtlr
 1546459,0x141048620,0x1410ca330,4,BGSInventoryItem::ForEachStack<_lambda_26edd08410613cb4facc57c64846fe7e_>(_lambda_26edd08410613cb4facc57c64846fe7e_&)
 1546463,0x1409fdee0,0x1409fd2d0,4,PipboyCompanionService::SendCachedMapData(void)
 1546496,0x141f946d0,0x141f4d8c0,4,hknpTyremarksWheel::setNumPoints(int)
@@ -93333,7 +93335,7 @@ id,fo4,vr,status,name
 1547964,0x1424acde0,0x142536d40,2,BSNavmesh::QParentCell(void)
 1547987,0x142ec3ab0,0x142f09b70,2,DAT_142ec3ab0
 1548004,0x142ca66e8,0x142ce3cb0,2,s_SetScale_142ca66e8
-1548038,0x14609bf18,0x14388b998,2,BSPSysScaleModifier
+1548038,0x14609bf18,0x1460f3c38,3,BSPSysScaleModifier
 1548049,0x140cd15e0,0x140d1a2c0,4,"`anonymous_namespace'::StaticObjectCache<`anonymous_namespace'::ReceiverData,64>::FindFirstFree(void)"
 1548060,0x14003c640,0x14003d270,4,BGSObjectInstanceExtra::RemoveInvalidMods(BGSAttachParentArray*)
 1548093,0x143757220,0x14377fed0,3,AutoRegisterCombatObject_CombatSuppressiveFireBehavior_
@@ -93416,7 +93418,7 @@ id,fo4,vr,status,name
 1549363,0x14064b980,0x1406384e0,3,void BSCullingGroup::StartAdding(NiCamera* a_camera)
 1549379,0x14302a3d0,0x1430705a0,2,DAT_14302a3d0
 1549396,0x14307dd10,0x14309dfd0,2,s_Failed_to_write_stack_%u_to_save_14307dd10
-1549447,0x145c0ba38,0x1438870a0,2,NiKeyframeManager
+1549447,0x145c0ba38,0x145c64348,3,NiKeyframeManager
 1549456,0x142df27d8,0x142e34348,2,s_hkQuaternion:getReal_142df27d8
 1549467,0x142c89aa8,0x142cbedd8,3,REFREventCallbacks__IEventCallbackFactory_0
 1549472,0x1420a9350,0x1421331b0,4,"Scaleform::GFx::AS3::Object::GetNextPropertyName(Scaleform::GFx::AS3::Value&,Scaleform::GFx::AS3::GlobalSlotIndex)"
@@ -93989,7 +93991,7 @@ id,fo4,vr,status,name
 1558568,0x1437ced48,0x14380ab28,2,DAT_1437ced48
 1558579,0x1428c92e0,0x1429312f0,2,BSShadowLight::~BSShadowLight(void)
 1558607,0x142c95870,0x142ccac10,2,s_Reference_%s_is_in_dialogue_stat_142c95870
-1558618,0x145c0a3e8,0x1438858a0,2,NiTriShape
+1558618,0x145c0a3e8,0x145c62d38,3,NiTriShape
 1558632,0x1416e48e0,0x141765210,4,"hknpBodyManager::clearProperty(hknpBodyId,ushort)"
 1558638,0x140d74e00,0x140dc56e0,4,Actor::TryResetFadeDisable(void)
 1558651,0x145bfcfd0,0x145c55950,2,DAT_145bfcfd0
@@ -94091,7 +94093,7 @@ id,fo4,vr,status,name
 1560267,0x142972200,0x142997070,4,"NiCompUtility::GetMinMax(float*,uint,float&,float&)"
 1560271,0x140ff4bc0,0x141076890,4,"CombatDisableAimController::CombatDisableAimController(CombatController*,CombatAimController::PRIORITY,CombatFlagsT<int>)"
 1560274,0x142327ac0,0x1423b1bd0,4,"Scaleform::Render::DisplacementMapFilter::DisplacementMapFilter(Scaleform::Render::Image*,Scaleform::Render::Point<float>,Scaleform::Render::DrawableImage::ChannelBits,Scaleform::Render::DrawableImage::ChannelBits,Scaleform::Render::DisplacementMapFilter::DisplacementMode,float,float,Scaleform::Render::Color)"
-1560282,0x145c0c088,0x1438882e8,2,NiPSysEmitterCtlrData
+1560282,0x145c0c088,0x145c64998,3,NiPSysEmitterCtlrData
 1560294,0x142df2e28,0x142e34998,2,s_hkQsTransform:isOk_142df2e28
 1560361,0x14066a8b0,0x140658c40,4,std::string::string(std::string&)
 1560390,0x142d778a0,0x142db84b0,2,s_MoveInCover_142d778a0
@@ -94125,7 +94127,7 @@ id,fo4,vr,status,name
 1560940,0x140f06210,0x140f83810,4,"ProcessLists::InsertAliveActor(BSPointerHandle<Actor,BSUntypedPointerHandle<21,5>>)"
 1560942,0x142d651d0,0x142da5dd0,3,AutoRegisterCreator_CombatTargetSelectorStandard_BSTCreateFactoryManager_unsignedint_CombatObjectBase_512___0
 1560952,0x145a68ff0,0x145acadb0,2,DAT_145a68ff0
-1560953,0x145fff0e8,0x143889f78,2,BSXFlags
+1560953,0x145fff0e8,0x146057200,3,BSXFlags
 1560963,0x14377bea0,0x1437ab150,3,BSTSingletonSDMBase_BSTSDMTraits_BSTGlobalEvent__EventSource_BSTValueRequestEvent_HUDSubtitleDisplayEvent___BSTSingletonSDMOpStaticBuffer_BSTGlobalEvent__EventSource_BSTValueRequestEvent_HUDSubtitleDisplayEvent_____
 1560977,0x14249ca00,0x142526960,4,BSPathingSolution::IsValid(void)
 1561023,0x1400edd10,0x1400ee110,2,"BSResource::Streamer<BSResource::RHandleType<BSResource::Entry<BGSCombinedCellGeometryDB::ModelDB::DBTraits::StorageType,BSResource::EntryDBTraits<BGSCombinedCellGeometryDB::ModelDB::DBTraits,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>::CArgs>,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>,4096>::ConsumeToSchedule(BSResource::StreamerTraits<BSResource::RHandleType<BSResource::Entry<BGSCombinedCellGeometryDB::ModelDB::DBTraits::StorageType,BSResource::EntryDBTraits<BGSCombinedCellGeometryDB::ModelDB::DBTraits,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>::CArgs>,BSResource::EntryDB<BGSCombinedCellGeometryDB::ModelDB::DBTraits>>,4096>::StreamRequest**)"
@@ -94266,7 +94268,7 @@ id,fo4,vr,status,name
 1563363,0x1405dd6f0,0x1405c81b0,4,"TESQuest::SetCurrentJournalText(ushort,uchar)"
 1563377,0x142c96da0,0x142ccc140,2,s_IsTimeSpanSunrise:_%0.f_142c96da0
 1563384,0x1417fb200,0x14187df00,4,"hkVtableClassRegistry::registerList(hkTypeInfo**,hkClass**)"
-1563389,0x145c0b918,0x143886ca8,2,NiBoolData
+1563389,0x145c0b918,0x145c64228,3,NiBoolData
 1563405,0x141a0b1b0,0x141a8db20,4,"hkbInternal::hks_obj_equal(hkbInternal::lua_State*,hkbInternal::HksObject*,hkbInternal::HksObject*)"
 1563409,0x1426f3970,0x1426c2060,4,"BSScript::ObjectTypeInfo::GetProperty(BSFixedString&,bool)"
 1563419,0x141d83e90,0x141e0c5e0,4,bool bhkPhysicsSystem::RemoveFromWorld()
@@ -94659,7 +94661,7 @@ id,fo4,vr,status,name
 1569379,0x142dfebf0,0x142e40780,2,s_Invalid_token_(%s)_in_expression_142dfebf0
 1569383,0x140c7a890,0x140cc1510,4,"BSTArray<BSTSmartPointer<ActiveEffect,BSTSmartPointerIntrusiveRefCount>,BSTArrayHeapAllocator>::ForEach<_lambda_6dce76752f5a016611f7cf4c7cbef3ba_>(_lambda_6dce76752f5a016611f7cf4c7cbef3ba_&)"
 1569384,0x141481640,0x1415069d0,2,BSAwardsSystemUtility::QInstance(void)
-1569399,0x145c0aa38,0x143886628,2,NiInterpolator
+1569399,0x145c0aa38,0x145c63348,3,NiInterpolator
 1569400,0x1424e2ae0,0x14256cbb0,2,"BSTScatterTableKernel<BSTScatterTableTraits<ushort,ushort,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<ushort>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<ushort,ushort,BSTScatterTableDefaultKVStorage>>,8>>::SetAt<BSTScatterTableKernel<BSTScatterTableTraits<ushort,ushort,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<ushort>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<ushort,ushort,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor>(BSTScatterTableEntry<ushort,ushort,BSTScatterTableDefaultKVStorage>*,uint,ushort&,ushort&,BSTScatterTableKernel<BSTScatterTableTraits<ushort,ushort,BSTScatterTableDefaultKVStorage,BSTScatterTableDefaultHashPolicy<ushort>,BSTScatterTableScrapAllocator<BSTScatterTableEntry<ushort,ushort,BSTScatterTableDefaultKVStorage>>,8>>::NoOpPreviousValueFunctor&)"
 1569406,0x142ea5e70,0x142eed140,2,s_The_range_is_not_setup_so_that_t_142ea5e70
 1569434,0x143753e10,0x14377caa0,3,AutoRegisterCreator_CombatMovementRequestFollowActor_BSTCreateFactoryManager_unsignedint_CombatObjectBase_512__
@@ -95302,7 +95304,7 @@ id,fo4,vr,status,name
 1579748,0x141c31050,0x141cb0da0,2,"NiPoint3Interpolator::SetKeys(NiPosKey*,uint,NiAnimationKey::KeyType)"
 1579757,0x14306be98,0x143090760,2,bnet__BaseFileDownloader_1
 1579776,0x142d9a438,0x142ddbc98,3,BSScript__NativeFunction6_BGSMessage_void_BSFixedStringconst_float_float_int_BSFixedStringconst_int__0
-1579781,0x146733128,0x14392a8f8,2,BSEyeCenterExtraData
+1579781,0x146733128,0x14689b468,3,BSEyeCenterExtraData
 1579802,0x1425329c0,0x1425bca90,4,BSPathEventManager::BSPathEventManager(void)
 1579808,0x140089110,0x140089d20,4,"ExtraDataList::HasFollower(BSPointerHandle<Actor,BSUntypedPointerHandle<21,5>>&)"
 1579811,0x1426ef030,0x1426bd720,4,BSScript::Variable::AsStringReference(void)
