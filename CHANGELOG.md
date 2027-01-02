@@ -1,3 +1,11 @@
+# [1.16.0](https://github.com/alandtse/fallout_vr_address_library/compare/v1.15.0...v1.16.0) (2027-01-02)
+
+
+### Features
+
+* add 1082 VR addresses from CommonLibF4 ([#25](https://github.com/alandtse/fallout_vr_address_library/issues/25)) ([0350e4c](https://github.com/alandtse/fallout_vr_address_library/commit/0350e4cbeba2ad891ed4c9f8715b3bb621326577))
+* correct 219 wrong VR addresses ([#24](https://github.com/alandtse/fallout_vr_address_library/issues/24)) ([bcc1cce](https://github.com/alandtse/fallout_vr_address_library/commit/bcc1cce92bddd8fae0a8f4916e2368b2e1ba6eb8))
+
 # [1.15.0](https://github.com/alandtse/fallout_vr_address_library/compare/v1.14.0...v1.15.0) (2026-12-23)
 
 
